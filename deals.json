@@ -831,7 +831,9 @@
    ],
    "gender": "girls",
    "note": "Final sale; extra 20% off clearance with code EXTRA20",
-   "source": "ChildrensPlace.com"
+   "source": "ChildrensPlace.com",
+   "url": "https://www.childrensplace.com/us/p/Girls-Long-Sleeve-Hooded-Puffer-Jacket-3062730-3300",
+   "image": "https://assets.theplace.com/image/upload/w_800,f_auto,q_auto/v1/ecom/assets/products/tcp/3062730/3062730_3300.jpg"
   },
   {
    "store": "childrensplace",
@@ -839,14 +841,16 @@
    "brand": "The Children's Place",
    "name": "Toddler Boys Hooded Puffer Jacket",
    "price": 19.99,
-   "was": 59.95,
+   "was": 49.95,
    "pct": 0,
    "ages": [
     "toddler"
    ],
    "gender": "boys",
    "note": "Final sale",
-   "source": "ChildrensPlace.com"
+   "source": "ChildrensPlace.com",
+   "url": "https://www.childrensplace.com/us/p/Toddler-Boys-Long-Sleeve-Hooded-Puffer-Jacket-3062552-1279",
+   "image": "https://assets.theplace.com/image/upload/w_800,f_auto,q_auto/v1/ecom/assets/products/tcp/3062552/3062552_1279.jpg"
   },
   {
    "store": "childrensplace",
@@ -854,14 +858,16 @@
    "brand": "The Children's Place",
    "name": "Baby Matching Family Santa Sleigh Snug Fit Footed Pajamas",
    "price": 7.99,
-   "was": 0,
+   "was": 22.95,
    "pct": 0,
    "ages": [
     "baby"
    ],
    "gender": "unisex",
    "note": "Matching family pajamas",
-   "source": "ChildrensPlace.com"
+   "source": "ChildrensPlace.com",
+   "url": "https://www.childrensplace.com/us/p/Baby-Matching-Family-Christmas-Long-Sleeve-Santa-Sleigh-Snug-Fit-Cotton-Footed-One-Piece-Pajamas-3063958-1128",
+   "image": "https://assets.theplace.com/image/upload/w_800,f_auto,q_auto/v1/ecom/assets/products/tcp/3063958/3063958_1128.jpg"
   },
   {
    "store": "childrensplace",
@@ -869,7 +875,7 @@
    "brand": "The Children's Place",
    "name": "Boys Sports Dream Fleece Pajama Pants",
    "price": 7.99,
-   "was": 0,
+   "was": 19.95,
    "pct": 0,
    "ages": [
     "kids",
@@ -877,7 +883,9 @@
    ],
    "gender": "boys",
    "note": "Final sale",
-   "source": "ChildrensPlace.com"
+   "source": "ChildrensPlace.com",
+   "url": "https://www.childrensplace.com/us/p/Boys-Sports-Dream-Fleece-Pajama-Pants-3064384-33SN",
+   "image": "https://assets.theplace.com/image/upload/w_800,f_auto,q_auto/v1/ecom/assets/products/tcp/3064384/3064384_33SN.png"
   },
   {
    "store": "walmart",
@@ -1080,7 +1088,9 @@
    ],
    "gender": "girls",
    "note": "H&M kids sale",
-   "source": "HM.com"
+   "source": "HM.com",
+   "url": "https://www2.hm.com/en_us/productpage.1362341008.html",
+   "image": "https://image.hm.com/assets/hm/1c/6c/1c6c9716648b560849112ab479a821d2053775ba.jpg?imwidth=800"
   },
   {
    "store": "hm",
@@ -1096,7 +1106,9 @@
    ],
    "gender": "unisex",
    "note": "H&M kids sale",
-   "source": "HM.com"
+   "source": "HM.com",
+   "url": "https://www2.hm.com/en_us/productpage.1366825004.html",
+   "image": "https://image.hm.com/assets/hm/46/dd/46dd7696c13b9f3bcbb2ce1d4d7ed229d71be515.jpg?imwidth=800"
   },
   {
    "store": "hm",
@@ -1112,7 +1124,9 @@
    ],
    "gender": "unisex",
    "note": "H&M kids sale",
-   "source": "HM.com"
+   "source": "HM.com",
+   "url": "https://www2.hm.com/en_us/productpage.1340299009.html",
+   "image": "https://image.hm.com/assets/hm/78/37/7837e9eb127fadc9d2a8ecc7da536705c4350bf5.jpg?imwidth=800"
   },
   {
    "store": "hm",
@@ -1128,7 +1142,9 @@
    ],
    "gender": "unisex",
    "note": "H&M kids sale",
-   "source": "HM.com"
+   "source": "HM.com",
+   "url": "https://www2.hm.com/en_us/productpage.1358041002.html",
+   "image": "https://image.hm.com/assets/hm/ea/ad/eaad3164bbd5dc1c715d8b1a5278efdab417b1ad.jpg?imwidth=800"
   },
   {
    "store": "hm",
@@ -1144,7 +1160,9 @@
    ],
    "gender": "unisex",
    "note": "H&M kids sale",
-   "source": "HM.com"
+   "source": "HM.com",
+   "url": "https://www2.hm.com/en_us/productpage.1369070001.html",
+   "image": "https://image.hm.com/assets/hm/85/8a/858abb52dc1f37feadcfc758925e92d487dac080.jpg?imwidth=800"
   }
  ],
  "sales": [
@@ -1214,6 +1232,6 @@
    "detail": "40% off select styles + 20% off everything else"
   }
  ],
- "builtAt": 1796175965860,
- "rev": 1796175965860
+ "builtAt": 1796176656266,
+ "rev": 1796176656266
 }

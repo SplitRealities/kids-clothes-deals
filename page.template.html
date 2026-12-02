@@ -319,9 +319,9 @@ function closeLb(fromHash){if(lb.hidden)return;lb.hidden=true;$("#lbimg").remove
 lb.addEventListener("click",e=>{if(e.target===lb||e.target.id==="lbx")closeLb()});
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeLb()});
 window.addEventListener("hashchange",()=>{if(location.hash!=="#photo")closeLb(true)});
-// a photo that fails retries once after a short wait, then shows the plain icon
+// a photo that fails retries once (in the Android app, through the app's own downloader), then shows the plain icon
 document.addEventListener("error",e=>{const im=e.target;if(im.tagName!=="IMG"||!im.parentElement||!im.parentElement.classList.contains("ph"))return;
- if(!im.dataset.retried){im.dataset.retried="1";const src=im.src;setTimeout(()=>{im.src=src+(src.includes("?")?"&":"?")+"r=1"},1500);return}
+ if(!im.dataset.retried){im.dataset.retried="1";const src=im.src;setTimeout(()=>{im.src=src+(src.includes("?")?"&":"?")+"kcdp=1"},800);return}
  im.parentElement.outerHTML=NOPIC},true);
 document.addEventListener("click",e=>{
  const b=e.target.closest("button");if(!b)return;const x=b.dataset;

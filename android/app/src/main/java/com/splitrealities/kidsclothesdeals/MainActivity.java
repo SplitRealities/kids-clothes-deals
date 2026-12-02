@@ -30,7 +30,7 @@ public class MainActivity extends Activity {
     private WebView web;
     private static final String BROWSER_UA =
         "Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36";
-    private static final String[] PROXY_HOSTS = { "hannaandersson.com", "cartersstorefront.com", "carters.com", "demandware.static" };
+    private static final String[] PROXY_HOSTS = { "hannaandersson.com" };
     private static final long CACHE_MAX_AGE_MS = 14L * 24 * 60 * 60 * 1000;
 
     @Override
@@ -60,20 +60,25 @@ public class MainActivity extends Activity {
             @Override
             public WebResourceResponse shouldInterceptRequest(WebView view, WebResourceRequest req) {
                 if (!isImageRequest(req)) return null;
-                return loadImage(req.getUrl().toString());
+                return loadImage(stripMarker(req.getUrl().toString()));
             }
         });
         if (savedInstanceState != null) web.restoreState(savedInstanceState);
         else web.loadUrl("file:///android_asset/index.html");
     }
 
+    private static String stripMarker(String url) {
+        return url.replaceAll("([?&])kcdp=1(&|$)", "$1").replaceAll("[?&]$", "");
+    }
+
     private static boolean isImageRequest(WebResourceRequest req) {
         if (!"GET".equalsIgnoreCase(req.getMethod())) return false;
         Uri u = req.getUrl();
         if (!"https".equals(u.getScheme())) return false;
+        // The page asks for the app's own downloader by adding kcdp=1 when a normal load has failed.
+        if ("1".equals(u.getQueryParameter("kcdp"))) return true;
+        // Image servers known to refuse in-app requests start with the app's own downloader.
         String host = u.getHost() == null ? "" : u.getHost();
-        // Only image servers that refuse in-app requests go through the app's own downloader.
-        // Everything else (Gap, Old Navy, Walmart, Target) loads normally, which is faster.
         for (String h : PROXY_HOSTS) if (host.equals(h) || host.endsWith("." + h)) return true;
         return false;
     }
