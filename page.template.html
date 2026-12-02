@@ -208,11 +208,13 @@ function mk(r){
  return{id:s+"-"+name.replace(/\W+/g,"").slice(0,40),s:STORES[s]?s:"other",cat,brand:String(r.brand||"Other").slice(0,40),name,now,was,pct,amt,note,src:String(r.source||"").slice(0,60),ages,g,rating,rc,reviews,url,image,
   soon:/ends today|ends tonight|today only|last day|ends monday|through dec \d|hours left/i.test(note),low:/lowest|all-time low|record low/i.test(note),code:/code /i.test(note)}}
 let D=[],SALES=[],UPDATED="";
+let REV=-1;
 function setData(data){
  if(!data||!Array.isArray(data.deals))return false;
+ const rev=+data.rev||+data.builtAt||0;if(rev<REV)return false;
  const out=[];for(const r of data.deals.slice(0,800)){try{const d=mk(r);if(d.name&&d.now>0)out.push(d)}catch(e){}}
  if(!out.length)return false;
- D=out;UPDATED=String(data.updated||"");
+ D=out;REV=rev;UPDATED=String(data.updated||"");
  SALES=(Array.isArray(data.sales)?data.sales:[]).slice(0,40).filter(x=>x&&x.title).map(x=>[MAIN.includes(x.store)?x.store:"other",String(x.title),String(x.detail||"")]);
  return true}
 const PRICES=[["any","Any",0,1e9],["u10","Under $10",0,10],["10","$10–25",10,25],["25","$25–50",25,50],["50","$50+",50,1e9]];
@@ -340,14 +342,14 @@ $("#q").addEventListener("input",e=>{st.q=e.target.value;renderControls();render
 $("#sort").addEventListener("change",e=>{st.sort=e.target.value;all()});
 const status=t=>{$("#live").textContent=t?" · "+t:""};
 setData(SNAP);
-const cached=ls("kcdData");if(cached&&cached.fetchedAt&&String(cached.updated)!==String(SNAP.updated)&&cached.fetchedAt>(+SNAP.builtAt||0))setData(cached);
+const cached=ls("kcdData");if(cached&&(+cached.rev||0)>REV)setData(cached);
 renderStatic();all();
 if(DATA_URL&&location.protocol!=="about:"){
  status("checking for new deals…");
  fetch(DATA_URL+"?t="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(data=>{
-  const prev=UPDATED;
-  if(setData(data)){data.fetchedAt=Date.now();ls("kcdData",data);renderStatic();all();status(UPDATED===prev?"up to date":"latest list loaded")}
-  else status("showing saved list")
+  const prev=REV;
+  if(setData(data)){if(REV>prev){data.fetchedAt=Date.now();ls("kcdData",data);renderStatic();all();status("latest list loaded")}else status("up to date")}
+  else status("up to date")
  }).catch(()=>status(cached?"offline · showing your last saved list":"showing the list built into this version"));
 }
 }

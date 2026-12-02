@@ -61,7 +61,7 @@ If it can't, it shows the last list it saved on the phone.
 2. Re-check kept deals where possible; update price, rating and notes.
 3. Add new current deals from every store above, aiming for 50–90 total, with a few per main store where available.
 4. Only put "lowest" in a note when a price tracker or deal editor says it's the lowest price ever / all-time low.
-5. Set `updated`, run `python3 scripts/build_page.py`, check `deals.json` parses, commit and push to `main`.
+5. Set `updated`, run `python3 scripts/build_page.py` (it stamps `rev`, which tells the app this list is newer), check `deals.json` parses, commit and push to `main`.
 
 ## APK signing
 

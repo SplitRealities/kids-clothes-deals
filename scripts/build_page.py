@@ -5,6 +5,8 @@ root = pathlib.Path(__file__).resolve().parent.parent
 data = json.loads((root / "deals.json").read_text(encoding="utf-8"))
 assert isinstance(data.get("deals"), list) and data["deals"], "deals.json has no deals"
 data["builtAt"] = int(time.time() * 1000)
+data["rev"] = data["builtAt"]  # the app never replaces a list with one that has a lower rev
+(root / "deals.json").write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 snap = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 tpl = (root / "page.template.html").read_text(encoding="utf-8")
 assert "/*SNAP*/{}" in tpl
