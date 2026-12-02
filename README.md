@@ -26,6 +26,7 @@ If it can't, it shows the last list it saved on the phone.
       "note": "Sale ends today",
       "source": "Target.com",
       "url": "https://www.target.com/p/-/A-94468709",
+      "image": "https://content.gapinc.com/b/0062/659/048/cn62659048.png?width=737",
       "rating": 4.6,
       "ratingCount": 52,
       "reviews": ["Well insulated", "Most say sizing matches the chart"]
@@ -49,6 +50,10 @@ If it can't, it shows the last list it saved on the phone.
 - **Ratings are the store's own customer ratings** (not editor picks). `rating` (0–5) and `ratingCount` come from the product
   page; `reviews` is up to 5 short themes from customer reviews, **paraphrased**, never copied.
   Leave them out if the store page shows none. `url` must start with `https://`.
+- `image` (optional): the product photo URL from the store's own product page (its og:image or main product image),
+  starting with `https://`. Copy it exactly; never guess or build one. The app shows it as a thumbnail that enlarges on tap,
+  and shows a plain clothing icon when there's no image or it fails to load. Pick a fairly large version (about 700–1000px)
+  so the enlarged view is sharp. The Claude-hosted web page can't load outside images, so it always shows the icon.
 
 ## Daily refresh rules
 

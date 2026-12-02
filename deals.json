@@ -23,7 +23,8 @@
     "Very soft, cozy fleece for everyday wear",
     "Sizing is mixed: some say roomy, others say it runs small",
     "Shoppers like the color choices"
-   ]
+   ],
+   "image": "https://content.gapinc.com/b/0062/659/048/cn62659048.png?width=737"
   },
   {
    "store": "gap",
@@ -47,7 +48,8 @@
     "Cute and true to size for most",
     "Adjustable inner waistband and easy clasp are a hit",
     "A few say the length runs a little short"
-   ]
+   ],
+   "image": "https://content.gapinc.com/b/0060/112/464/cn60112464.png?width=737"
   },
   {
    "store": "gap",
@@ -69,7 +71,8 @@
    "ratingCount": 1,
    "reviews": [
     "The one reviewer found it adorable for the first week of school"
-   ]
+   ],
+   "image": "https://content.gapinc.com/b/0062/943/948/cn62943948.png?width=737"
   },
   {
    "store": "gap",
@@ -93,7 +96,8 @@
     "Warm, thick knit and good quality",
     "Sizing is reliable across ages",
     "Color matches the photos"
-   ]
+   ],
+   "image": "https://content.gapinc.com/b/0060/187/123/cn60187123.png?width=737"
   },
   {
    "store": "gap",
@@ -117,7 +121,8 @@
     "Most common complaint: the front pockets aren't real pockets",
     "Fit and adjustable waist are praised",
     "Fabric holds up to wear"
-   ]
+   ],
+   "image": "https://content.gapinc.com/b/0061/667/954/cn61667954.png?width=737"
   },
   {
    "store": "gap",
@@ -140,7 +145,8 @@
    "reviews": [
     "Sturdy, well-made cotton canvas",
     "The reviewer would prefer a canvas collar to corduroy"
-   ]
+   ],
+   "image": "https://content.gapinc.com/b/0063/076/574/cn63076574.png?width=737"
   },
   {
    "store": "gap",
@@ -163,7 +169,8 @@
    "ratingCount": 1,
    "reviews": [
     "Comfortable enough for every day, per the one review"
-   ]
+   ],
+   "image": "https://content.gapinc.com/b/0059/698/883/cn59698883.png?width=737"
   },
   {
    "store": "gap",
@@ -182,7 +189,8 @@
    "source": "Gap.com",
    "url": "https://www.gap.com/browse/product.do?pid=908916002",
    "rating": 0,
-   "ratingCount": 2
+   "ratingCount": 2,
+   "image": "https://content.gapinc.com/b/0063/165/767/cn63165767.png?width=737"
   },
   {
    "store": "gap",
@@ -201,7 +209,8 @@
    "source": "Gap.com",
    "url": "https://www.gap.com/browse/product.do?pid=912396012",
    "rating": 0,
-   "ratingCount": 6
+   "ratingCount": 6,
+   "image": "https://content.gapinc.com/b/0062/898/188/cn62898188.png?width=737"
   },
   {
    "store": "gap",
@@ -218,7 +227,8 @@
    "gender": "boys",
    "note": "Gap Cyber sale: 50% off everything",
    "source": "Gap.com",
-   "url": "https://www.gap.com/browse/product.do?pid=859709022"
+   "url": "https://www.gap.com/browse/product.do?pid=859709022",
+   "image": "https://content.gapinc.com/b/0059/154/167/cn59154167.png?width=737"
   },
   {
    "store": "gap",
@@ -235,7 +245,8 @@
    "gender": "girls",
    "note": "Gap Cyber sale: 50% off everything",
    "source": "Gap.com",
-   "url": "https://www.gap.com/browse/product.do?pid=866304012"
+   "url": "https://www.gap.com/browse/product.do?pid=866304012",
+   "image": "https://content.gapinc.com/b/0061/194/350/cn61194350.png?width=737"
   },
   {
    "store": "gap",
@@ -252,7 +263,8 @@
    "gender": "boys",
    "note": "Gap Cyber sale: 50% off everything",
    "source": "Gap.com",
-   "url": "https://www.gap.com/browse/product.do?pid=883783002"
+   "url": "https://www.gap.com/browse/product.do?pid=883783002",
+   "image": "https://content.gapinc.com/b/0061/199/653/cn61199653.png?width=737"
   },
   {
    "store": "oldnavy",
@@ -640,7 +652,8 @@
    "source": "HannaAndersson.com",
    "url": "https://www.hannaandersson.com/pajamas-kids/42067-75Z.html",
    "rating": 0,
-   "ratingCount": 10565
+   "ratingCount": 10565,
+   "image": "https://www.hannaandersson.com/dw/image/v2/BBLM_PRD/on/demandware.static/-/Sites-master-catalog/default/dw38289cfa/images/main/42067/42067_75Z_110_01.jpg?sw=900&sh=1111&sm=fit"
   },
   {
    "store": "hanna",
@@ -660,7 +673,8 @@
    "source": "HannaAndersson.com",
    "url": "https://www.hannaandersson.com/pajamas-kids/85178-7HE.html",
    "rating": 0,
-   "ratingCount": 2438
+   "ratingCount": 2438,
+   "image": "https://www.hannaandersson.com/dw/image/v2/BBLM_PRD/on/demandware.static/-/Sites-master-catalog/default/dw424c7ce6/images/main/85178/85178_7HE_110_02.jpg?sw=900&sh=1111&sm=fit"
   },
   {
    "store": "hanna",
@@ -678,7 +692,8 @@
    "source": "HannaAndersson.com",
    "url": "https://www.hannaandersson.com/pajamas-baby/85242-4XJ.html",
    "rating": 0,
-   "ratingCount": 52
+   "ratingCount": 52,
+   "image": "https://www.hannaandersson.com/dw/image/v2/BBLM_PRD/on/demandware.static/-/Sites-master-catalog/default/dwa41f9e8e/images/main/85242/85242_4XJ_60_01.jpg?sw=900&sh=1111&sm=fit"
   },
   {
    "store": "hanna",
@@ -698,7 +713,8 @@
    "source": "HannaAndersson.com",
    "url": "https://www.hannaandersson.com/pajamas-kids/82203-7JX.html",
    "rating": 0,
-   "ratingCount": 385
+   "ratingCount": 385,
+   "image": "https://www.hannaandersson.com/dw/image/v2/BBLM_PRD/on/demandware.static/-/Sites-master-catalog/default/dw74ca9c84/images/main/82203/82203_7JX_110_02.jpg?sw=900&sh=1111&sm=fit"
   },
   {
    "store": "hanna",
