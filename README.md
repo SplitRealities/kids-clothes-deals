@@ -54,6 +54,10 @@ If it can't, it shows the last list it saved on the phone.
   starting with `https://`. Copy it exactly; never guess or build one. The app shows it as a thumbnail that enlarges on tap,
   and shows a plain clothing icon when there's no image or it fails to load. Pick a fairly large version (about 700–1000px)
   so the enlarged view is sharp. The Claude-hosted web page can't load outside images, so it always shows the icon.
+  The Android app downloads photos itself with a normal phone-browser identity and caches them, so image servers that
+  refuse in-app requests (Hanna Andersson, Carter's) still work. Always include the product `url` too, and only attach an
+  image when you're sure it's the same product (exact name match). Known-good image hosts: content.gapinc.com (Gap, Old Navy),
+  dw.cartersstorefront.com, hannaandersson.com/dw/image, i5.walmartimages.com, target.scene7.com.
 
 ## Daily refresh rules
 

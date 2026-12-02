@@ -5,14 +5,32 @@ import android.content.Intent;
 import android.net.Uri;
 import android.os.Bundle;
 import android.webkit.WebResourceRequest;
+import android.webkit.WebResourceResponse;
 import android.webkit.WebSettings;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
 
+import java.io.ByteArrayInputStream;
+import java.io.ByteArrayOutputStream;
+import java.io.File;
+import java.io.FileInputStream;
+import java.io.FileOutputStream;
+import java.io.InputStream;
+import java.net.HttpURLConnection;
+import java.net.URL;
+import java.security.MessageDigest;
+import java.util.HashMap;
+import java.util.Map;
+
 /** Shows the bundled deal page. The page downloads the latest deals.json from GitHub
- *  each time it opens and keeps the last list (and the watchlist) in local storage for offline use. */
+ *  each time it opens and keeps the last list (and the watchlist) in local storage for offline use.
+ *  Product photos are downloaded by the app itself, like a normal phone browser would (some store image
+ *  servers refuse requests that come from inside an app's web view), and cached on the phone. */
 public class MainActivity extends Activity {
     private WebView web;
+    private static final String BROWSER_UA =
+        "Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36";
+    private static final long CACHE_MAX_AGE_MS = 14L * 24 * 60 * 60 * 1000;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -25,6 +43,7 @@ public class MainActivity extends Activity {
         s.setAllowFileAccess(true);
         s.setCacheMode(WebSettings.LOAD_DEFAULT);
         s.setSupportMultipleWindows(false);
+        s.setUserAgentString(BROWSER_UA);
         web.setWebViewClient(new WebViewClient() {
             @Override
             public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest req) {
@@ -36,9 +55,95 @@ public class MainActivity extends Activity {
                 }
                 return false;
             }
+
+            @Override
+            public WebResourceResponse shouldInterceptRequest(WebView view, WebResourceRequest req) {
+                if (!isImageRequest(req)) return null;
+                return loadImage(req.getUrl().toString());
+            }
         });
         if (savedInstanceState != null) web.restoreState(savedInstanceState);
         else web.loadUrl("file:///android_asset/index.html");
+    }
+
+    private static boolean isImageRequest(WebResourceRequest req) {
+        if (!"GET".equalsIgnoreCase(req.getMethod())) return false;
+        Uri u = req.getUrl();
+        if (!"https".equals(u.getScheme())) return false;
+        String host = u.getHost() == null ? "" : u.getHost();
+        if (host.endsWith("githubusercontent.com") || host.endsWith("googleapis.com") || host.endsWith("gstatic.com")) return false;
+        String accept = req.getRequestHeaders() == null ? null : req.getRequestHeaders().get("Accept");
+        if (accept != null && accept.startsWith("image/")) return true;
+        String path = u.getPath() == null ? "" : u.getPath().toLowerCase();
+        return path.matches(".*\\.(jpe?g|png|webp|gif|avif)$") || host.contains("scene7") || host.contains("images");
+    }
+
+    private WebResourceResponse loadImage(String url) {
+        File f = new File(getCacheDir(), "img-" + sha1(url));
+        File meta = new File(getCacheDir(), "img-" + sha1(url) + ".type");
+        try {
+            if (f.exists() && f.length() > 0 && System.currentTimeMillis() - f.lastModified() < CACHE_MAX_AGE_MS) {
+                return respond(readType(meta), new FileInputStream(f));
+            }
+            HttpURLConnection c = (HttpURLConnection) new URL(url).openConnection();
+            c.setInstanceFollowRedirects(true);
+            c.setConnectTimeout(10000);
+            c.setReadTimeout(15000);
+            c.setRequestProperty("User-Agent", BROWSER_UA);
+            c.setRequestProperty("Accept", "image/avif,image/webp,image/apng,image/*,*/*;q=0.8");
+            c.setRequestProperty("Accept-Language", "en-US,en;q=0.9");
+            int code = c.getResponseCode();
+            if (code < 200 || code >= 300) { c.disconnect(); return stale(f, meta); }
+            String type = c.getContentType();
+            if (type == null || !type.startsWith("image/")) type = "image/jpeg";
+            type = type.split(";")[0].trim();
+            ByteArrayOutputStream buf = new ByteArrayOutputStream();
+            try (InputStream in = c.getInputStream()) {
+                byte[] b = new byte[16384]; int n;
+                while ((n = in.read(b)) > 0) buf.write(b, 0, n);
+            }
+            c.disconnect();
+            byte[] data = buf.toByteArray();
+            try (FileOutputStream out = new FileOutputStream(f)) { out.write(data); }
+            try (FileOutputStream out = new FileOutputStream(meta)) { out.write(type.getBytes("UTF-8")); }
+            return respond(type, new ByteArrayInputStream(data));
+        } catch (Exception e) {
+            return stale(f, meta); // offline: use an older cached copy if there is one
+        }
+    }
+
+    private WebResourceResponse stale(File f, File meta) {
+        try {
+            if (f.exists() && f.length() > 0) return respond(readType(meta), new FileInputStream(f));
+        } catch (Exception ignored) { }
+        WebResourceResponse r = new WebResourceResponse("text/plain", "utf-8", new ByteArrayInputStream(new byte[0]));
+        r.setStatusCodeAndReasonPhrase(404, "Not Found"); // lets the page show its placeholder icon
+        return r;
+    }
+
+    private static WebResourceResponse respond(String type, InputStream in) {
+        WebResourceResponse r = new WebResourceResponse(type, null, in);
+        Map<String, String> h = new HashMap<>();
+        h.put("Access-Control-Allow-Origin", "*");
+        h.put("Cache-Control", "max-age=86400");
+        r.setResponseHeaders(h);
+        return r;
+    }
+
+    private static String readType(File meta) {
+        try (FileInputStream in = new FileInputStream(meta)) {
+            byte[] b = new byte[64]; int n = in.read(b);
+            return n > 0 ? new String(b, 0, n, "UTF-8") : "image/jpeg";
+        } catch (Exception e) { return "image/jpeg"; }
+    }
+
+    private static String sha1(String s) {
+        try {
+            byte[] d = MessageDigest.getInstance("SHA-1").digest(s.getBytes("UTF-8"));
+            StringBuilder sb = new StringBuilder();
+            for (byte x : d) sb.append(String.format("%02x", x));
+            return sb.toString();
+        } catch (Exception e) { return Integer.toHexString(s.hashCode()); }
     }
 
     @Override

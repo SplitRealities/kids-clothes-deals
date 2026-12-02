@@ -279,7 +279,9 @@
    ],
    "gender": "boys",
    "note": "60% off Cyber Deal; app-only extra 15% off",
-   "source": "OldNavy.com"
+   "source": "OldNavy.com",
+   "url": "https://oldnavy.gap.com/browse/product.do?pid=908545012",
+   "image": "https://content.gapinc.com/b/0063/582/875/cn63582875.png?width=737"
   },
   {
    "store": "oldnavy",
@@ -294,7 +296,9 @@
    ],
    "gender": "girls",
    "note": "50% off Cyber Deal; extra 20% off $100+",
-   "source": "OldNavy.com"
+   "source": "OldNavy.com",
+   "url": "https://oldnavy.gap.com/browse/product.do?pid=907797002",
+   "image": "https://content.gapinc.com/b/0062/886/864/cn62886864.png?width=737"
   },
   {
    "store": "oldnavy",
@@ -310,7 +314,9 @@
    ],
    "gender": "boys",
    "note": "Best seller · 50% off Cyber Deal; extra 20% off $100+",
-   "source": "OldNavy.com"
+   "source": "OldNavy.com",
+   "url": "https://oldnavy.gap.com/browse/product.do?pid=908041002",
+   "image": "https://content.gapinc.com/b/0064/129/772/cn64129772.png?width=737"
   },
   {
    "store": "oldnavy",
@@ -326,7 +332,9 @@
    ],
    "gender": "boys",
    "note": "60% off Cyber Deal; extra 20% off $100+",
-   "source": "OldNavy.com"
+   "source": "OldNavy.com",
+   "url": "https://oldnavy.gap.com/browse/product.do?pid=907984002",
+   "image": "https://content.gapinc.com/b/0063/971/404/cn63971404.png?width=737"
   },
   {
    "store": "oldnavy",
@@ -342,7 +350,9 @@
    ],
    "gender": "boys",
    "note": "60% off Cyber Deal",
-   "source": "OldNavy.com"
+   "source": "OldNavy.com",
+   "url": "https://oldnavy.gap.com/browse/product.do?pid=908013022",
+   "image": "https://content.gapinc.com/b/0063/740/454/cn63740454.png?width=737"
   },
   {
    "store": "oldnavy",
@@ -357,7 +367,9 @@
    ],
    "gender": "boys",
    "note": "60% off Cyber Deal",
-   "source": "OldNavy.com"
+   "source": "OldNavy.com",
+   "url": "https://oldnavy.gap.com/browse/product.do?pid=908553012",
+   "image": "https://content.gapinc.com/b/0062/798/230/cn62798230.png?width=737"
   },
   {
    "store": "oldnavy",
@@ -372,7 +384,9 @@
    ],
    "gender": "girls",
    "note": "50% off Cyber Deal",
-   "source": "OldNavy.com"
+   "source": "OldNavy.com",
+   "url": "https://oldnavy.gap.com/browse/product.do?pid=1182629002",
+   "image": "https://content.gapinc.com/b/0063/646/963/cn63646963.png?width=737"
   },
   {
    "store": "oldnavy",
@@ -392,30 +406,6 @@
   },
   {
    "store": "target",
-   "category": "Outerwear",
-   "brand": "Cat & Jack",
-   "name": "Kids' Hooded Puffer Jacket - Cat & Jack",
-   "price": 18.0,
-   "was": 30.0,
-   "pct": 0,
-   "ages": [
-    "kids",
-    "big"
-   ],
-   "gender": "unisex",
-   "note": "Sale ends today",
-   "source": "Target.com",
-   "url": "https://www.target.com/p/-/A-94468709",
-   "rating": 4.6,
-   "ratingCount": 52,
-   "reviews": [
-    "Well insulated; one parent found it too warm for a kid who runs hot",
-    "Most say sizing matches the chart; one found it snug in the shoulders",
-    "Good value for fall and early winter"
-   ]
-  },
-  {
-   "store": "target",
    "category": "Tops",
    "brand": "Cat & Jack",
    "name": "Toddler Boys' Holiday Sweatshirt - Cat & Jack",
@@ -429,7 +419,6 @@
    "gender": "boys",
    "note": "Sale ends Saturday",
    "source": "Target.com",
-   "url": "https://www.target.com/p/-/A-94683014",
    "rating": 4.8,
    "ratingCount": 59,
    "reviews": [
@@ -532,7 +521,8 @@
    "reviews": [
     "Recent reviews call it warm with lovely colors",
     "Several say it fits true to size"
-   ]
+   ],
+   "image": "https://target.scene7.com/is/image/Target/GUEST_dbbdb98b-99b3-466d-b59f-423d6945cd2c?wid=800&hei=800&fmt=pjpeg"
   },
   {
    "store": "target",
@@ -549,8 +539,7 @@
    ],
    "gender": "unisex",
    "note": "Sale ends Monday",
-   "source": "Target.com",
-   "url": "https://www.target.com/p/-/A-1001702663"
+   "source": "Target.com"
   },
   {
    "store": "target",
@@ -567,8 +556,7 @@
    ],
    "gender": "unisex",
    "note": "Sold by Primary on Target",
-   "source": "Target.com",
-   "url": "https://www.target.com/p/-/A-1001974632"
+   "source": "Target.com"
   },
   {
    "store": "carters",
@@ -614,7 +602,8 @@
    "gender": "girls",
    "note": "Carter's 50% off sitewide",
    "source": "Carters.com",
-   "url": "https://www.carters.com/p/baby-girl-denim-patch-overalls-light-wash/V_1U528410"
+   "url": "https://www.carters.com/p/baby-girl-denim-patch-overalls-light-wash/V_1U528410",
+   "image": "https://dw.cartersstorefront.com/dw/image/v2/AAMK_PRD/on/demandware.static/-/Sites-carters_master_catalog/default/dwbb815b51/productimages/1U528410.jpg?sw=1000"
   },
   {
    "store": "carters",
@@ -632,7 +621,8 @@
    "source": "Carters.com",
    "url": "https://www.carters.com/p/toddler-boy-truck-100-percent-cotton-snug-fit-4-piece-pajamas-green/V_2U049310",
    "rating": 4.8,
-   "ratingCount": 0
+   "ratingCount": 0,
+   "image": "https://dw.cartersstorefront.com/dw/image/v2/AAMK_PRD/on/demandware.static/-/Sites-carters_master_catalog/default/dwc6d40c27/productimages/2U049310.jpg?sw=1000"
   },
   {
    "store": "hanna",
@@ -905,7 +895,9 @@
    "note": "Clearance; price varies by size/color",
    "source": "Walmart.com",
    "rating": 4.7,
-   "ratingCount": 9227
+   "ratingCount": 9227,
+   "url": "https://www.walmart.com/ip/Wonder-Nation-Girls-Kid-Tough-Leggings-Sizes-4-18-Plus/20100566300",
+   "image": "https://i5.walmartimages.com/seo/Wonder-Nation-Girls-Kid-Tough-Leggings-Sizes-4-18-Plus_d393890c-2f06-4db5-a987-c39451b55217.024749ec92af16c20cf3316b1e5758d8.jpeg?odnHeight=800&odnWidth=800&odnBg=FFFFFF"
   },
   {
    "store": "walmart",
@@ -959,7 +951,9 @@
    "note": "Clearance",
    "source": "Walmart.com",
    "rating": 4.8,
-   "ratingCount": 1371
+   "ratingCount": 1371,
+   "url": "https://www.walmart.com/ip/Wonder-Nation-Girls-Play-Dress-and-Bike-Short-2-Piee-Ser-Sizes-4-18-Plus/19585523029",
+   "image": "https://i5.walmartimages.com/seo/Wonder-Nation-Girls-Play-Dress-and-Bike-Short-2-Piee-Ser-Sizes-4-18-Plus_ac26aeba-f862-47de-88bb-574f1f4dd82a.483aaf69cf8422fd08750d7086a66b18.jpeg?odnHeight=800&odnWidth=800&odnBg=FFFFFF"
   },
   {
    "store": "walmart",
@@ -977,7 +971,9 @@
    "note": "Clearance",
    "source": "Walmart.com",
    "rating": 4.8,
-   "ratingCount": 1034
+   "ratingCount": 1034,
+   "url": "https://www.walmart.com/ip/Wonder-Nation-Toddler-Boys-Track-Pants-Sizes-18M-5T/19617405786",
+   "image": "https://i5.walmartimages.com/seo/Wonder-Nation-Toddler-Boys-Track-Pants-Sizes-18M-5T_f3feea90-fa73-490d-9338-0d031e9cd112.4dfd0a12acaa7e5e35d9e33187e8b5c9.jpeg?odnHeight=800&odnWidth=800&odnBg=FFFFFF"
   },
   {
    "store": "walmart",
@@ -1013,7 +1009,9 @@
    "note": "Reduced price",
    "source": "Walmart.com",
    "rating": 4.7,
-   "ratingCount": 1231
+   "ratingCount": 1231,
+   "url": "https://www.walmart.com/ip/Athletic-Works-Baby-and-Toddler-Bungee-Knit-Jogger-Sneakers/17579962877",
+   "image": "https://i5.walmartimages.com/seo/Athletic-Works-Baby-and-Toddler-Bungee-Knit-Jogger-Sneakers_5c22fd7f-a3bc-44f0-b2dd-a67b5df8395f.801e6f063349a277c570ec765a835af5.jpeg?odnHeight=800&odnWidth=800&odnBg=FFFFFF"
   },
   {
    "store": "walmart",
@@ -1030,7 +1028,9 @@
    "note": "Clearance",
    "source": "Walmart.com",
    "rating": 4.7,
-   "ratingCount": 213
+   "ratingCount": 213,
+   "url": "https://www.walmart.com/ip/Levi-s-Boys-511-Slim-Fit-Performance-Shorts-Sizes-4-20/254428371",
+   "image": "https://i5.walmartimages.com/seo/Levi-s-Boys-511-Slim-Fit-Performance-Shorts-Sizes-4-20_a51d30b5-d52e-4ac9-b209-a3e88bf9a012.65de24e2777c57b561ce613b4d0627d8.jpeg?odnHeight=800&odnWidth=800&odnBg=FFFFFF"
   },
   {
    "store": "walmart",
@@ -1214,6 +1214,6 @@
    "detail": "40% off select styles + 20% off everything else"
   }
  ],
- "builtAt": 1796173845615,
- "rev": 1796173845615
+ "builtAt": 1796175156800,
+ "rev": 1796175156800
 }
