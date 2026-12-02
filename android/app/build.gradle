@@ -1,4 +1,5 @@
 plugins { id 'com.android.application' }
+def runNum = (System.getenv('GITHUB_RUN_NUMBER') ?: '1').toInteger()
 android {
     namespace 'com.splitrealities.kidsclothesdeals'
     compileSdk 35
@@ -6,8 +7,8 @@ android {
         applicationId 'com.splitrealities.kidsclothesdeals'
         minSdk 24
         targetSdk 35
-        versionCode (System.getenv('GITHUB_RUN_NUMBER') ?: '1') as int
-        versionName "1.0." + (System.getenv('GITHUB_RUN_NUMBER') ?: '0')
+        versionCode = runNum
+        versionName = "1.0." + runNum
     }
     signingConfigs {
         release {
