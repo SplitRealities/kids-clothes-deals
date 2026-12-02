@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kids Clothes Deal Tracker</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: practical shopping tool, newspaper-graphics clarity, quick to scan on a phone
+   IDEA: a metro map — each store is a coloured line, deals are stops along it (same as the electronics tracker)
+   PICTURE: the deal board itself; a thick store line with station dots as the filter, price cards with discount meters
+   COLOUR and TYPE: white / #0e1116 night, store line colours, black ink; Figtree 800 + Figtree
+   LAYOUT: modest title, store line, list tabs, search + filter panel, then card grid; one column under 600px */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1116);--ink:light-dark(#111,#eef1f5);--mute:light-dark(#5b6370,#9aa3b0);--card:light-dark(#fff,#161a21);--line:light-dark(#e3e6ea,#262c36);--soft:light-dark(#f4f6f8,#1b2029);
+--link:light-dark(#0a5cff,#7aa7ff);--hot:#e6261f;--gold:#ffb400;--other:light-dark(#111,#eef1f5)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(20px,3.5vw,48px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-weight:800;font-size:clamp(30px,5vw,46px);line-height:1.05;margin:0 0 6px;text-wrap:balance}
+.sub{color:var(--mute);margin:0;max-width:66ch}.sub b{color:var(--ink)}
+.metro{position:relative;margin:24px 0 8px;padding:0 4px;overflow-x:auto;scrollbar-width:thin}
+.track{display:flex;min-width:980px;position:relative;padding-top:6px}
+.track::before{content:"";position:absolute;left:30px;right:30px;top:22px;height:8px;border-radius:4px;background:var(--grad)}
+.stn{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;background:none;border:0;color:var(--ink);font:600 13px Figtree,sans-serif;cursor:pointer;padding:0 2px 6px;min-height:44px;position:relative;text-align:center;line-height:1.2}
+.dot{width:32px;height:32px;border-radius:50%;background:var(--bg);border:6px solid var(--c,var(--ink));transition:transform .15s}
+.stn[aria-pressed=true] .dot{background:var(--c,var(--ink));transform:scale(1.15)}
+.stn .n{font-size:13px;color:var(--mute);font-weight:400}
+.stn:focus-visible{outline:3px solid var(--link);outline-offset:2px;border-radius:8px}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:14px}
+input,select{font:16px Figtree,sans-serif;color:var(--ink);background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px}
+input[type=search]{flex:1 1 220px}
+input:focus-visible,select:focus-visible,button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--link);outline-offset:1px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:12px 0 2px}
+.chips.wrapr{flex-wrap:wrap;overflow:visible;padding-top:4px}
+.chip{flex:none;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 14px;min-height:40px;font:600 14px Figtree,sans-serif;cursor:pointer;white-space:nowrap}
+.chip .k{font-weight:400;color:var(--mute);margin-left:4px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip[aria-pressed=true] .k{color:inherit;opacity:.7}
+.chip:disabled{opacity:.4;cursor:default}
+.filters{margin-top:12px;border:1px solid var(--line);border-radius:14px;background:var(--soft)}
+.filters summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 16px;min-height:48px;font-weight:600}
+.filters summary::-webkit-details-marker{display:none}
+.filters summary .chev{transition:transform .15s;font-size:14px;color:var(--mute)}
+.filters[open] summary .chev{transform:rotate(180deg)}
+.badge{display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 6px;border-radius:11px;background:var(--link);color:#fff;font-size:13px;margin-left:6px}
+.badge[hidden]{display:none}
+.fbody{padding:4px 16px 16px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px 28px}
+.fgroup h3{font-size:14px;font-weight:600;margin:6px 0 2px;color:var(--mute)}
+.fgroup .hint{font-size:13px;color:var(--mute);margin:2px 0 0}
+.fgroup.wide{grid-column:1/-1}
+.active{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}
+.pill{display:inline-flex;align-items:center;gap:6px;border-radius:999px;background:var(--soft);border:1px solid var(--line);padding:4px 6px 4px 12px;font-size:14px}
+.pill button{border:0;background:none;color:var(--mute);font-size:18px;width:30px;height:30px;border-radius:50%;cursor:pointer;line-height:1}
+.clear{border:0;background:none;color:var(--link);font:600 14px Figtree,sans-serif;cursor:pointer;min-height:36px;padding:0 6px}
+.views{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:4px;margin-top:10px}
+.view{border:0;background:none;color:var(--ink);font:600 15px Figtree,sans-serif;min-height:44px;border-radius:9px;cursor:pointer;padding:4px 6px;line-height:1.2}
+.view .k{display:block;font-weight:400;font-size:13px;color:var(--mute)}
+.view[aria-selected=true]{background:var(--card);box-shadow:0 1px 3px rgba(0,0,0,.18)}
+.view.x[aria-selected=true]{background:var(--hot);color:#fff}.view.x[aria-selected=true] .k{color:#fff;opacity:.85}
+.xset{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin-top:12px;padding:12px 14px;border-radius:12px;border:2px solid var(--hot);font-size:15px}
+.xset[hidden]{display:none}.xset b{color:var(--hot)}
+.xset select{min-height:40px;padding:6px 10px}
+.xbadge{display:inline-block;background:var(--hot);color:#fff;font-size:12px;font-weight:600;border-radius:6px;padding:2px 8px;margin-right:6px;vertical-align:2px}
+.newb{display:inline-block;background:var(--gold);color:#111;font-size:12px;font-weight:600;border-radius:6px;padding:2px 8px;vertical-align:2px;margin-right:6px}
+.card.ex{border:2px solid var(--hot)}
+.count{color:var(--mute);font-size:14px;margin:14px 0 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:14px;margin-top:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 16px 14px;display:flex;flex-direction:column;gap:8px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.store{display:inline-flex;align-items:center;gap:7px;font-weight:600;font-size:14px}
+.store i{width:12px;height:12px;border-radius:50%;background:var(--c);flex:none}
+.cat{font-size:13px;color:var(--mute);text-align:right}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:12px;font-weight:600;border-radius:6px;padding:2px 8px;background:var(--soft);border:1px solid var(--line);color:var(--mute)}
+.name{font-weight:600;font-size:17px;line-height:1.3;margin:2px 0 0}
+.price{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.now{font-weight:800;font-size:30px;line-height:1;white-space:nowrap}
+.was{color:var(--mute);text-decoration:line-through;white-space:nowrap}
+.save{font-weight:600;font-size:14px;white-space:nowrap}
+.meter{height:8px;border-radius:4px;background:var(--soft);overflow:hidden}
+.meter span{display:block;height:100%;background:var(--c);border-radius:4px}
+.rate.none{font-size:13px;color:var(--mute);margin:0}
+.revs{border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:2px 0}
+.revs summary{list-style:none;display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;min-height:44px;cursor:pointer;font-size:14px;padding:4px 0}
+.revs summary::-webkit-details-marker{display:none}
+.revs summary .more{margin-left:auto;color:var(--link);font-weight:600;white-space:nowrap}
+.revs[open] summary .more::after{content:" ▴"}.revs:not([open]) summary .more::after{content:" ▾"}
+.revs summary .sub2{color:var(--mute)}
+.stars{position:relative;display:inline-block;font-size:16px;line-height:1;color:var(--line);letter-spacing:1px}
+.stars::before{content:"★★★★★"}
+.stars span{position:absolute;top:0;left:0;bottom:0;overflow:hidden;color:var(--gold);white-space:nowrap}
+.stars span::before{content:"★★★★★"}
+.revs .body{padding:0 0 10px;font-size:14px}
+.revs ul{margin:0;padding:0 0 0 18px;display:grid;gap:6px}
+.revs .who{color:var(--mute);margin:8px 0 0;font-size:13px}
+.revs a{color:var(--link);font-weight:600;text-decoration:none;display:inline-block;padding:6px 0}
+.note{font-size:14px;color:var(--mute);margin:0}
+.note.hot{color:var(--hot);font-weight:600}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:auto;padding-top:6px}
+.go{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:10px;background:var(--ink);color:var(--bg);font-weight:600;text-decoration:none;font-size:15px}
+.star{width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;font-size:20px;line-height:1}
+.star[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#111}
+.src{font-size:13px;color:var(--mute)}
+.empty{padding:40px 16px;text-align:center;color:var(--mute);border:1px dashed var(--line);border-radius:14px;grid-column:1/-1}
+h2{font-size:24px;font-weight:800;margin:0 0 10px}
+.sales{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:10px}
+.sales li{border-left:6px solid var(--c);background:var(--soft);border-radius:0 10px 10px 0;padding:10px 14px}
+.sales b{display:block}.sales span{font-size:14px;color:var(--mute)}
+.alt{background:var(--soft)}
+.fine{font-size:14px;color:var(--mute);max-width:75ch}.fine p{margin:0 0 8px}
+@media(max-width:600px){.now{font-size:28px}.ctrl select{flex:1 1 100%}}
+@media(prefers-reduced-motion:reduce){.dot,.filters summary .chev{transition:none}}
+</style></head><body>
+<header class="band"><div class="wrap">
+<h1>Kids' clothing deals, every store, one list</h1>
+<p class="sub">Updated <b id="upd"></b><span id="live"></span> · Target, Walmart, Amazon, Old Navy, Gap, Carter's, The Children's Place, Kohl's, H&amp;M, plus Hanna Andersson, Primary, REI and more. Pick a store on the line, switch to Extreme deals for 50%+ off, open a deal's ratings for what shoppers say, or use Filters for age, girls/boys, brand, price and discount.</p>
+<nav class="metro" aria-label="Filter by store"><div class="track" id="track"></div></nav>
+<div class="views" id="views" role="tablist" aria-label="Lists"></div>
+<div class="xset" id="xset" hidden><span><b>Extreme deals</b> are</span>
+<label><select id="xpct" aria-label="Minimum discount for extreme deals"><option value="40">40%</option><option value="50">50%</option><option value="60">60%</option><option value="70">70%</option></select> off or more</label>
+<label style="display:flex;gap:8px;align-items:center;min-height:40px"><input type="checkbox" id="xlow" style="width:22px;height:22px;min-height:0;accent-color:var(--hot)"> or a lowest-price-ever deal</label></div>
+<div class="ctrl">
+<input type="search" id="q" placeholder="Search deals, e.g. puffer, pajamas, jeans" aria-label="Search deals">
+<select id="sort" aria-label="Sort"><option value="pct">Biggest % off</option><option value="amt">Most $ saved</option><option value="low">Lowest price</option><option value="high">Highest price</option><option value="rating">Top rated</option><option value="az">Name A–Z</option></select>
+</div>
+<div class="chips" id="ages" role="group" aria-label="Age and size"></div>
+<div class="chips" id="cats" role="group" aria-label="Category"></div>
+<details class="filters" id="fp">
+<summary><span>Filters<span class="badge" id="fcount" hidden></span></span><span class="chev" aria-hidden="true">▼</span></summary>
+<div class="fbody">
+<div class="fgroup"><h3>Girls / boys</h3><div class="chips wrapr" id="gen" role="group" aria-label="Girls or boys"></div><p class="hint">Girls and Boys also show unisex items.</p></div>
+<div class="fgroup"><h3>Price</h3><div class="chips wrapr" id="price" role="group" aria-label="Price range"></div></div>
+<div class="fgroup"><h3>Discount</h3><div class="chips wrapr" id="disc" role="group" aria-label="Minimum discount"></div></div>
+<div class="fgroup"><h3>Customer rating</h3><div class="chips wrapr" id="rate" role="group" aria-label="Customer rating"></div></div>
+<div class="fgroup"><h3>Show only</h3><div class="chips wrapr" id="tog" role="group" aria-label="Show only"></div></div>
+<div class="fgroup wide"><h3>Brand</h3><div class="chips wrapr" id="brands" role="group" aria-label="Brand"></div></div>
+</div>
+</details>
+<div class="active" id="active"></div>
+<p class="count" id="count" aria-live="polite"></p>
+<main class="grid" id="grid"></main>
+</div></header>
+<section class="band alt"><div class="wrap">
+<h2>Store-wide sales and promo codes</h2>
+<ul class="sales" id="sales"></ul>
+</div></section>
+<footer class="band"><div class="wrap fine">
+<p>Prices come from store pages and deal editors on the update date. Kids' sizes and colors sell out fast and prices change by the hour, so check the price at the store before you buy. Ratings are the store's own customer ratings where the product page shows them. "Shop" opens the product, or a search for it at the store.</p>
+<p>Your watchlist and filter choices are saved on this device only.</p>
+</div></footer>
+<script>
+{
+const DATA_URL="https://raw.githubusercontent.com/SplitRealities/kids-clothes-deals/main/deals.json";
+const SNAP=/*SNAP*/{};
+const STORES={
+ target:{n:"Target",c:"#e6261f",u:"https://www.target.com/s?searchTerm="},
+ walmart:{n:"Walmart",c:"#0071dc",u:"https://www.walmart.com/search?q="},
+ amazon:{n:"Amazon",c:"#ff9900",u:"https://www.amazon.com/s?k="},
+ oldnavy:{n:"Old Navy",c:"#1f3d7a",u:"https://oldnavy.gap.com/browse/search.do?searchText="},
+ gap:{n:"Gap Kids",c:"#6b7fa8",u:"https://www.gap.com/browse/search.do?searchText="},
+ carters:{n:"Carter's",c:"#00a3e0",u:"https://www.carters.com/search?q="},
+ childrensplace:{n:"Children's Place",c:"#14a38b",u:"https://www.childrensplace.com/us/search/"},
+ kohls:{n:"Kohl's",c:"#8a1538",u:"https://www.kohls.com/search.jsp?search="},
+ hm:{n:"H&M",c:"#c8102e",u:"https://www2.hm.com/en_us/search-results.html?q="},
+ hanna:{n:"Hanna Andersson",c:"var(--other)",u:"https://www.hannaandersson.com/search?q="},
+ primary:{n:"Primary",c:"var(--other)",u:"https://www.primary.com/search?q="},
+ abercrombie:{n:"Abercrombie Kids",c:"var(--other)",u:"https://www.abercrombie.com/shop/us/search?searchTerm="},
+ burtsbees:{n:"Burt's Bees Baby",c:"var(--other)",u:"https://www.burtsbeesbaby.com/search?q="},
+ rei:{n:"REI",c:"var(--other)",u:"https://www.rei.com/search?q="},
+ adidas:{n:"adidas",c:"var(--other)",u:"https://www.adidas.com/us/search?q="},
+ janieandjack:{n:"Janie and Jack",c:"var(--other)",u:"https://www.janieandjack.com/search?q="},
+ boden:{n:"Mini Boden",c:"var(--other)",u:"https://www.boden.com/en-us/search?q="},
+ nordstrom:{n:"Nordstrom",c:"var(--other)",u:"https://www.nordstrom.com/sr?keyword="},
+ macys:{n:"Macy's",c:"var(--other)",u:"https://www.macys.com/shop/search?keyword="},
+ zappos:{n:"Zappos",c:"var(--other)",u:"https://www.zappos.com/search?term="},
+ other:{n:"Other",c:"var(--other)",u:"https://www.google.com/search?tbm=shop&q="}
+};
+const MAIN=["target","walmart","amazon","oldnavy","gap","carters","childrensplace","kohls","hm"];
+const LINE=[["all","All stores"],...MAIN.map(k=>[k]),["other","Others"]];
+const AGES=[["baby","Baby 0–24m"],["toddler","Toddler 2T–5T"],["kids","Kids 4–7"],["big","Big kids 8–16"]];
+const CATS=["Tops","Bottoms","Dresses","Outerwear","Pajamas","Sets","Shoes","Accessories"];
+const GENS=[["girls","Girls"],["boys","Boys"],["unisex","Unisex only"]];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $=s=>document.querySelector(s);
+const money=n=>"$"+n.toLocaleString("en-US",{minimumFractionDigits:n%1?2:0,maximumFractionDigits:2});
+function mk(r){
+ const s=String(r.store||"other").toLowerCase();const now=+r.price||0,was=+r.was||0,p0=+r.pct||0;
+ const name=String(r.name||"").slice(0,160),note=String(r.note||"").slice(0,200);
+ const pct=was>now?Math.round((was-now)/was*100):p0;const amt=was>now?was-now:(p0?now/(1-p0/100)-now:0);
+ let ages=(Array.isArray(r.ages)?r.ages:[]).map(String).filter(a=>AGES.some(x=>x[0]===a));if(!ages.length)ages=["kids"];
+ const g=["girls","boys","unisex"].includes(r.gender)?r.gender:"unisex";
+ const cat=CATS.find(c=>c.toLowerCase()===String(r.category||"").toLowerCase())||"Accessories";
+ const rating=Math.min(5,Math.max(0,+r.rating||0)),rc=Math.max(0,Math.round(+r.ratingCount||0));
+ const reviews=(Array.isArray(r.reviews)?r.reviews:[]).slice(0,5).map(x=>String(typeof x==="object"&&x?x.text||"":x).slice(0,200)).filter(Boolean);
+ const url=/^https:\/\//.test(String(r.url||""))?String(r.url):"";
+ return{id:s+"-"+name.replace(/\W+/g,"").slice(0,40),s:STORES[s]?s:"other",cat,brand:String(r.brand||"Other").slice(0,40),name,now,was,pct,amt,note,src:String(r.source||"").slice(0,60),ages,g,rating,rc,reviews,url,
+  soon:/ends today|ends tonight|today only|last day|ends monday|through dec \d|hours left/i.test(note),low:/lowest|all-time low|record low/i.test(note),code:/code /i.test(note)}}
+let D=[],SALES=[],UPDATED="";
+function setData(data){
+ if(!data||!Array.isArray(data.deals))return false;
+ const out=[];for(const r of data.deals.slice(0,800)){try{const d=mk(r);if(d.name&&d.now>0)out.push(d)}catch(e){}}
+ if(!out.length)return false;
+ D=out;UPDATED=String(data.updated||"");
+ SALES=(Array.isArray(data.sales)?data.sales:[]).slice(0,40).filter(x=>x&&x.title).map(x=>[MAIN.includes(x.store)?x.store:"other",String(x.title),String(x.detail||"")]);
+ return true}
+const PRICES=[["any","Any",0,1e9],["u10","Under $10",0,10],["10","$10–25",10,25],["25","$25–50",25,50],["50","$50+",50,1e9]];
+const DISC=[[0,"Any"],[20,"20%+"],[30,"30%+"],[40,"40%+"],[50,"50%+"],[60,"60%+"],[70,"70%+"]];
+const RATES=[["any","Any"],["has","Has a rating"],["4","4★ and up"],["4.5","4.5★ and up"]];
+const rateOk=(d,k)=>k==="any"?true:k==="has"?(d.rating>0||d.rc>0):d.rating>=+k;
+const TOG=[["soon","Ending soon"],["low","Lowest price ever"],["code","Needs promo code"]];
+const isMain=s=>MAIN.includes(s);
+const colorOf=k=>k==="all"||k==="other"?"var(--other)":STORES[k].c;
+const nameOf=k=>k==="all"?"All stores":k==="other"?"Others":STORES[k].n;
+const inStore=(d,k)=>k==="all"||(k==="other"?!isMain(d.s):d.s===k);
+const genOk=(d,gs)=>!gs.length||gs.some(g=>g==="unisex"?d.g==="unisex":(d.g===g||d.g==="unisex"));
+const ls=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem(k)||"null");localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}};
+let watch=new Set(ls("kcdWatch")||[]);
+const fresh=()=>({view:"all",xpct:50,xlow:true,store:"all",ages:[],gens:[],cats:[],brands:[],price:"any",disc:0,rate:"any",tog:[],q:"",sort:"pct"});
+let st=Object.assign(fresh(),ls("kcdPrefs")||{});st.q="";
+const save=()=>ls("kcdPrefs",st);
+const isX=d=>d.pct>=st.xpct||(st.xlow&&d.low);
+const seenX=new Set(ls("kcdSeenX")||[]);const firstVisit=!ls("kcdSeenX");
+const isNew=d=>!firstVisit&&isX(d)&&!seenX.has(d.id);
+const inView=d=>st.view==="all"||(st.view==="extreme"?isX(d):watch.has(d.id));
+const tg=(a,v)=>a.includes(v)?a.filter(x=>x!==v):[...a,v];
+function match(d,skip){
+ const p=PRICES.find(x=>x[0]===st.price)||PRICES[0];const q=st.q.trim().toLowerCase();
+ return inView(d)&&(skip==="store"||inStore(d,st.store))
+  &&(skip==="age"||!st.ages.length||st.ages.some(a=>d.ages.includes(a)))
+  &&(skip==="gen"||genOk(d,st.gens))
+  &&(skip==="cat"||!st.cats.length||st.cats.includes(d.cat))
+  &&(skip==="brand"||!st.brands.length||st.brands.includes(d.brand))
+  &&(skip==="price"||(d.now>=p[2]&&d.now<p[3]))
+  &&(skip==="disc"||d.pct>=st.disc)
+  &&(skip==="rate"||rateOk(d,st.rate))
+  &&(skip==="tog"||st.tog.every(t=>d[t]))
+  &&(!q||(d.name+" "+d.cat+" "+d.brand+" "+STORES[d.s].n).toLowerCase().includes(q))}
+const cnt=(skip,f)=>D.filter(d=>match(d,skip)&&f(d)).length;
+function chip(attr,val,label,on,n){return `<button class="chip" data-${attr}="${esc(val)}" aria-pressed="${on}"${n===0&&!on?" disabled":""}>${esc(label)}${n!=null?`<span class="k">${n}</span>`:""}</button>`}
+function renderControls(){
+ const cols=LINE.map(([k])=>colorOf(k));const step=100/cols.length;
+ $("#track").style.setProperty("--grad","linear-gradient(90deg,"+cols.map((c,i)=>`${c} ${(i*step).toFixed(1)}% ${((i+1)*step).toFixed(1)}%`).join(",")+")");
+ $("#track").innerHTML=LINE.map(([k])=>`<button class="stn" data-k="${k}" aria-pressed="${st.store===k}" style="--c:${colorOf(k)}"><span class="dot"></span>${esc(nameOf(k))}<span class="n">${cnt("store",d=>inStore(d,k))}</span></button>`).join("");
+ $("#ages").innerHTML=chip("a","","All ages",!st.ages.length,null)+AGES.map(([k,l])=>chip("a",k,l,st.ages.includes(k),cnt("age",d=>d.ages.includes(k)))).join("");
+ $("#cats").innerHTML=chip("c","","All categories",!st.cats.length,null)+CATS.map(c=>chip("c",c,c,st.cats.includes(c),cnt("cat",d=>d.cat===c))).join("");
+ $("#gen").innerHTML=GENS.map(([k,l])=>chip("g2",k,l,st.gens.includes(k),cnt("gen",d=>genOk(d,[k])))).join("");
+ $("#price").innerHTML=PRICES.map(([k,l,a,b])=>chip("p",k,l,st.price===k,k==="any"?null:cnt("price",d=>d.now>=a&&d.now<b))).join("");
+ $("#disc").innerHTML=DISC.map(([v,l])=>chip("d",v,l,st.disc===v,v?cnt("disc",d=>d.pct>=v):null)).join("");
+ $("#rate").innerHTML=RATES.map(([k,l])=>chip("r",k,l,st.rate===k,k==="any"?null:cnt("rate",d=>rateOk(d,k)))).join("");
+ $("#tog").innerHTML=TOG.map(([k,l])=>chip("t",k,l,st.tog.includes(k),cnt("tog",d=>d[k]))).join("");
+ const nx=D.filter(isX).length,nn=D.filter(isNew).length;
+ $("#views").innerHTML=[["all","All deals",D.length+" deals"],["extreme","Extreme deals",nx+(nn?" · "+nn+" new":" deals")],["watch","My watchlist",watch.size+" saved"]].map(([k,l,s])=>`<button class="view${k==="extreme"?" x":""}" role="tab" data-v2="${k}" aria-selected="${st.view===k}">${l}<span class="k">${s}</span></button>`).join("");
+ $("#xset").hidden=st.view!=="extreme";
+ const brands=[...new Set(D.map(d=>d.brand))].sort((a,b)=>a.localeCompare(b));
+ $("#brands").innerHTML=brands.map(b=>chip("b",b,b,st.brands.includes(b),cnt("brand",d=>d.brand===b))).join("");
+ const P=[];
+ if(st.store!=="all")P.push(["store","",nameOf(st.store)]);
+ st.ages.forEach(a=>P.push(["age",a,AGES.find(x=>x[0]===a)[1]]));
+ st.cats.forEach(c=>P.push(["cat",c,c]));
+ st.gens.forEach(g=>P.push(["gen",g,GENS.find(x=>x[0]===g)[1]]));
+ st.brands.forEach(b=>P.push(["brand",b,b]));
+ if(st.price!=="any")P.push(["price","",PRICES.find(x=>x[0]===st.price)[1]]);
+ if(st.disc)P.push(["disc","",st.disc+"%+ off"]);
+ if(st.rate!=="any")P.push(["rate","",RATES.find(x=>x[0]===st.rate)[1]]);
+ st.tog.forEach(t=>P.push(["tog",t,TOG.find(x=>x[0]===t)[1]]));
+ const nf=st.gens.length+st.brands.length+(st.price!=="any")+(st.disc?1:0)+(st.rate!=="any")+st.tog.length;
+ $("#fcount").hidden=!nf;$("#fcount").textContent=nf;
+ $("#active").innerHTML=P.length?P.map(([g,v,l])=>`<span class="pill">${esc(l)}<button data-g="${g}" data-v="${esc(v)}" aria-label="Remove ${esc(l)}">×</button></span>`).join("")+`<button class="clear" id="clr">Clear all</button>`:"";
+}
+// rank: blend each rating with a neutral 3.8 by review count so one 5★ review can't outrank hundreds of 4.7s
+const rk=d=>d.rating?(d.rating*Math.min(d.rc||3,200)+3.8*5)/(Math.min(d.rc||3,200)+5):(d.rc?0.5:0);
+const SORTS={pct:(a,b)=>b.pct-a.pct||b.amt-a.amt,amt:(a,b)=>b.amt-a.amt,low:(a,b)=>a.now-b.now,high:(a,b)=>b.now-a.now,az:(a,b)=>a.name.localeCompare(b.name),rating:(a,b)=>(rk(b)-rk(a))||(b.rc-a.rc)||(b.pct-a.pct)};
+const AGEL={baby:"Baby",toddler:"Toddler",kids:"Kids 4–7",big:"Big kids"};
+function ratingHtml(d){
+ const S=STORES[d.s];
+ if(!d.rating&&!d.rc&&!d.reviews.length)return `<p class="rate none">No ${esc(S.n)} customer rating captured yet</p>`;
+ const sum=d.rating?`<span class="stars" role="img" aria-label="${d.rating} out of 5"><span style="width:${d.rating/5*100}%"></span></span><b>${d.rating.toFixed(1)}</b><span class="sub2">${d.rc?d.rc.toLocaleString("en-US")+" rating"+(d.rc===1?"":"s"):"store rating"}</span>`:d.rc?`<b>${d.rc.toLocaleString("en-US")} review${d.rc===1?"":"s"}</b><span class="sub2">no average shown</span>`:`<b>Shopper reviews</b>`;
+ const href=d.url||"";
+ return `<details class="revs"><summary>${sum}<span class="more">Reviews</span></summary><div class="body">${d.reviews.length?`<ul>${d.reviews.map(t=>`<li>${esc(t)}</li>`).join("")}</ul>`:`<p class="who" style="margin-top:0">No written review themes captured for this item yet.</p>`}<p class="who">${esc(S.n)} customer ratings${d.rating&&d.rc&&d.rc<5?" · only "+d.rc+" so far, so treat with care":""}.${d.reviews.length?" Summaries are paraphrased.":""}</p>${href?`<a href="${esc(href)}" target="_blank" rel="noopener">Read all reviews at ${esc(S.n)} ↗</a>`:""}</div></details>`}
+function renderGrid(){
+ const L=D.filter(d=>match(d)).sort(SORTS[st.sort]||SORTS.pct);
+ $("#count").textContent=L.length+(L.length===1?" deal":" deals")+" shown"+(st.view==="extreme"?" · extreme deals":st.view==="watch"?" · your watchlist":"");
+ $("#grid").innerHTML=L.length?L.map(d=>{const S=STORES[d.s];const on=watch.has(d.id);
+  const href=d.url||S.u+encodeURIComponent(d.name.replace(/\(.*?\)/g,"").trim());const X=isX(d);
+  return `<article class="card${X?" ex":""}" style="--c:${S.c}"><div class="top"><span class="store"><i></i>${esc(S.n)}</span><span class="cat">${esc(d.cat)}</span></div>
+  <h3 class="name">${X?`<span class="xbadge">Extreme</span>`:""}${isNew(d)?`<span class="newb">New</span>`:""}${esc(d.name)}</h3>
+  <div class="tags">${d.ages.map(a=>`<span class="tag">${AGEL[a]}</span>`).join("")}<span class="tag">${d.g==="unisex"?"Unisex":d.g==="girls"?"Girls":"Boys"}</span></div>
+  ${ratingHtml(d)}
+  <div class="price"><span class="now">${money(d.now)}</span>${d.was>d.now?`<span class="was">${money(d.was)}</span>`:""}${d.pct?`<span class="save">${d.pct}% off${d.amt?" · save "+money(Math.round(d.amt*100)/100):""}</span>`:`<span class="save">Sale price</span>`}</div>
+  ${d.pct?`<div class="meter" aria-hidden="true"><span style="width:${Math.min(d.pct,100)}%"></span></div>`:""}
+  ${d.note?`<p class="note${d.soon?" hot":""}">${esc(d.note)}</p>`:""}
+  <div class="foot"><span class="src">${d.src?"via "+esc(d.src):""}</span><span style="display:flex;gap:8px"><button class="star" data-id="${esc(d.id)}" aria-pressed="${on}" aria-label="${on?"Remove from":"Add to"} watchlist">${on?"★":"☆"}</button><a class="go" href="${esc(href)}" target="_blank" rel="noopener">Shop</a></span></div></article>`}).join("")
+  :`<div class="empty">${st.view==="watch"&&!watch.size?"Your watchlist is empty. Tap ☆ on any deal to save it.":st.view==="watch"?"None of your saved deals match these filters, or they've ended.":"No deals match these filters. Remove one above or clear all."}</div>`}
+function all(){save();renderControls();renderGrid();if(st.view==="extreme"||firstVisit)ls("kcdSeenX",[...new Set([...seenX,...D.filter(isX).map(d=>d.id)])])}
+function renderStatic(){$("#upd").textContent=UPDATED;$("#sales").innerHTML=SALES.map(([k,t,d])=>`<li style="--c:${colorOf(k)}"><b>${esc(t)}</b><span>${esc(d)}</span></li>`).join("")}
+$("#sort").value=st.sort;$("#xpct").value=String(st.xpct);$("#xlow").checked=st.xlow;
+$("#xpct").addEventListener("change",e=>{st.xpct=+e.target.value;all()});
+$("#xlow").addEventListener("change",e=>{st.xlow=e.target.checked;all()});
+if(window.innerWidth>=900)$("#fp").open=true;
+document.addEventListener("click",e=>{
+ const b=e.target.closest("button");if(!b)return;const x=b.dataset;
+ if("v2" in x)st.view=x.v2;
+ else if(b.classList.contains("stn"))st.store=x.k;
+ else if("a" in x)st.ages=x.a?tg(st.ages,x.a):[];
+ else if("c" in x)st.cats=x.c?tg(st.cats,x.c):[];
+ else if("g2" in x)st.gens=tg(st.gens,x.g2);
+ else if("p" in x)st.price=x.p;
+ else if("d" in x)st.disc=+x.d;
+ else if("t" in x)st.tog=tg(st.tog,x.t);
+ else if("r" in x)st.rate=x.r;
+ else if("b" in x)st.brands=tg(st.brands,x.b);
+ else if("g" in x){const g=x.g,v=x.v;if(g==="store")st.store="all";else if(g==="age")st.ages=tg(st.ages,v);else if(g==="cat")st.cats=tg(st.cats,v);else if(g==="gen")st.gens=tg(st.gens,v);else if(g==="brand")st.brands=tg(st.brands,v);else if(g==="price")st.price="any";else if(g==="disc")st.disc=0;else if(g==="rate")st.rate="any";else if(g==="tog")st.tog=tg(st.tog,v)}
+ else if(b.id==="clr"){const k={sort:st.sort,view:st.view,xpct:st.xpct,xlow:st.xlow};st=Object.assign(fresh(),k);$("#q").value=""}
+ else if(b.classList.contains("star")){watch.has(x.id)?watch.delete(x.id):watch.add(x.id);ls("kcdWatch",[...watch])}
+ else return;
+ all()});
+$("#q").addEventListener("input",e=>{st.q=e.target.value;renderControls();renderGrid()});
+$("#sort").addEventListener("change",e=>{st.sort=e.target.value;all()});
+const status=t=>{$("#live").textContent=t?" · "+t:""};
+setData(SNAP);
+const cached=ls("kcdData");if(cached&&cached.fetchedAt&&String(cached.updated)!==String(SNAP.updated)&&cached.fetchedAt>(+SNAP.builtAt||0))setData(cached);
+renderStatic();all();
+if(DATA_URL&&location.protocol!=="about:"){
+ status("checking for new deals…");
+ fetch(DATA_URL+"?t="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(data=>{
+  const prev=UPDATED;
+  if(setData(data)){data.fetchedAt=Date.now();ls("kcdData",data);renderStatic();all();status(UPDATED===prev?"up to date":"latest list loaded")}
+  else status("showing saved list")
+ }).catch(()=>status(cached?"offline · showing your last saved list":"showing the list built into this version"));
+}
+}
+</script>
+</body></html>

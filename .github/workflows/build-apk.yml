@@ -1,0 +1,42 @@
+name: Build APK
+on:
+  push:
+    branches: [main]
+    paths: ['android/**', 'page.template.html', 'scripts/**', '.github/workflows/build-apk.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '17' }
+      - uses: gradle/actions/setup-gradle@v4
+        with: { gradle-version: '8.14.3' }
+      - name: Bundle latest page and deals into the app
+        run: python3 scripts/build_page.py
+      - name: Decode signing key
+        env: { KEYSTORE_B64: '${{ secrets.KEYSTORE_B64 }}' }
+        run: |
+          if [ -n "$KEYSTORE_B64" ]; then echo "$KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/release.jks"; echo "KEYSTORE_PATH=$RUNNER_TEMP/release.jks" >> "$GITHUB_ENV"; fi
+      - name: Build APK (signed release if a key is configured, otherwise debug-signed)
+        working-directory: android
+        env:
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+        run: |
+          if [ -n "$KEYSTORE_PATH" ]; then gradle assembleRelease --no-daemon; else gradle assembleDebug --no-daemon; fi
+      - name: Name the APK
+        run: |
+          f=$(find android/app/build/outputs/apk -name '*.apk' ! -name '*unsigned*' | head -1)
+          cp "$f" KidsClothesDeals.apk
+      - uses: actions/upload-artifact@v4
+        with: { name: KidsClothesDeals-apk, path: KidsClothesDeals.apk }
+      - name: Publish as the "latest" release
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          gh release delete latest --yes --cleanup-tag 2>/dev/null || true
+          gh release create latest KidsClothesDeals.apk --title "Kids Clothes Deals (latest APK)" --notes "Install KidsClothesDeals.apk on Android. Built from commit ${GITHUB_SHA::7}. The app downloads the newest deals.json each time it opens."

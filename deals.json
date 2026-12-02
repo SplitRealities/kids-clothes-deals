@@ -1,0 +1,1201 @@
+{
+ "updated": "Dec 1, 2026",
+ "deals": [
+  {
+   "store": "gap",
+   "category": "Tops",
+   "brand": "Gap",
+   "name": "Kids VintageSoft Relaxed Zip Hoodie",
+   "price": 29.99,
+   "was": 54.95,
+   "pct": 0,
+   "ages": [
+    "kids",
+    "big"
+   ],
+   "gender": "unisex",
+   "note": "Extra 50% off at checkout shown on product page",
+   "source": "Gap.com",
+   "url": "https://www.gap.com/browse/product.do?pid=906350002",
+   "rating": 4.8,
+   "ratingCount": 14,
+   "reviews": [
+    "Very soft, cozy fleece for everyday wear",
+    "Sizing is mixed: some say roomy, others say it runs small",
+    "Shoppers like the color choices"
+   ]
+  },
+  {
+   "store": "gap",
+   "category": "Bottoms",
+   "brand": "Gap",
+   "name": "Kids Low Rise Stride Wide-Leg Jeans",
+   "price": 19.97,
+   "was": 59.95,
+   "pct": 0,
+   "ages": [
+    "kids",
+    "big"
+   ],
+   "gender": "girls",
+   "note": "Gap Cyber sale: 50% off everything",
+   "source": "Gap.com",
+   "url": "https://www.gap.com/browse/product.do?pid=819481002",
+   "rating": 4.7,
+   "ratingCount": 592,
+   "reviews": [
+    "Cute and true to size for most",
+    "Adjustable inner waistband and easy clasp are a hit",
+    "A few say the length runs a little short"
+   ]
+  },
+  {
+   "store": "gap",
+   "category": "Dresses",
+   "brand": "Gap",
+   "name": "Kids Denim Puff-Sleeve Dress",
+   "price": 16.97,
+   "was": 54.95,
+   "pct": 0,
+   "ages": [
+    "kids",
+    "big"
+   ],
+   "gender": "girls",
+   "note": "Final sale",
+   "source": "Gap.com",
+   "url": "https://www.gap.com/browse/product.do?pid=912154002",
+   "rating": 5.0,
+   "ratingCount": 1,
+   "reviews": [
+    "The one reviewer found it adorable for the first week of school"
+   ]
+  },
+  {
+   "store": "gap",
+   "category": "Accessories",
+   "brand": "Gap",
+   "name": "Kids Beanie & Gloves Set",
+   "price": 14.97,
+   "was": 44.95,
+   "pct": 0,
+   "ages": [
+    "kids",
+    "big"
+   ],
+   "gender": "unisex",
+   "note": "Gap Cyber sale: 50% off everything",
+   "source": "Gap.com",
+   "url": "https://www.gap.com/browse/product.do?pid=847877042",
+   "rating": 4.8,
+   "ratingCount": 22,
+   "reviews": [
+    "Warm, thick knit and good quality",
+    "Sizing is reliable across ages",
+    "Color matches the photos"
+   ]
+  },
+  {
+   "store": "gap",
+   "category": "Bottoms",
+   "brand": "Gap",
+   "name": "Kids Straight Jeans (light wash)",
+   "price": 12.97,
+   "was": 39.95,
+   "pct": 0,
+   "ages": [
+    "kids",
+    "big"
+   ],
+   "gender": "boys",
+   "note": "Gap Cyber sale: 50% off everything",
+   "source": "Gap.com",
+   "url": "https://www.gap.com/browse/product.do?pid=868384002",
+   "rating": 3.7,
+   "ratingCount": 18,
+   "reviews": [
+    "Most common complaint: the front pockets aren't real pockets",
+    "Fit and adjustable waist are praised",
+    "Fabric holds up to wear"
+   ]
+  },
+  {
+   "store": "gap",
+   "category": "Outerwear",
+   "brand": "Gap",
+   "name": "Kids Relaxed Barn Jacket",
+   "price": 39.99,
+   "was": 79.95,
+   "pct": 0,
+   "ages": [
+    "kids",
+    "big"
+   ],
+   "gender": "unisex",
+   "note": "Gap Cyber sale: 50% off everything",
+   "source": "Gap.com",
+   "url": "https://www.gap.com/browse/product.do?pid=912205012",
+   "rating": 5.0,
+   "ratingCount": 1,
+   "reviews": [
+    "Sturdy, well-made cotton canvas",
+    "The reviewer would prefer a canvas collar to corduroy"
+   ]
+  },
+  {
+   "store": "gap",
+   "category": "Shoes",
+   "brand": "Gap",
+   "name": "Kids Cow Print Sneakers",
+   "price": 14.97,
+   "was": 44.95,
+   "pct": 0,
+   "ages": [
+    "toddler",
+    "kids",
+    "big"
+   ],
+   "gender": "girls",
+   "note": "Gap Cyber sale: 50% off everything",
+   "source": "Gap.com",
+   "url": "https://www.gap.com/browse/product.do?pid=820694002",
+   "rating": 5.0,
+   "ratingCount": 1,
+   "reviews": [
+    "Comfortable enough for every day, per the one review"
+   ]
+  },
+  {
+   "store": "gap",
+   "category": "Pajamas",
+   "brand": "Gap",
+   "name": "Kids Recycled Pointelle PJ Set",
+   "price": 24.99,
+   "was": 49.95,
+   "pct": 0,
+   "ages": [
+    "kids",
+    "big"
+   ],
+   "gender": "girls",
+   "note": "Extra 50% off at checkout shown on product page",
+   "source": "Gap.com",
+   "url": "https://www.gap.com/browse/product.do?pid=908916002",
+   "rating": 0,
+   "ratingCount": 2
+  },
+  {
+   "store": "gap",
+   "category": "Pajamas",
+   "brand": "Gap",
+   "name": "Kids Organic Brushed Cotton PJ Set",
+   "price": 19.99,
+   "was": 39.95,
+   "pct": 0,
+   "ages": [
+    "kids",
+    "big"
+   ],
+   "gender": "boys",
+   "note": "Extra 50% off at checkout shown on product page",
+   "source": "Gap.com",
+   "url": "https://www.gap.com/browse/product.do?pid=912396012",
+   "rating": 0,
+   "ratingCount": 6
+  },
+  {
+   "store": "gap",
+   "category": "Bottoms",
+   "brand": "Gap",
+   "name": "Kids Uniform Skinny Khakis",
+   "price": 7.97,
+   "was": 34.95,
+   "pct": 0,
+   "ages": [
+    "kids",
+    "big"
+   ],
+   "gender": "boys",
+   "note": "Gap Cyber sale: 50% off everything",
+   "source": "Gap.com",
+   "url": "https://www.gap.com/browse/product.do?pid=859709022"
+  },
+  {
+   "store": "gap",
+   "category": "Pajamas",
+   "brand": "Gap",
+   "name": "Kids Recycled PJ Short Set",
+   "price": 16.97,
+   "was": 54.95,
+   "pct": 0,
+   "ages": [
+    "kids",
+    "big"
+   ],
+   "gender": "girls",
+   "note": "Gap Cyber sale: 50% off everything",
+   "source": "Gap.com",
+   "url": "https://www.gap.com/browse/product.do?pid=866304012"
+  },
+  {
+   "store": "gap",
+   "category": "Shoes",
+   "brand": "Gap",
+   "name": "Kids Vegan Suede Loafers",
+   "price": 24.99,
+   "was": 49.95,
+   "pct": 0,
+   "ages": [
+    "kids",
+    "big"
+   ],
+   "gender": "boys",
+   "note": "Gap Cyber sale: 50% off everything",
+   "source": "Gap.com",
+   "url": "https://www.gap.com/browse/product.do?pid=883783002"
+  },
+  {
+   "store": "oldnavy",
+   "category": "Outerwear",
+   "brand": "Old Navy",
+   "name": "Water-Resistant Puffer Jacket for Toddler Boys",
+   "price": 17.99,
+   "was": 44.99,
+   "pct": 0,
+   "ages": [
+    "toddler"
+   ],
+   "gender": "boys",
+   "note": "60% off Cyber Deal; app-only extra 15% off",
+   "source": "OldNavy.com"
+  },
+  {
+   "store": "oldnavy",
+   "category": "Outerwear",
+   "brand": "Old Navy",
+   "name": "Water-Resistant Puffer Jacket for Toddler Girls",
+   "price": 22.49,
+   "was": 44.99,
+   "pct": 0,
+   "ages": [
+    "toddler"
+   ],
+   "gender": "girls",
+   "note": "50% off Cyber Deal; extra 20% off $100+",
+   "source": "OldNavy.com"
+  },
+  {
+   "store": "oldnavy",
+   "category": "Outerwear",
+   "brand": "Old Navy",
+   "name": "Water-Resistant Puffer Jacket for Boys",
+   "price": 27.49,
+   "was": 54.99,
+   "pct": 0,
+   "ages": [
+    "kids",
+    "big"
+   ],
+   "gender": "boys",
+   "note": "Best seller · 50% off Cyber Deal; extra 20% off $100+",
+   "source": "OldNavy.com"
+  },
+  {
+   "store": "oldnavy",
+   "category": "Outerwear",
+   "brand": "Old Navy",
+   "name": "Loose Canvas Barn Jacket for Boys",
+   "price": 19.99,
+   "was": 49.99,
+   "pct": 0,
+   "ages": [
+    "kids",
+    "big"
+   ],
+   "gender": "boys",
+   "note": "60% off Cyber Deal; extra 20% off $100+",
+   "source": "OldNavy.com"
+  },
+  {
+   "store": "oldnavy",
+   "category": "Outerwear",
+   "brand": "Old Navy",
+   "name": "Frost-Free Water-Resistant Puffer Vest for Boys",
+   "price": 14.79,
+   "was": 36.99,
+   "pct": 0,
+   "ages": [
+    "kids",
+    "big"
+   ],
+   "gender": "boys",
+   "note": "60% off Cyber Deal",
+   "source": "OldNavy.com"
+  },
+  {
+   "store": "oldnavy",
+   "category": "Outerwear",
+   "brand": "Old Navy",
+   "name": "Water-Resistant Puffer Vest for Toddler Boys",
+   "price": 11.99,
+   "was": 29.99,
+   "pct": 0,
+   "ages": [
+    "toddler"
+   ],
+   "gender": "boys",
+   "note": "60% off Cyber Deal",
+   "source": "OldNavy.com"
+  },
+  {
+   "store": "oldnavy",
+   "category": "Outerwear",
+   "brand": "Old Navy",
+   "name": "Faux-Fur Trim Parka Jacket for Toddler Girls",
+   "price": 24.99,
+   "was": 49.99,
+   "pct": 0,
+   "ages": [
+    "toddler"
+   ],
+   "gender": "girls",
+   "note": "50% off Cyber Deal",
+   "source": "OldNavy.com"
+  },
+  {
+   "store": "oldnavy",
+   "category": "Outerwear",
+   "brand": "Old Navy",
+   "name": "Gender-Neutral Non-Stretch Jean Jacket for Kids",
+   "price": 27.49,
+   "was": 54.99,
+   "pct": 0,
+   "ages": [
+    "kids",
+    "big"
+   ],
+   "gender": "unisex",
+   "note": "50% off Cyber Deal",
+   "source": "OldNavy.com"
+  },
+  {
+   "store": "target",
+   "category": "Outerwear",
+   "brand": "Cat & Jack",
+   "name": "Kids' Hooded Puffer Jacket - Cat & Jack",
+   "price": 18.0,
+   "was": 30.0,
+   "pct": 0,
+   "ages": [
+    "kids",
+    "big"
+   ],
+   "gender": "unisex",
+   "note": "Sale ends today",
+   "source": "Target.com",
+   "url": "https://www.target.com/p/-/A-94468709",
+   "rating": 4.6,
+   "ratingCount": 52,
+   "reviews": [
+    "Well insulated; one parent found it too warm for a kid who runs hot",
+    "Most say sizing matches the chart; one found it snug in the shoulders",
+    "Good value for fall and early winter"
+   ]
+  },
+  {
+   "store": "target",
+   "category": "Tops",
+   "brand": "Cat & Jack",
+   "name": "Toddler Boys' Holiday Sweatshirt - Cat & Jack",
+   "price": 10.5,
+   "was": 15.0,
+   "pct": 0,
+   "ages": [
+    "baby",
+    "toddler"
+   ],
+   "gender": "boys",
+   "note": "Sale ends Saturday",
+   "source": "Target.com",
+   "url": "https://www.target.com/p/-/A-94683014",
+   "rating": 4.8,
+   "ratingCount": 59,
+   "reviews": [
+    "Runs true to size",
+    "Soft, warm and well made",
+    "Cute Christmas designs"
+   ]
+  },
+  {
+   "store": "target",
+   "category": "Outerwear",
+   "brand": "Cat & Jack",
+   "name": "Kids' Snow Pants - Cat & Jack",
+   "price": 15.4,
+   "was": 22.0,
+   "pct": 0,
+   "ages": [
+    "kids",
+    "big"
+   ],
+   "gender": "unisex",
+   "note": "Clearance",
+   "source": "Target.com",
+   "rating": 4.6,
+   "ratingCount": 27
+  },
+  {
+   "store": "target",
+   "category": "Bottoms",
+   "brand": "Cat & Jack",
+   "name": "Girls' Mid-Rise Flare Jeans - Cat & Jack",
+   "price": 11.7,
+   "was": 18.0,
+   "pct": 0,
+   "ages": [
+    "kids",
+    "big"
+   ],
+   "gender": "girls",
+   "note": "Clearance",
+   "source": "Target.com",
+   "rating": 4.7,
+   "ratingCount": 480
+  },
+  {
+   "store": "target",
+   "category": "Bottoms",
+   "brand": "Cat & Jack",
+   "name": "Girls' Mid-Rise Floral Embroidered Cuff Wide Leg Jeans - Cat & Jack",
+   "price": 15.3,
+   "was": 18.0,
+   "pct": 0,
+   "ages": [
+    "kids",
+    "big"
+   ],
+   "gender": "girls",
+   "note": "Clearance",
+   "source": "Target.com",
+   "rating": 4.8,
+   "ratingCount": 67
+  },
+  {
+   "store": "target",
+   "category": "Pajamas",
+   "brand": "Wondershop",
+   "name": "Kids' Santa Print Microfleece Holiday Pajama Pants - Wondershop",
+   "price": 8.5,
+   "was": 0,
+   "pct": 0,
+   "ages": [
+    "kids",
+    "big"
+   ],
+   "gender": "unisex",
+   "note": "Clearance",
+   "source": "Target.com",
+   "rating": 4.7,
+   "ratingCount": 52
+  },
+  {
+   "store": "target",
+   "category": "Outerwear",
+   "brand": "Primary",
+   "name": "Primary Kids Lightweight Puffer Jacket",
+   "price": 40.75,
+   "was": 68.0,
+   "pct": 0,
+   "ages": [
+    "toddler",
+    "kids",
+    "big"
+   ],
+   "gender": "unisex",
+   "note": "Sold by Primary on Target",
+   "source": "Target.com",
+   "url": "https://www.target.com/p/-/A-1001613359",
+   "rating": 0,
+   "ratingCount": 0,
+   "reviews": [
+    "Recent reviews call it warm with lovely colors",
+    "Several say it fits true to size"
+   ]
+  },
+  {
+   "store": "target",
+   "category": "Outerwear",
+   "brand": "Primary",
+   "name": "Primary Kids Parka Puffer Coat",
+   "price": 58.8,
+   "was": 98.0,
+   "pct": 0,
+   "ages": [
+    "toddler",
+    "kids",
+    "big"
+   ],
+   "gender": "unisex",
+   "note": "Sale ends Monday",
+   "source": "Target.com",
+   "url": "https://www.target.com/p/-/A-1001702663"
+  },
+  {
+   "store": "target",
+   "category": "Tops",
+   "brand": "Primary",
+   "name": "Primary Kids Embroidered Sweatshirt",
+   "price": 17.25,
+   "was": 34.5,
+   "pct": 0,
+   "ages": [
+    "toddler",
+    "kids",
+    "big"
+   ],
+   "gender": "unisex",
+   "note": "Sold by Primary on Target",
+   "source": "Target.com",
+   "url": "https://www.target.com/p/-/A-1001974632"
+  },
+  {
+   "store": "carters",
+   "category": "Bottoms",
+   "brand": "OshKosh B'gosh",
+   "name": "OshKosh Baby Denim Overalls (3M–24M)",
+   "price": 13.16,
+   "was": 47.0,
+   "pct": 0,
+   "ages": [
+    "baby"
+   ],
+   "gender": "unisex",
+   "note": "Price with code CYBER30",
+   "source": "BuzzFeed"
+  },
+  {
+   "store": "carters",
+   "category": "Bottoms",
+   "brand": "OshKosh B'gosh",
+   "name": "OshKosh Baby Fleece Overalls (3M–24M)",
+   "price": 16.45,
+   "was": 47.0,
+   "pct": 0,
+   "ages": [
+    "baby"
+   ],
+   "gender": "unisex",
+   "note": "Price with code CYBER30",
+   "source": "BuzzFeed"
+  },
+  {
+   "store": "carters",
+   "category": "Bottoms",
+   "brand": "OshKosh B'gosh",
+   "name": "Baby Girl Denim Patch Overalls - Light Wash",
+   "price": 13.99,
+   "was": 47.0,
+   "pct": 0,
+   "ages": [
+    "baby"
+   ],
+   "gender": "girls",
+   "note": "Carter's 50% off sitewide",
+   "source": "Carters.com",
+   "url": "https://www.carters.com/p/baby-girl-denim-patch-overalls-light-wash/V_1U528410"
+  },
+  {
+   "store": "carters",
+   "category": "Pajamas",
+   "brand": "Carter's",
+   "name": "Toddler Boy Truck Snug Fit 4-Piece Pajamas",
+   "price": 9.99,
+   "was": 20.0,
+   "pct": 0,
+   "ages": [
+    "toddler"
+   ],
+   "gender": "boys",
+   "note": "Up to 70% off + extra 10% off baby essentials",
+   "source": "Carters.com",
+   "url": "https://www.carters.com/p/toddler-boy-truck-100-percent-cotton-snug-fit-4-piece-pajamas-green/V_2U049310",
+   "rating": 4.8,
+   "ratingCount": 0
+  },
+  {
+   "store": "hanna",
+   "category": "Pajamas",
+   "brand": "Hanna Andersson",
+   "name": "Holiday Dear Deer HannaJams Pajama Set",
+   "price": 25.0,
+   "was": 52.0,
+   "pct": 0,
+   "ages": [
+    "toddler",
+    "kids",
+    "big"
+   ],
+   "gender": "unisex",
+   "note": "50% off everything + extra 15% with code FUN15",
+   "source": "HannaAndersson.com",
+   "url": "https://www.hannaandersson.com/pajamas-kids/42067-75Z.html",
+   "rating": 0,
+   "ratingCount": 10565
+  },
+  {
+   "store": "hanna",
+   "category": "Pajamas",
+   "brand": "Hanna Andersson",
+   "name": "Dr. Seuss Grinch HannaJams Pajama Set",
+   "price": 26.0,
+   "was": 52.0,
+   "pct": 0,
+   "ages": [
+    "toddler",
+    "kids",
+    "big"
+   ],
+   "gender": "unisex",
+   "note": "50% off everything + extra 15% with code FUN15",
+   "source": "HannaAndersson.com",
+   "url": "https://www.hannaandersson.com/pajamas-kids/85178-7HE.html",
+   "rating": 0,
+   "ratingCount": 2438
+  },
+  {
+   "store": "hanna",
+   "category": "Pajamas",
+   "brand": "Hanna Andersson",
+   "name": "Holiday HannaJams Baby Sleeper",
+   "price": 23.0,
+   "was": 46.0,
+   "pct": 0,
+   "ages": [
+    "baby"
+   ],
+   "gender": "unisex",
+   "note": "50% off everything + extra 15% with code FUN15",
+   "source": "HannaAndersson.com",
+   "url": "https://www.hannaandersson.com/pajamas-baby/85242-4XJ.html",
+   "rating": 0,
+   "ratingCount": 52
+  },
+  {
+   "store": "hanna",
+   "category": "Pajamas",
+   "brand": "Hanna Andersson",
+   "name": "Holiday Flannel Pajama Set",
+   "price": 41.0,
+   "was": 82.0,
+   "pct": 0,
+   "ages": [
+    "toddler",
+    "kids",
+    "big"
+   ],
+   "gender": "unisex",
+   "note": "50% off everything + extra 15% with code FUN15",
+   "source": "HannaAndersson.com",
+   "url": "https://www.hannaandersson.com/pajamas-kids/82203-7JX.html",
+   "rating": 0,
+   "ratingCount": 385
+  },
+  {
+   "store": "hanna",
+   "category": "Dresses",
+   "brand": "Hanna Andersson",
+   "name": "Girls' Stripe Sleeve Embroidered Dress",
+   "price": 23.0,
+   "was": 50.0,
+   "pct": 0,
+   "ages": [
+    "kids",
+    "big"
+   ],
+   "gender": "girls",
+   "note": "Extra 15% with code FUN15",
+   "source": "Forbes"
+  },
+  {
+   "store": "burtsbees",
+   "category": "Pajamas",
+   "brand": "Burt's Bees Baby",
+   "name": "\"Bears on Ice\" Thermal Baby Sleeper (NB–24M)",
+   "price": 8.98,
+   "was": 19.95,
+   "pct": 0,
+   "ages": [
+    "baby"
+   ],
+   "gender": "unisex",
+   "note": "Price with code CM10",
+   "source": "BuzzFeed"
+  },
+  {
+   "store": "abercrombie",
+   "category": "Outerwear",
+   "brand": "Abercrombie Kids",
+   "name": "Boys' Ultra Hooded Faux Fur-Lined Puffer Jacket",
+   "price": 56.1,
+   "was": 110.0,
+   "pct": 0,
+   "ages": [
+    "big"
+   ],
+   "gender": "boys",
+   "note": "Price with code CYBERAF",
+   "source": "Forbes"
+  },
+  {
+   "store": "adidas",
+   "category": "Sets",
+   "brand": "adidas",
+   "name": "Originals 2-Piece Firebird Jacket & Pant Set",
+   "price": 26.4,
+   "was": 55.0,
+   "pct": 0,
+   "ages": [
+    "kids",
+    "big"
+   ],
+   "gender": "boys",
+   "note": "Extra 40% off with code CYBER, through Dec 2",
+   "source": "adidas.com"
+  },
+  {
+   "store": "rei",
+   "category": "Shoes",
+   "brand": "Columbia",
+   "name": "Columbia Fairbanks Snow Boots - Kids'",
+   "price": 59.99,
+   "was": 80.0,
+   "pct": 0,
+   "ages": [
+    "kids",
+    "big"
+   ],
+   "gender": "unisex",
+   "note": "",
+   "source": "REI.com",
+   "rating": 4.2,
+   "ratingCount": 11
+  },
+  {
+   "store": "rei",
+   "category": "Bottoms",
+   "brand": "The North Face",
+   "name": "The North Face On The Trail Pants - Boys'",
+   "price": 15.83,
+   "was": 55.0,
+   "pct": 0,
+   "ages": [
+    "kids",
+    "big"
+   ],
+   "gender": "boys",
+   "note": "",
+   "source": "REI.com"
+  },
+  {
+   "store": "rei",
+   "category": "Outerwear",
+   "brand": "Obermeyer",
+   "name": "Obermeyer Isla Insulated Jacket - Girls'",
+   "price": 73.83,
+   "was": 249.0,
+   "pct": 0,
+   "ages": [
+    "big"
+   ],
+   "gender": "girls",
+   "note": "",
+   "source": "REI.com"
+  },
+  {
+   "store": "childrensplace",
+   "category": "Outerwear",
+   "brand": "The Children's Place",
+   "name": "Girls Quilted Hooded Puffer Jacket",
+   "price": 19.99,
+   "was": 59.95,
+   "pct": 0,
+   "ages": [
+    "kids",
+    "big"
+   ],
+   "gender": "girls",
+   "note": "Final sale; extra 20% off clearance with code EXTRA20",
+   "source": "ChildrensPlace.com"
+  },
+  {
+   "store": "childrensplace",
+   "category": "Outerwear",
+   "brand": "The Children's Place",
+   "name": "Toddler Boys Hooded Puffer Jacket",
+   "price": 19.99,
+   "was": 59.95,
+   "pct": 0,
+   "ages": [
+    "toddler"
+   ],
+   "gender": "boys",
+   "note": "Final sale",
+   "source": "ChildrensPlace.com"
+  },
+  {
+   "store": "childrensplace",
+   "category": "Pajamas",
+   "brand": "The Children's Place",
+   "name": "Baby Matching Family Santa Sleigh Snug Fit Footed Pajamas",
+   "price": 7.99,
+   "was": 0,
+   "pct": 0,
+   "ages": [
+    "baby"
+   ],
+   "gender": "unisex",
+   "note": "Matching family pajamas",
+   "source": "ChildrensPlace.com"
+  },
+  {
+   "store": "childrensplace",
+   "category": "Pajamas",
+   "brand": "The Children's Place",
+   "name": "Boys Sports Dream Fleece Pajama Pants",
+   "price": 7.99,
+   "was": 0,
+   "pct": 0,
+   "ages": [
+    "kids",
+    "big"
+   ],
+   "gender": "boys",
+   "note": "Final sale",
+   "source": "ChildrensPlace.com"
+  },
+  {
+   "store": "walmart",
+   "category": "Bottoms",
+   "brand": "Wonder Nation",
+   "name": "Wonder Nation Girls Kid Tough Leggings (4–18 & Plus)",
+   "price": 1.23,
+   "was": 3.98,
+   "pct": 0,
+   "ages": [
+    "kids",
+    "big"
+   ],
+   "gender": "girls",
+   "note": "Clearance; price varies by size/color",
+   "source": "Walmart.com",
+   "rating": 4.7,
+   "ratingCount": 9227
+  },
+  {
+   "store": "walmart",
+   "category": "Sets",
+   "brand": "Garanimals",
+   "name": "Garanimals Baby & Toddler Boys Fleece Outfit Set",
+   "price": 7.79,
+   "was": 12.98,
+   "pct": 0,
+   "ages": [
+    "baby",
+    "toddler"
+   ],
+   "gender": "boys",
+   "note": "Clearance",
+   "source": "Walmart.com",
+   "rating": 4.8,
+   "ratingCount": 737
+  },
+  {
+   "store": "walmart",
+   "category": "Pajamas",
+   "brand": "Bluey",
+   "name": "Bluey Girls Short Sleeve Top and Short Pajama Set (4–12)",
+   "price": 5.82,
+   "was": 13.98,
+   "pct": 0,
+   "ages": [
+    "kids",
+    "big"
+   ],
+   "gender": "girls",
+   "note": "Clearance",
+   "source": "Walmart.com",
+   "rating": 4.6,
+   "ratingCount": 1616
+  },
+  {
+   "store": "walmart",
+   "category": "Sets",
+   "brand": "Wonder Nation",
+   "name": "Wonder Nation Girls Play Dress and Bike Short Set",
+   "price": 5.27,
+   "was": 9.98,
+   "pct": 0,
+   "ages": [
+    "kids",
+    "big"
+   ],
+   "gender": "girls",
+   "note": "Clearance",
+   "source": "Walmart.com",
+   "rating": 4.8,
+   "ratingCount": 1371
+  },
+  {
+   "store": "walmart",
+   "category": "Bottoms",
+   "brand": "Wonder Nation",
+   "name": "Wonder Nation Toddler Boys Track Pants (18M–5T)",
+   "price": 4.99,
+   "was": 6.98,
+   "pct": 0,
+   "ages": [
+    "baby",
+    "toddler"
+   ],
+   "gender": "boys",
+   "note": "Clearance",
+   "source": "Walmart.com",
+   "rating": 4.8,
+   "ratingCount": 1034
+  },
+  {
+   "store": "walmart",
+   "category": "Tops",
+   "brand": "SEGA",
+   "name": "Boys Sonic the Hedgehog Graphic T-Shirt (4–18)",
+   "price": 2.79,
+   "was": 7.98,
+   "pct": 0,
+   "ages": [
+    "kids",
+    "big"
+   ],
+   "gender": "boys",
+   "note": "Clearance; price varies by size",
+   "source": "Walmart.com",
+   "rating": 4.8,
+   "ratingCount": 14154
+  },
+  {
+   "store": "walmart",
+   "category": "Shoes",
+   "brand": "Athletic Works",
+   "name": "Athletic Works Baby & Toddler Bungee Knit Jogger Sneakers",
+   "price": 12.98,
+   "was": 14.98,
+   "pct": 0,
+   "ages": [
+    "baby",
+    "toddler"
+   ],
+   "gender": "unisex",
+   "note": "Reduced price",
+   "source": "Walmart.com",
+   "rating": 4.7,
+   "ratingCount": 1231
+  },
+  {
+   "store": "walmart",
+   "category": "Bottoms",
+   "brand": "Levi's",
+   "name": "Levi's Boys 511 Slim Performance Denim Shorts (8–18)",
+   "price": 7.56,
+   "was": 14.7,
+   "pct": 0,
+   "ages": [
+    "big"
+   ],
+   "gender": "boys",
+   "note": "Clearance",
+   "source": "Walmart.com",
+   "rating": 4.7,
+   "ratingCount": 213
+  },
+  {
+   "store": "walmart",
+   "category": "Sets",
+   "brand": "Disney Frozen",
+   "name": "Girls Elsa Graphic Hoodie and Pants Velvet Set (2–6)",
+   "price": 23.74,
+   "was": 38.99,
+   "pct": 0,
+   "ages": [
+    "toddler",
+    "kids"
+   ],
+   "gender": "girls",
+   "note": "Clearance",
+   "source": "Walmart.com",
+   "rating": 4.5,
+   "ratingCount": 273
+  },
+  {
+   "store": "kohls",
+   "category": "Pajamas",
+   "brand": "Jammies For Your Families",
+   "name": "Kids' Jammies For Your Families Matching Pajamas",
+   "price": 6.49,
+   "was": 12.99,
+   "pct": 0,
+   "ages": [
+    "kids",
+    "big"
+   ],
+   "gender": "unisex",
+   "note": "Extra 20% off with code SHOP20, or up to 40% with Kohl's mystery coupon",
+   "source": "Hip2Save"
+  },
+  {
+   "store": "hm",
+   "category": "Sets",
+   "brand": "H&M",
+   "name": "2-Piece Sweatshirt and Leggings Set",
+   "price": 9.99,
+   "was": 29.99,
+   "pct": 0,
+   "ages": [
+    "toddler",
+    "kids"
+   ],
+   "gender": "girls",
+   "note": "H&M kids sale",
+   "source": "HM.com"
+  },
+  {
+   "store": "hm",
+   "category": "Tops",
+   "brand": "H&M",
+   "name": "Oversized Printed Sweatshirt",
+   "price": 6.99,
+   "was": 22.99,
+   "pct": 0,
+   "ages": [
+    "kids",
+    "big"
+   ],
+   "gender": "unisex",
+   "note": "H&M kids sale",
+   "source": "HM.com"
+  },
+  {
+   "store": "hm",
+   "category": "Tops",
+   "brand": "H&M",
+   "name": "Printed Brushed-Inside Sweatshirt",
+   "price": 3.99,
+   "was": 9.99,
+   "pct": 0,
+   "ages": [
+    "toddler",
+    "kids"
+   ],
+   "gender": "unisex",
+   "note": "H&M kids sale",
+   "source": "HM.com"
+  },
+  {
+   "store": "hm",
+   "category": "Sets",
+   "brand": "H&M",
+   "name": "2-Piece Printed Sweatshirt and Joggers Set",
+   "price": 13.99,
+   "was": 29.99,
+   "pct": 0,
+   "ages": [
+    "toddler",
+    "kids"
+   ],
+   "gender": "unisex",
+   "note": "H&M kids sale",
+   "source": "HM.com"
+  },
+  {
+   "store": "hm",
+   "category": "Tops",
+   "brand": "H&M",
+   "name": "Long-Sleeved Printed Top",
+   "price": 2.99,
+   "was": 9.99,
+   "pct": 0,
+   "ages": [
+    "toddler",
+    "kids"
+   ],
+   "gender": "unisex",
+   "note": "H&M kids sale",
+   "source": "HM.com"
+  }
+ ],
+ "sales": [
+  {
+   "store": "gap",
+   "title": "Gap Kids Cyber sale",
+   "detail": "50% off everything, 60% off outerwear, sweaters, PJs and sweats online"
+  },
+  {
+   "store": "oldnavy",
+   "title": "Old Navy Cyber Deal",
+   "detail": "50–60% off kids and baby, plus extra 20% off $100+"
+  },
+  {
+   "store": "carters",
+   "title": "Carter's & OshKosh",
+   "detail": "50% off sitewide, up to 70% off; extra 30% off select styles with CYBER30"
+  },
+  {
+   "store": "target",
+   "title": "Target",
+   "detail": "50% off family pajamas; 40% off kids' sweatshirts, sweatpants and outerwear"
+  },
+  {
+   "store": "childrensplace",
+   "title": "The Children's Place",
+   "detail": "Extra 20–30% off clearance with EXTRA20 / CYBER30"
+  },
+  {
+   "store": "other",
+   "title": "Hanna Andersson",
+   "detail": "50% off everything + extra 15% with FUN15"
+  },
+  {
+   "store": "other",
+   "title": "Primary",
+   "detail": "40–50% off sitewide"
+  },
+  {
+   "store": "other",
+   "title": "Abercrombie Kids",
+   "detail": "40% off everything + extra 15% with CYBERAF"
+  },
+  {
+   "store": "other",
+   "title": "Burt's Bees Baby",
+   "detail": "Up to 60% off sitewide; extra 10% with CM10"
+  },
+  {
+   "store": "other",
+   "title": "adidas Kids",
+   "detail": "Extra 40% off with code CYBER through Dec 2"
+  },
+  {
+   "store": "other",
+   "title": "Janie and Jack",
+   "detail": "35% off, up to 50% off select styles"
+  },
+  {
+   "store": "kohls",
+   "title": "Kohl's",
+   "detail": "Jammies For Your Families from $6.49; extra 20% off with SHOP20"
+  },
+  {
+   "store": "other",
+   "title": "Mini Boden",
+   "detail": "40% off select styles + 20% off everything else"
+  }
+ ]
+}
