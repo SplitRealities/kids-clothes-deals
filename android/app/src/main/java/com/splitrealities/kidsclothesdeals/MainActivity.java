@@ -30,6 +30,7 @@ public class MainActivity extends Activity {
     private WebView web;
     private static final String BROWSER_UA =
         "Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36";
+    private static final String[] PROXY_HOSTS = { "hannaandersson.com", "cartersstorefront.com", "carters.com", "demandware.static" };
     private static final long CACHE_MAX_AGE_MS = 14L * 24 * 60 * 60 * 1000;
 
     @Override
@@ -71,14 +72,21 @@ public class MainActivity extends Activity {
         Uri u = req.getUrl();
         if (!"https".equals(u.getScheme())) return false;
         String host = u.getHost() == null ? "" : u.getHost();
-        if (host.endsWith("githubusercontent.com") || host.endsWith("googleapis.com") || host.endsWith("gstatic.com")) return false;
-        String accept = req.getRequestHeaders() == null ? null : req.getRequestHeaders().get("Accept");
-        if (accept != null && accept.startsWith("image/")) return true;
-        String path = u.getPath() == null ? "" : u.getPath().toLowerCase();
-        return path.matches(".*\\.(jpe?g|png|webp|gif|avif)$") || host.contains("scene7") || host.contains("images");
+        // Only image servers that refuse in-app requests go through the app's own downloader.
+        // Everything else (Gap, Old Navy, Walmart, Target) loads normally, which is faster.
+        for (String h : PROXY_HOSTS) if (host.equals(h) || host.endsWith("." + h)) return true;
+        return false;
     }
 
     private WebResourceResponse loadImage(String url) {
+        WebResourceResponse r = fetchImage(url);
+        if (r == null) r = fetchImage(url); // one retry for a slow or dropped connection
+        if (r != null) return r;
+        File f = new File(getCacheDir(), "img-" + sha1(url));
+        return stale(f, new File(getCacheDir(), "img-" + sha1(url) + ".type"));
+    }
+
+    private WebResourceResponse fetchImage(String url) {
         File f = new File(getCacheDir(), "img-" + sha1(url));
         File meta = new File(getCacheDir(), "img-" + sha1(url) + ".type");
         try {
@@ -87,13 +95,13 @@ public class MainActivity extends Activity {
             }
             HttpURLConnection c = (HttpURLConnection) new URL(url).openConnection();
             c.setInstanceFollowRedirects(true);
-            c.setConnectTimeout(10000);
-            c.setReadTimeout(15000);
+            c.setConnectTimeout(8000);
+            c.setReadTimeout(12000);
             c.setRequestProperty("User-Agent", BROWSER_UA);
             c.setRequestProperty("Accept", "image/avif,image/webp,image/apng,image/*,*/*;q=0.8");
             c.setRequestProperty("Accept-Language", "en-US,en;q=0.9");
             int code = c.getResponseCode();
-            if (code < 200 || code >= 300) { c.disconnect(); return stale(f, meta); }
+            if (code < 200 || code >= 300) { c.disconnect(); return null; }
             String type = c.getContentType();
             if (type == null || !type.startsWith("image/")) type = "image/jpeg";
             type = type.split(";")[0].trim();
@@ -108,7 +116,7 @@ public class MainActivity extends Activity {
             try (FileOutputStream out = new FileOutputStream(meta)) { out.write(type.getBytes("UTF-8")); }
             return respond(type, new ByteArrayInputStream(data));
         } catch (Exception e) {
-            return stale(f, meta); // offline: use an older cached copy if there is one
+            return null; // caller retries once, then falls back to an older cached copy if there is one
         }
     }
 
