@@ -1934,6 +1934,554 @@
    "source": "Boden.com",
    "url": "https://us.boden.com/products/boys-high-tops-olive-c1972grn",
    "pct": 0
+  },
+  {
+   "store": "nike",
+   "category": "Shoes",
+   "brand": "Nike",
+   "name": "Nike Force 1 Low Little Kids' Shoes",
+   "price": 37.97,
+   "was": 70,
+   "pct": 0,
+   "ages": [
+    "kids"
+   ],
+   "gender": "unisex",
+   "note": "Extra 25% off with code CYBER shown on Nike.com",
+   "source": "Nike.com",
+   "url": "https://www.nike.com/t/force-1-low-little-kids-shoes-XfzEDzQ5/IF1673-017",
+   "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/50955341-a072-4acd-97c1-db8ddb6369f8/FORCE+1+LOW+LACE+%28PS%29.png"
+  },
+  {
+   "store": "nike",
+   "category": "Shoes",
+   "brand": "Nike",
+   "name": "Nike Court Borough Low 2 Little Kids' Shoes",
+   "price": 28.97,
+   "was": 55,
+   "pct": 0,
+   "ages": [
+    "kids"
+   ],
+   "gender": "unisex",
+   "note": "Extra 25% off with code CYBER shown on Nike.com",
+   "source": "Nike.com",
+   "url": "https://www.nike.com/t/court-borough-low-2-little-kids-shoes-6KpmT0Gg/BQ5451-108",
+   "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/be774f59-7456-477c-8d18-ecf45405b478/NIKE+COURT+BOROUGH+LOW+2+%28PSV%29.png"
+  },
+  {
+   "store": "nike",
+   "category": "Shoes",
+   "brand": "Nike",
+   "name": "Nike Air Max 95 x LEGO Collection Big Kids' Shoes",
+   "price": 85.97,
+   "was": 162,
+   "pct": 0,
+   "ages": [
+    "big"
+   ],
+   "gender": "unisex",
+   "note": "Extra 25% off with code CYBER shown on Nike.com",
+   "source": "Nike.com",
+   "url": "https://www.nike.com/t/air-max-95-x-lego-collection-big-kids-shoes-86iF9q9g/IO4799-001",
+   "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/ef718301-c73a-49a3-999c-bbd9a99b066c/AIR+MAX+95+x+LEGO+Col++SE+GS.png"
+  },
+  {
+   "store": "nike",
+   "category": "Shoes",
+   "brand": "Jordan",
+   "name": "Air Jordan 1 Low SE Big Kids' Shoes",
+   "price": 59.97,
+   "was": 110,
+   "pct": 0,
+   "ages": [
+    "big"
+   ],
+   "gender": "unisex",
+   "note": "Extra 25% off with code CYBER shown on Nike.com",
+   "source": "Nike.com",
+   "url": "https://www.nike.com/t/air-jordan-1-low-se-big-kids-shoes-r4hJb1/IO2067-001",
+   "image": "https://static.nike.com/a/images/t_default/u_126ab356-44d8-4a06-89b4-fcdcc8df0245,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/b7e56dc4-9e2e-41f4-a60f-4d9d608188d5/AIR+JORDAN+1+LOW+SE+%28GS%29.png"
+  },
+  {
+   "store": "nike",
+   "category": "Shoes",
+   "brand": "Nike",
+   "name": "Nike Free Ride Little Kids' Running Shoes",
+   "price": 37.97,
+   "was": 70,
+   "pct": 0,
+   "ages": [
+    "kids"
+   ],
+   "gender": "unisex",
+   "note": "Extra 25% off with code CYBER shown on Nike.com",
+   "source": "Nike.com",
+   "url": "https://www.nike.com/t/free-ride-little-kids-running-shoes-mNjnRIhi/IQ5811-300",
+   "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/5e2a963b-c2f9-4540-84d6-35b9dfb6bcd1/NIKE+FREE+RIDE+%28PS%29.png"
+  },
+  {
+   "store": "nike",
+   "category": "Shoes",
+   "brand": "Nike",
+   "name": "Nike Woodside 2 High Big Kids' Boots",
+   "price": 69.97,
+   "was": 115,
+   "pct": 0,
+   "ages": [
+    "big"
+   ],
+   "gender": "unisex",
+   "note": "Extra 25% off with code CYBER shown on Nike.com",
+   "source": "Nike.com",
+   "url": "https://www.nike.com/t/woodside-2-high-big-kids-boots-JajYKauY/IH7685-700",
+   "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/95a31717-76d2-4b63-9d8f-8b013ed02eba/NIKE+WOODSIDE+II+HIGH+%28GS%29.png"
+  },
+  {
+   "store": "adidas",
+   "category": "Shoes",
+   "brand": "adidas",
+   "name": "Disney Villains Campus 00s Shoes Kids",
+   "price": 40,
+   "was": 100,
+   "pct": 0,
+   "ages": [
+    "kids",
+    "big"
+   ],
+   "gender": "unisex",
+   "note": "adidas Holiday Gifting Sale",
+   "source": "adidas.com",
+   "url": "https://www.adidas.com/us/adidas-disney-villains-campus-00s-shoes/KH9504.html",
+   "image": "https://assets.adidas.com/images/w_800,f_auto,q_auto/a2291b4f4e6047cd8f1061a486e6f65b_9366/adidas_Disney_Villains_CAMPUS_00s_SHOES_Black_KH9504_01_00_standard.jpg"
+  },
+  {
+   "store": "adidas",
+   "category": "Shoes",
+   "brand": "adidas",
+   "name": "Adistar XLG 2.0 Shoes Kids (White)",
+   "price": 44,
+   "was": 110,
+   "pct": 0,
+   "ages": [
+    "kids",
+    "big"
+   ],
+   "gender": "unisex",
+   "note": "adidas Holiday Gifting Sale",
+   "source": "adidas.com",
+   "url": "https://www.adidas.com/us/adistar-xlg-2.0-shoes/KK4234.html",
+   "image": "https://assets.adidas.com/images/w_800,f_auto,q_auto/489fea54699f41f587b157e9db1f1e94_9366/ADISTAR_XLG_2.0_SHOES_White_KK4234_01_00_standard.jpg"
+  },
+  {
+   "store": "adidas",
+   "category": "Shoes",
+   "brand": "adidas",
+   "name": "adidas Minecraft Pro Shoes Children (Pink)",
+   "price": 24,
+   "was": 60,
+   "pct": 0,
+   "ages": [
+    "kids"
+   ],
+   "gender": "girls",
+   "note": "adidas Holiday Gifting Sale",
+   "source": "adidas.com",
+   "url": "https://www.adidas.com/us/adidas-minecraft-pro-shoes-children/KK4641.html",
+   "image": "https://assets.adidas.com/images/w_800,f_auto,q_auto/7a24f344d88b4cc586cc3467ea6a1ebc_9366/ADIDAS_MINECRAFT_PRO_SHOES_CHILDREN_Pink_KK4641_01_00_standard.jpg"
+  },
+  {
+   "store": "adidas",
+   "category": "Shoes",
+   "brand": "adidas",
+   "name": "adidas Minecraft Pro Shoes Junior (Purple)",
+   "price": 26,
+   "was": 65,
+   "pct": 0,
+   "ages": [
+    "big"
+   ],
+   "gender": "unisex",
+   "note": "adidas Holiday Gifting Sale",
+   "source": "adidas.com",
+   "url": "https://www.adidas.com/us/adidas-minecraft-pro-shoes-junior/KK4634.html",
+   "image": "https://assets.adidas.com/images/w_800,f_auto,q_auto/fe34a68273774698abcd76db83b73fc7_9366/ADIDAS_MINECRAFT_PRO_Shoes_JUNIOR_Purple_KK4634_01_00_standard.jpg"
+  },
+  {
+   "store": "adidas",
+   "category": "Shoes",
+   "brand": "adidas",
+   "name": "Goletto IX Laceless Soccer Cleats Kids",
+   "price": 14,
+   "was": 35,
+   "pct": 0,
+   "ages": [
+    "kids",
+    "big"
+   ],
+   "gender": "unisex",
+   "note": "adidas Holiday Gifting Sale",
+   "source": "adidas.com",
+   "url": "https://www.adidas.com/us/goletto-ix-laceless-firm-multi-ground-soccer-cleats-kids/JI1612.html",
+   "image": "https://assets.adidas.com/images/w_800,f_auto,q_auto/d5444766434c48f2a8cf5402d91b6682_9366/Goletto_IX_Laceless_Firm-Multi-Ground_Soccer_Cleats_Kids_White_JI1612_22_model.jpg"
+  },
+  {
+   "store": "adidas",
+   "category": "Shoes",
+   "brand": "adidas",
+   "name": "adidas Care Bears Samba OG Elastic Lace Shoes Kids",
+   "price": 39,
+   "was": 65,
+   "pct": 0,
+   "ages": [
+    "kids"
+   ],
+   "gender": "girls",
+   "note": "adidas Holiday Gifting Sale",
+   "source": "adidas.com",
+   "url": "https://www.adidas.com/us/adidas-care-bears-samba-og-comfort-closure-elastic-lace-shoes/KK2161.html",
+   "image": "https://assets.adidas.com/images/w_800,f_auto,q_auto/338d4686241848909707e09639215ef2_9366/ADIDAS_CARE_BEARS_SAMBA_OG_COMFORT_CLOSURE_ELASTIC_LACE_SHOES_Purple_KK2161_01_00_standard.jpg"
+  },
+  {
+   "store": "kohls",
+   "category": "Shoes",
+   "brand": "Sonoma Goods For Life",
+   "name": "Sonoma Kazz Kids' Ankle Boots",
+   "price": 19.99,
+   "was": 29.99,
+   "pct": 0,
+   "ages": [
+    "kids",
+    "big"
+   ],
+   "gender": "unisex",
+   "note": "Extra 25% off with code SHOP25 ($14.99)",
+   "source": "Kohls.com",
+   "url": "https://www.kohls.com/product/prd-6972542/sonoma-goods-for-life-kazz-kids-ankle-boots.jsp",
+   "image": "https://media.kohlsimg.com/is/image/kohls/6972542_Cognac?wid=800&hei=800&op_sharpen=1",
+   "rating": 4.5,
+   "ratingCount": 372
+  },
+  {
+   "store": "kohls",
+   "category": "Shoes",
+   "brand": "Sonoma Goods For Life",
+   "name": "Sonoma Alainaa Girls Cozy Boots",
+   "price": 20.97,
+   "was": 34.99,
+   "pct": 0,
+   "ages": [
+    "kids",
+    "big"
+   ],
+   "gender": "girls",
+   "note": "Extra 25% off with code SHOP25 (from $15.72)",
+   "source": "Kohls.com",
+   "url": "https://www.kohls.com/product/prd-6977943/sonoma-goods-for-life-alainaa-girls-cozy-boots.jsp",
+   "image": "https://media.kohlsimg.com/is/image/kohls/6977943_Chestnut?wid=800&hei=800&op_sharpen=1",
+   "rating": 4.7,
+   "ratingCount": 626
+  },
+  {
+   "store": "kohls",
+   "category": "Shoes",
+   "brand": "Nike",
+   "name": "Nike Cosmic Runner Little Kids' Running Shoes",
+   "price": 30.97,
+   "was": 52,
+   "pct": 0,
+   "ages": [
+    "kids"
+   ],
+   "gender": "unisex",
+   "note": "Sale price",
+   "source": "Kohls.com",
+   "url": "https://www.kohls.com/product/prd-7106320/nike-cosmic-runner-little-kids-running-shoes.jsp",
+   "image": "https://media.kohlsimg.com/is/image/kohls/7106320_Black_Anthracite?wid=800&hei=800&op_sharpen=1",
+   "rating": 4.2,
+   "ratingCount": 348
+  },
+  {
+   "store": "kohls",
+   "category": "Shoes",
+   "brand": "Sonoma Goods For Life",
+   "name": "Sonoma Lolley Girls Faux Fur Ankle Boots",
+   "price": 14.99,
+   "was": 19.99,
+   "pct": 0,
+   "ages": [
+    "kids",
+    "big"
+   ],
+   "gender": "girls",
+   "note": "Extra 25% off with code SHOP25 ($11.24)",
+   "source": "Kohls.com",
+   "url": "https://www.kohls.com/product/prd-7683424/sonoma-goods-for-life-lolley-girls-faux-fur-ankle-boots.jsp",
+   "image": "https://media.kohlsimg.com/is/image/kohls/7683424_Ivorybutterfly?wid=800&hei=800&op_sharpen=1",
+   "rating": 4.4,
+   "ratingCount": 150
+  },
+  {
+   "store": "kohls",
+   "category": "Shoes",
+   "brand": "Sonoma Goods For Life",
+   "name": "Sonoma Boys' Dress Shoes",
+   "price": 19.99,
+   "was": 29.99,
+   "pct": 0,
+   "ages": [
+    "kids",
+    "big"
+   ],
+   "gender": "boys",
+   "note": "Extra 25% off with code SHOP25 ($14.99)",
+   "source": "Kohls.com",
+   "url": "https://www.kohls.com/product/prd-736028/sonoma-life-style-dress-shoes-boys.jsp",
+   "image": "https://media.kohlsimg.com/is/image/kohls/736028_Black?wid=800&hei=800&op_sharpen=1",
+   "rating": 4.4,
+   "ratingCount": 558
+  },
+  {
+   "store": "kohls",
+   "category": "Shoes",
+   "brand": "Sonoma Goods For Life",
+   "name": "Sonoma Lizzyy Girls Dress Shoes",
+   "price": 19.99,
+   "was": 29.99,
+   "pct": 0,
+   "ages": [
+    "kids",
+    "big"
+   ],
+   "gender": "girls",
+   "note": "Extra 25% off with code SHOP25 ($14.99)",
+   "source": "Kohls.com",
+   "url": "https://www.kohls.com/product/prd-6590318/sonoma-goods-for-life-lizzyy-girls-dress-shoes.jsp",
+   "image": "https://media.kohlsimg.com/is/image/kohls/6590318_Black?wid=800&hei=800&op_sharpen=1",
+   "rating": 4.4,
+   "ratingCount": 310
+  },
+  {
+   "store": "kohls",
+   "category": "Shoes",
+   "brand": "adidas",
+   "name": "adidas VL Court 3.0 Kids Shoes",
+   "price": 26.97,
+   "was": 45,
+   "pct": 0,
+   "ages": [
+    "toddler",
+    "kids"
+   ],
+   "gender": "unisex",
+   "note": "Price varies by size and color",
+   "source": "Kohls.com",
+   "url": "https://www.kohls.com/product/prd-6544179/adidas-vl-court-30-kids-shoes.jsp",
+   "image": "https://media.kohlsimg.com/is/image/kohls/6544179_White_Core_Black_Gray?wid=800&hei=800&op_sharpen=1",
+   "rating": 4.7,
+   "ratingCount": 663
+  },
+  {
+   "store": "footlocker",
+   "category": "Shoes",
+   "brand": "Nike",
+   "name": "Nike Vomero 5 (Boys' Preschool)",
+   "price": 44.99,
+   "was": 90,
+   "pct": 0,
+   "ages": [
+    "kids"
+   ],
+   "gender": "boys",
+   "note": "Sale price",
+   "source": "FootLocker.com",
+   "rating": 5.0,
+   "ratingCount": 84
+  },
+  {
+   "store": "footlocker",
+   "category": "Shoes",
+   "brand": "New Balance",
+   "name": "New Balance 2002R (Boys' Grade School)",
+   "price": 50,
+   "was": 100,
+   "pct": 0,
+   "ages": [
+    "big"
+   ],
+   "gender": "boys",
+   "note": "Sale price",
+   "source": "FootLocker.com",
+   "rating": 5.0,
+   "ratingCount": 509
+  },
+  {
+   "store": "footlocker",
+   "category": "Shoes",
+   "brand": "Jordan",
+   "name": "Jordan Retro 9 (Boys' Preschool)",
+   "price": 44.99,
+   "was": 95,
+   "pct": 0,
+   "ages": [
+    "kids"
+   ],
+   "gender": "boys",
+   "note": "Sale price",
+   "source": "FootLocker.com",
+   "rating": 5.0,
+   "ratingCount": 40
+  },
+  {
+   "store": "footlocker",
+   "category": "Shoes",
+   "brand": "Nike",
+   "name": "Nike Dunk Low (Girls' Preschool)",
+   "price": 39.99,
+   "was": 70,
+   "pct": 0,
+   "ages": [
+    "kids"
+   ],
+   "gender": "girls",
+   "note": "Sale price",
+   "source": "FootLocker.com",
+   "rating": 5.0,
+   "ratingCount": 243
+  },
+  {
+   "store": "footlocker",
+   "category": "Shoes",
+   "brand": "adidas",
+   "name": "adidas Originals Handball Spezial (Girls' Grade School)",
+   "price": 49.99,
+   "was": 90,
+   "pct": 0,
+   "ages": [
+    "big"
+   ],
+   "gender": "girls",
+   "note": "Sale price",
+   "source": "FootLocker.com",
+   "rating": 5.0,
+   "ratingCount": 651
+  },
+  {
+   "store": "zappos",
+   "category": "Shoes",
+   "brand": "SOREL",
+   "name": "SOREL Childrens Yoot Pac Nylon WP Snow Boots (Toddler/Little Kid)",
+   "price": 52.97,
+   "was": 90,
+   "pct": 0,
+   "ages": [
+    "toddler",
+    "kids"
+   ],
+   "gender": "unisex",
+   "note": "Collegiate Navy/Super Blue",
+   "source": "Zappos.com",
+   "url": "https://www.zappos.com/p/sorel-kids-childrens-yoot-pac-nylon-wp-toddler-little-kid-collegiate-navy-super-blue/product/9954466/color/631424",
+   "image": "https://m.media-amazon.com/images/I/7102QiDWBXL._SX700_.jpg"
+  },
+  {
+   "store": "zappos",
+   "category": "Shoes",
+   "brand": "KEEN",
+   "name": "KEEN Skua Winter Insulated Waterproof Boots (Toddler/Little Kid)",
+   "price": 45.57,
+   "was": 94.95,
+   "pct": 0,
+   "ages": [
+    "toddler",
+    "kids"
+   ],
+   "gender": "unisex",
+   "note": "Naval Academy/Garnet",
+   "source": "Zappos.com",
+   "url": "https://www.zappos.com/p/keen-kids-skua-winter-comfortable-insulated-waterproof-toddler-little-kid-naval-academy-garnet/product/9957907/color/1133157",
+   "image": "https://m.media-amazon.com/images/I/71NgSTkHBFL._SX700_.jpg",
+   "rating": 3.0,
+   "ratingCount": 2
+  },
+  {
+   "store": "zappos",
+   "category": "Shoes",
+   "brand": "Columbia",
+   "name": "Columbia Powderbug Snowlite Snow Boots (Toddler–Big Kid)",
+   "price": 52.5,
+   "was": 70,
+   "pct": 0,
+   "ages": [
+    "toddler",
+    "kids",
+    "big"
+   ],
+   "gender": "unisex",
+   "note": "Mountain Blue/Spicy",
+   "source": "Zappos.com",
+   "url": "https://www.zappos.com/p/columbia-kids-powderbug-snowlite-toddler-little-kid-big-kid-mountain-blue-spicy/product/9957937/color/1084545",
+   "image": "https://m.media-amazon.com/images/I/81HPSeTL-FL._SX700_.jpg",
+   "rating": 4.6,
+   "ratingCount": 23
+  },
+  {
+   "store": "zappos",
+   "category": "Shoes",
+   "brand": "Bogs",
+   "name": "Bogs Snow Shell Zip Metallic Stripes Boots (Toddler–Big Kid)",
+   "price": 51.45,
+   "was": 75,
+   "pct": 0,
+   "ages": [
+    "toddler",
+    "kids",
+    "big"
+   ],
+   "gender": "girls",
+   "note": "Black Multi",
+   "source": "Zappos.com",
+   "url": "https://www.zappos.com/p/bogs-kids-snow-shell-zip-metallic-stripes-toddler-little-kid-big-kid-black-multi/product/9959040/color/80",
+   "image": "https://m.media-amazon.com/images/I/71YPYtg0EaL._SX700_.jpg",
+   "rating": 4.9,
+   "ratingCount": 8
+  },
+  {
+   "store": "rei",
+   "category": "Shoes",
+   "brand": "The North Face",
+   "name": "The North Face Alpenglow II Boots - Toddlers'",
+   "price": 32.73,
+   "was": 55,
+   "pct": 0,
+   "ages": [
+    "toddler"
+   ],
+   "gender": "unisex",
+   "note": "REI Outlet",
+   "source": "REI.com",
+   "url": "https://www.rei.com/product/C05263/the-north-face-alpenglow-ii-boots-toddlers",
+   "rating": 4.0,
+   "ratingCount": 2
+  },
+  {
+   "store": "rei",
+   "category": "Shoes",
+   "brand": "KEEN",
+   "name": "KEEN Kanibou Waterproof Winter Boots - Kids'",
+   "price": 67.49,
+   "was": 90,
+   "pct": 0,
+   "ages": [
+    "kids",
+    "big"
+   ],
+   "gender": "unisex",
+   "note": "Sale ends Dec 7",
+   "source": "REI.com",
+   "url": "https://www.rei.com/product/C07107/keen-kanibou-waterproof-winter-boots-kids",
+   "rating": 5.0,
+   "ratingCount": 2
   }
  ],
  "sales": [
@@ -2033,6 +2581,6 @@
    "detail": "20% off new Mini styles with code A5V3; Mini sale up to 35-40% off and final sale ~50% off; order by midnight Wed Dec 9 for Christmas delivery; free shipping over $49."
   }
  ],
- "builtAt": 1796469880801,
- "rev": 1796469880801
+ "builtAt": 1796520973183,
+ "rev": 1796520973183
 }

@@ -38,7 +38,8 @@ If it can't, it shows the last list it saved on the phone.
 
 - `store`: `target`, `walmart`, `amazon`, `oldnavy`, `gap`, `carters` (Carter's and OshKosh), `childrensplace`, `kohls`, `hm`,
   or one of the extra stores `hanna`, `primary`, `abercrombie`, `burtsbees`, `rei`, `adidas`, `janieandjack`, `boden`,
-  `nordstrom`, `macys`, `zappos`, `other`.
+  `nordstrom`, `macys`, `zappos`, `nike`, `footlocker`, `famousfootwear`, `dsw`, `skechers`, `crocs`,
+  `striderite`, `newbalance`, `other`.
 - `category`: one of `Tops`, `Bottoms`, `Dresses`, `Outerwear`, `Pajamas`, `Sets`, `Shoes`, `Accessories`.
 - `ages`: any of `baby` (0–24m), `toddler` (2T–5T), `kids` (4–7), `big` (8–16). Kids' XS–XXL (4/5–14/16) is `["kids","big"]`.
 - `gender`: `girls`, `boys` or `unisex` (the Girls and Boys filters also show unisex items).
@@ -64,8 +65,14 @@ If it can't, it shows the last list it saved on the phone.
 1. Drop deals whose sale has ended (dated notes in the past, Cyber/"ends today" items from earlier days, or prices that changed).
 2. Re-check kept deals where possible; update price, rating and notes.
 3. Add new current deals from every store above, aiming for 50–90 total, with a few per main store where available.
-4. Only put "lowest" in a note when a price tracker or deal editor says it's the lowest price ever / all-time low.
-5. Set `updated`, run `python3 scripts/build_page.py` (it stamps `rev`, which tells the app this list is newer), check `deals.json` parses, commit and push to `main`.
+4. **Shoes:** keep at least 30 current shoe deals (sneakers, snow and winter boots, rain boots, dress shoes, slippers,
+   slides, cleats) across baby, toddler, little kid and big kid sizes. Good sources: Nike.com kids sale, adidas.com/us
+   kids-shoes-sale, Kohl's sale kids shoes, Foot Locker / Kids Foot Locker kids sale, Zappos kids sale, REI kids winter
+   boots deals, Famous Footwear, DSW, Skechers, Crocs, Stride Rite, New Balance, Target and Walmart. Name the age range in
+   the item name (e.g. "Little Kids'", "Toddler", "Boys' Grade School") and map it to `ages`: Baby/Toddler → baby,
+   toddler; Preschool / Little Kid → kids; Grade School / Big Kid / Junior → big.
+5. Only put "lowest" in a note when a price tracker or deal editor says it's the lowest price ever / all-time low.
+6. Set `updated`, run `python3 scripts/build_page.py` (it stamps `rev`, which tells the app this list is newer), check `deals.json` parses, commit and push to `main`.
 
 ## APK signing
 
