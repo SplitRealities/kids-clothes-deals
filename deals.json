@@ -1,5 +1,5 @@
 {
- "updated": "Dec 9, 2026",
+ "updated": "Dec 11, 2026",
  "deals": [
   {
    "store": "walmart",
@@ -18,70 +18,23 @@
    "url": "https://walmart.com/ip/19606051659",
    "image": "https://i5.walmartimages.com/seo/Carter-s-Child-of-Mine-Toddler-Robe-2T-5T_e9554d3e-27c9-445a-9d77-d86671c8759b.ec6c308ed7864eba1d04ddb6416907c2.jpeg",
    "rating": 4.7,
-   "ratingCount": 204,
+   "ratingCount": 211,
    "reviews": [
-    "Warm and cozy",
-    "Good value",
-    "Cute prints",
-    "Fits true to size"
-   ]
-  },
-  {
-   "store": "walmart",
-   "category": "Sets",
-   "brand": "Garanimals",
-   "name": "Garanimals Baby & Toddler Girl Cotton 6-Piece Outfit Set, 0M-6T",
-   "price": 19.0,
-   "was": 29.98,
-   "pct": 37,
-   "ages": [
-    "baby",
-    "toddler"
-   ],
-   "gender": "girls",
-   "note": "37% off; 6T sold out",
-   "source": "Walmart.com",
-   "url": "https://www.walmart.com/ip/18641557272",
-   "image": "https://i5.walmartimages.com/seo/Garanimals-Newborn-Baby-Toddler-Girl-Cotton-6-Piece-Outfit-Sets-Graphic-Tops-Bottoms-Sizes-0-6T_7a6003fe-00b5-421b-9520-02b8740338a7.7004cab15f1f9f123e4a29abb520b88e.jpeg",
-   "rating": 4.7,
-   "ratingCount": 2118
-  },
-  {
-   "store": "walmart",
-   "category": "Pajamas",
-   "brand": "Wonder Nation",
-   "name": "Wonder Nation Toddler Cotton Long Sleeve Pajama Set, 6-Piece (3 sets), 12M-5T",
-   "price": 12.98,
-   "was": 18.0,
-   "pct": 28,
-   "ages": [
-    "baby",
-    "toddler"
-   ],
-   "gender": "unisex",
-   "note": "28% off; 3 snug-fit sets (about $4.33/set)",
-   "source": "Walmart.com",
-   "url": "https://www.walmart.com/ip/17627706327",
-   "image": "https://i5.walmartimages.com/seo/Wonder-Nation-Toddler-Long-Sleeve-Long-Pants-Snug-Fit-Pajama-Set-6-Piece-Sizes-12M-5T_e960bfb7-3939-4802-9414-46533516c839.1ab0b8b7195d6bce617a30401d97bb5f.jpeg",
-   "rating": 4.7,
-   "ratingCount": 704,
-   "reviews": [
-    "Soft, breathable cotton",
-    "Great value for three sets",
-    "Snug fit runs true to size",
-    "Holds up in the wash but may shrink in the dryer"
+    "Soft and cozy",
+    "Sizing matches the chart",
+    "Cute heart and cloud prints",
+    "Good value"
    ]
   },
   {
    "store": "walmart",
    "category": "Shoes",
    "brand": "Wonder Nation",
-   "name": "Wonder Nation Toddler, Little & Big Girls' Faux Shearling Boots",
+   "name": "Wonder Nation Little & Big Girls' Faux Shearling Boots",
    "price": 12.0,
    "was": 19.98,
    "pct": 40,
    "ages": [
-    "toddler",
     "kids",
     "big"
    ],
@@ -91,103 +44,80 @@
    "url": "https://walmart.com/ip/15175505045",
    "image": "https://i5.walmartimages.com/seo/Wonder-Nation-Little-Big-Girls-Faux-Shearling-Boots_dda83763-1e0a-4ee4-bbdc-1b988548c527.3c58007b9b342ee7ddd40b9c217ec30a.jpeg",
    "rating": 4.5,
-   "ratingCount": 1295,
+   "ratingCount": 1305,
    "reviews": [
-    "Soft, cozy lining",
+    "Warm, soft faux-fur lining",
     "Good value",
-    "Stylish look",
-    "Sizing can run small"
+    "Sturdy outer build",
+    "Trendy look",
+    "Can run small"
    ]
   },
   {
    "store": "walmart",
-   "category": "Tops",
-   "brand": "MLB",
-   "name": "MLB Boys' Replica Jerseys (Cardinals, Orioles, Royals & more), XS-XXL",
-   "price": 4.76,
-   "was": 30.0,
-   "pct": 84,
+   "category": "Outerwear",
+   "brand": "Rokka&Rolla",
+   "name": "Rokka&Rolla Girls' Heavy Winter Puffer Coat, Sizes 4-16",
+   "price": 59.5,
+   "was": 108.0,
+   "pct": 45,
    "ages": [
     "kids",
     "big"
    ],
-   "gender": "boys",
-   "note": "84% off Cardinals; other teams from $4.87; price varies by size; posted Dec 8",
-   "source": "Slickdeals (Walmart)",
-   "url": "https://slickdeals.net/f/20501202-mlb-boys-jerseys-cardinals-4-76-orioles-4-87-royals-5-41-more-free-shipping-w-walmart-or-35"
-  },
-  {
-   "store": "walmart",
-   "category": "Bottoms",
-   "brand": "Reebok",
-   "name": "Reebok Boys' 2-Pack Legacy Performance Core Shorts, 4-18",
-   "price": 8.4,
-   "was": 24.0,
-   "pct": 65,
-   "ages": [
-    "kids",
-    "big"
-   ],
-   "gender": "boys",
-   "note": "65% off; posted Dec 8; Walmart price via Slickdeals, may change",
-   "source": "Slickdeals (Walmart)",
-   "url": "https://slickdeals.net/f/20494059-8-40-wm-reebok-boy-s-2-pack-legacy-performance-core-short-sizes-4-18"
+   "gender": "girls",
+   "note": "45% off; Astral Aura, Crystal Rose & Gradient Ombre (some colors sold out)",
+   "source": "Walmart.com",
+   "url": "https://www.walmart.com/ip/930408038",
+   "image": "https://i5.walmartimages.com/seo/Rokka-Rolla-Girls-Heavy-Winter-Puffer-Jacket-Bubble-Coat-Sizes-4-16_d8ff3fd2-6233-494e-a715-52ce5189095f_1.eeb65653212b2e7105020860e6fafbbd.jpeg",
+   "rating": 4.6,
+   "ratingCount": 164,
+   "reviews": [
+    "Keeps kids warm",
+    "True to size and comfy",
+    "Colors brighter than photos",
+    "Faux-fur trim sheds; sleeves unlined"
+   ]
   },
   {
    "store": "amazon",
    "category": "Tops",
    "brand": "Under Armour",
    "name": "Under Armour Boys' Rival Fleece Hoodie",
-   "price": 17.48,
+   "price": 15.98,
    "was": 40.0,
-   "pct": 56,
+   "pct": 60,
    "ages": [
     "kids",
     "big"
    ],
    "gender": "boys",
-   "note": "56% off; various sizes; posted Dec 8; Amazon price via Slickdeals, may change",
+   "note": "60% off; various sizes; new post Dec 10-11, price varies by size/color",
    "source": "Slickdeals (Amazon)",
-   "url": "https://slickdeals.net/f/20496408-under-armour-boys-rival-fleece-hoodie-various-sizes-17-48"
+   "url": "https://slickdeals.net/f/20512311-under-armour-boys-rival-fleece-hoodie-various-sizes-15-98"
   },
   {
    "store": "amazon",
-   "category": "Bottoms",
-   "brand": "Reebok",
-   "name": "Reebok Boys' 2-in-1 Athletic Shorts with Leggings",
-   "price": 4.99,
-   "was": 14.49,
-   "pct": 66,
-   "ages": [
-    "kids",
-    "big"
-   ],
-   "gender": "boys",
-   "note": "66% off; various colors & sizes; posted Dec 8; Amazon price via Slickdeals, may change",
-   "source": "Slickdeals (Amazon)",
-   "url": "https://slickdeals.net/f/20495088-reebok-boys-2-in-1-athletic-shorts-with-leggings-various-colors-sizes-4-99"
-  },
-  {
-   "store": "amazon",
-   "category": "Sets",
+   "category": "Pajamas",
    "brand": "Amazon Essentials",
-   "name": "Amazon Essentials Baby Velour Overall & Bodysuit Set, 2-Pack (Blush Hearts)",
-   "price": 3.8,
-   "was": 5.83,
+   "name": "Amazon Essentials Kids' Matching Holiday Family Pajama Set",
+   "price": 7.15,
+   "was": 11.0,
    "pct": 35,
    "ages": [
-    "baby"
+    "kids",
+    "big"
    ],
-   "gender": "girls",
-   "note": "35% off; size 3-6 months; posted Dec 9; Amazon price via Slickdeals, may change",
+   "gender": "unisex",
+   "note": "35% off; various colors & sizes; posted Dec 11, price varies by size",
    "source": "Slickdeals (Amazon)",
-   "url": "https://slickdeals.net/f/20502483-2-pack-amazon-essentials-baby-velour-overall-bodysuit-set-blush-hearts-3-6-months-3-80"
+   "url": "https://slickdeals.net/f/20512992-amazon-essentials-kids-matching-holiday-family-pajama-set-various-colors-sizes-7-15"
   },
   {
    "store": "amazon",
-   "category": "Outerwear",
-   "brand": "Avsead",
-   "name": "Avsead Boys' Sherpa Fleece-Lined Full-Zip Hoodie Jacket",
+   "category": "Pajamas",
+   "brand": "IHU",
+   "name": "IHU Girls' Pajama Pants, 3-Pack",
    "price": 14.99,
    "was": 36.99,
    "pct": 59,
@@ -195,10 +125,93 @@
     "kids",
     "big"
    ],
+   "gender": "girls",
+   "note": "$29.99 then code RDODEXF7 for $14.99 ($5 each); through Dec 20; one reader said code didn't work",
+   "source": "Hip2Save (Amazon)",
+   "url": "https://www.amazon.com/dp/B0G47J95TM"
+  },
+  {
+   "store": "amazon",
+   "category": "Pajamas",
+   "brand": "Hudson Baby",
+   "name": "Hudson Baby Plush Animal Face Bathrobe (Boy Penguin, 0-9 Months)",
+   "price": 4.03,
+   "was": 12.99,
+   "pct": 69,
+   "ages": [
+    "baby"
+   ],
    "gender": "boys",
-   "note": "59% off; Dark Gray/Navy; posted Dec 8; Amazon price via Slickdeals, may change",
+   "note": "69% off; 0-9 months penguin; posted Dec 11, price may change",
    "source": "Slickdeals (Amazon)",
-   "url": "https://slickdeals.net/f/20500497-avsead-boys-sherpa-fleece-lined-full-zip-hoodie-jacket-dark-gray-navy-14-99-free-shipping-w-prime-or-on-35"
+   "url": "https://slickdeals.net/f/20513679-hudson-baby-plush-animal-face-bathrobe-boy-penguin-0-9-months-4-03"
+  },
+  {
+   "store": "amazon",
+   "category": "Bottoms",
+   "brand": "The Children's Place",
+   "name": "The Children's Place Baby Boys' Active Fleece Jogger Pants",
+   "price": 6.98,
+   "was": 16.95,
+   "pct": 59,
+   "ages": [
+    "baby"
+   ],
+   "gender": "boys",
+   "note": "59% off; various colors & sizes; posted Dec 10-11, price varies by size",
+   "source": "Slickdeals (Amazon)",
+   "url": "https://slickdeals.net/f/20511966-the-children-s-place-baby-boys-active-fleece-jogger-pants-various-colors-sizes-6-98"
+  },
+  {
+   "store": "amazon",
+   "category": "Bottoms",
+   "brand": "The Children's Place",
+   "name": "The Children's Place Girls' Super Skinny Jeans, 3-Pack",
+   "price": 14.63,
+   "was": 59.95,
+   "pct": 76,
+   "ages": [
+    "kids",
+    "big"
+   ],
+   "gender": "girls",
+   "note": "76% off; about $4.88/pair; various sizes; posted Dec 11, price varies by size",
+   "source": "Slickdeals (Amazon)",
+   "url": "https://slickdeals.net/f/20514504-3-pack-the-children-s-place-girls-super-skinny-jeans-various-sizes-14-63"
+  },
+  {
+   "store": "hm",
+   "category": "Sets",
+   "brand": "H&M",
+   "name": "Kids' 2-Piece Hoodie and Joggers Set (2-8Y)",
+   "price": 22.99,
+   "was": 44.99,
+   "pct": 49,
+   "ages": [
+    "toddler",
+    "kids"
+   ],
+   "gender": "unisex",
+   "note": "H&M kids sale, 49% off; colors/sizes vary",
+   "source": "HM.com",
+   "url": "https://www2.hm.com/en_us/kids/sale/2-8.html?page=3"
+  },
+  {
+   "store": "hm",
+   "category": "Shoes",
+   "brand": "H&M",
+   "name": "Little Kids' Warm-Lined High Tops (2-8Y)",
+   "price": 23.99,
+   "was": 44.99,
+   "pct": 47,
+   "ages": [
+    "toddler",
+    "kids"
+   ],
+   "gender": "unisex",
+   "note": "H&M kids sale, 47% off; colors/sizes vary",
+   "source": "HM.com",
+   "url": "https://www2.hm.com/en_us/kids/sale/2-8.html?page=3"
   },
   {
    "store": "oldnavy",
@@ -218,29 +231,13 @@
    "url": "https://oldnavy.gap.com/browse/product.do?pid=807193012",
    "image": "https://content.gapinc.com/b/0060/081/935/cn60081935.png?width=737",
    "rating": 4.8,
-   "ratingCount": 472,
+   "ratingCount": 471,
    "reviews": [
-    "Soft fleece that resists pilling",
-    "Holds up to rough play",
-    "Comfortable fit, not too baggy",
-    "Warm for cool days and travel"
+    "Soft and comfy fleece that resists pilling",
+    "Warm enough for cool days and travel",
+    "Relaxed fit with a comfortable waistband",
+    "Kids and teens like wearing them"
    ]
-  },
-  {
-   "store": "oldnavy",
-   "category": "Shoes",
-   "brand": "Old Navy",
-   "name": "Faux-Leather Side-Zip Western Boots for Toddler Girls",
-   "price": 10.97,
-   "was": 44.99,
-   "pct": 76,
-   "ages": [
-    "toddler"
-   ],
-   "gender": "girls",
-   "note": "76% off clearance; final sale",
-   "source": "OldNavy.com",
-   "url": "https://oldnavy.gap.com/browse/product.do?pid=893878002"
   },
   {
    "store": "oldnavy",
@@ -274,22 +271,6 @@
    "note": "70% off clearance; final sale",
    "source": "OldNavy.com",
    "url": "https://oldnavy.gap.com/browse/product.do?pid=884943002"
-  },
-  {
-   "store": "oldnavy",
-   "category": "Dresses",
-   "brand": "Old Navy",
-   "name": "Long-Sleeve Fit and Flare Dress 2-Pack for Toddler Girls",
-   "price": 9.97,
-   "was": 33.99,
-   "pct": 71,
-   "ages": [
-    "toddler"
-   ],
-   "gender": "girls",
-   "note": "71% off clearance; final sale",
-   "source": "OldNavy.com",
-   "url": "https://oldnavy.gap.com/browse/product.do?pid=908565012"
   },
   {
    "store": "gap",
@@ -337,9 +318,9 @@
    "rating": 4.8,
    "ratingCount": 22,
    "reviews": [
-    "Thick and warm",
+    "Thick and warm for cold weather",
     "Good fabric quality",
-    "Sizes fit well",
+    "Sizing fits well",
     "Color matches the photos",
     "Good value"
    ]
@@ -349,17 +330,18 @@
    "category": "Tops",
    "brand": "Old Navy",
    "name": "Olivia Rodrigo Oversized Graphic Tunic Pullover Hoodie for Girls",
-   "price": 4.97,
+   "price": 12.47,
    "was": 34.99,
-   "pct": 86,
+   "pct": 64,
    "ages": [
     "kids",
     "big"
    ],
    "gender": "girls",
-   "note": "86% off clearance; final sale",
+   "note": "64% off clearance; final sale",
    "source": "OldNavy.com",
-   "url": "https://oldnavy.gap.com/browse/product.do?pid=788005002"
+   "url": "https://oldnavy.gap.com/browse/product.do?pid=788005002",
+   "image": "https://content.gapinc.com/b/0060/169/314/cn60169314.png?width=737"
   },
   {
    "store": "oldnavy",
@@ -416,7 +398,7 @@
    "store": "gap",
    "category": "Bottoms",
    "brand": "Gap",
-   "name": "Kids Rip & Repair Slim Jeans",
+   "name": "Kids Rip & Repair Slim Jeans - Medium Wash",
    "price": 14.97,
    "was": 49.95,
    "pct": 70,
@@ -427,32 +409,15 @@
    "gender": "boys",
    "note": "70% off markdown; final sale",
    "source": "Gap.com",
-   "url": "https://www.gap.com/browse/product.do?pid=891286002"
-  },
-  {
-   "store": "hm",
-   "category": "Bottoms",
-   "brand": "H&M",
-   "name": "Skinny Fit Lined Jeans",
-   "price": 13.99,
-   "was": 39.99,
-   "pct": 65,
-   "ages": [
-    "toddler",
-    "kids"
-   ],
-   "gender": "unisex",
-   "note": "H&M kids sale, 65% off; faded black",
-   "source": "HM.com",
-   "url": "https://www2.hm.com/en_us/productpage.1243130001.html",
-   "image": "https://image.hm.com/assets/hm/7b/30/7b301fb310e88d25150d3f25798b3073d27f24fa.jpg?imwidth=1260",
-   "rating": 4.7,
-   "ratingCount": 18,
+   "url": "https://www.gap.com/browse/product.do?pid=891286002",
+   "image": "https://content.gapinc.com/b/0055/220/753/cn55220753.png?width=737",
+   "rating": 4.8,
+   "ratingCount": 99,
    "reviews": [
-    "Soft, warm lining",
-    "Mostly true to size, can run long",
-    "Cute style",
-    "Lining may shrink a bit after washing"
+    "Fits slim builds well",
+    "Soft feel and good quality",
+    "Comfortable for kids",
+    "Good value"
    ]
   },
   {
@@ -489,131 +454,202 @@
    "pct": 75
   },
   {
-   "store": "gap",
+   "store": "oldnavy",
+   "category": "Sets",
+   "brand": "Old Navy",
+   "name": "Disney Crew-Neck Sweatshirt and Leggings Set for Baby",
+   "price": 4.47,
+   "was": 32.99,
+   "pct": 86,
+   "ages": [
+    "baby"
+   ],
+   "gender": "unisex",
+   "note": "86% off clearance; final sale",
+   "source": "OldNavy.com",
+   "url": "https://oldnavy.gap.com/browse/product.do?pid=911498002"
+  },
+  {
+   "store": "oldnavy",
+   "category": "Pajamas",
+   "brand": "Old Navy",
+   "name": "2-Way-Zip Sleep & Play Footed One-Piece for Baby",
+   "price": 1.97,
+   "was": 14.99,
+   "pct": 87,
+   "ages": [
+    "baby"
+   ],
+   "gender": "unisex",
+   "note": "87% off clearance; final sale",
+   "source": "OldNavy.com",
+   "url": "https://oldnavy.gap.com/browse/product.do?pid=896309032"
+  },
+  {
+   "store": "oldnavy",
    "category": "Outerwear",
-   "brand": "babyGap",
-   "name": "Gap x Disney Baby & Toddler Minnie Mouse Icon Denim Jacket",
-   "price": 24.97,
-   "was": 69.95,
+   "brand": "Old Navy",
+   "name": "Sherpa Critter Unisex Hooded Jacket for Toddler",
+   "price": 13.99,
+   "was": 34.99,
+   "pct": 60,
    "ages": [
     "baby",
     "toddler"
    ],
+   "gender": "unisex",
+   "note": "60% off clearance; final sale",
+   "source": "OldNavy.com",
+   "url": "https://oldnavy.gap.com/browse/product.do?pid=908169002"
+  },
+  {
+   "store": "oldnavy",
+   "category": "Pajamas",
+   "brand": "Old Navy",
+   "name": "Gender-Neutral Snug-Fit Graphic Pajama Set for Kids",
+   "price": 7.47,
+   "was": 29.99,
+   "pct": 75,
+   "ages": [
+    "kids",
+    "big"
+   ],
+   "gender": "unisex",
+   "note": "75% off clearance; final sale",
+   "source": "OldNavy.com",
+   "url": "https://oldnavy.gap.com/browse/product.do?pid=904646012"
+  },
+  {
+   "store": "gap",
+   "category": "Dresses",
+   "brand": "babyGap",
+   "name": "Baby Denim Tiered Dress",
+   "price": 14.97,
+   "was": 44.95,
+   "pct": 67,
+   "ages": [
+    "baby"
+   ],
    "gender": "girls",
-   "note": "64% off markdown; final sale; no code needed",
+   "note": "67% off markdown; no code needed",
    "source": "Gap.com",
-   "url": "https://www.gap.com/browse/product.do?pid=519661002",
-   "pct": 64
+   "url": "https://www.gap.com/browse/product.do?pid=880388002"
+  },
+  {
+   "store": "gap",
+   "category": "Dresses",
+   "brand": "babyGap",
+   "name": "Gap x Disney Baby Minnie Mouse Tulle Dress",
+   "price": 19.97,
+   "was": 59.95,
+   "pct": 67,
+   "ages": [
+    "baby"
+   ],
+   "gender": "girls",
+   "note": "67% off markdown; no code needed",
+   "source": "Gap.com",
+   "url": "https://www.gap.com/browse/product.do?pid=1187859002",
+   "image": "https://content.gapinc.com/b/0063/023/648/cn63023648.png?width=737",
+   "rating": 3.0,
+   "ratingCount": 2
   },
   {
    "store": "carters",
    "category": "Pajamas",
    "brand": "Carter's",
    "name": "Boys 1-Piece Varsity Fleece Loose Fit Pajama - Navy Blue",
-   "price": 16.0,
+   "price": 8.99,
    "was": 34.0,
-   "pct": 53,
+   "pct": 74,
    "ages": [
     "kids",
     "big"
    ],
    "gender": "boys",
-   "note": "53% off; last-dash holiday deals up to 70% off",
+   "note": "74% off; extra 20% off $50+ or 30% off $75+ with code FESTIVE",
    "source": "Carters.com",
    "url": "https://www.carters.com/p/boys-1-piece-varsity-fleece-loose-fit-pajama-navy-blue/V_3W325910",
    "image": "https://dw.cartersstorefront.com/dw/image/v2/AAMK_PRD/on/demandware.static/-/Sites-carters_master_catalog/default/dw5cd4671f/productimages/3W325910.jpg?sw=1200",
-   "ratingCount": 6,
+   "ratingCount": 40,
    "reviews": [
     "Soft and cozy fleece",
     "Sizing feedback is mixed (some say large, some small)",
     "Fleece less plush than some expected"
-   ]
-  },
-  {
-   "store": "carters",
-   "category": "Bottoms",
-   "brand": "OshKosh B'gosh",
-   "name": "Girls Denim Wide-Leg Jeans - Blue",
-   "price": 15.0,
-   "was": 36.0,
-   "pct": 58,
-   "ages": [
-    "kids",
-    "big"
    ],
-   "gender": "girls",
-   "note": "58% off; last-dash holiday deals up to 70% off",
-   "source": "Carters.com",
-   "url": "https://www.carters.com/p/girls-denim-wide-leg-jeans-blue/V_3T881610",
-   "rating": 4.0
+   "rating": 4.5
   },
   {
    "store": "carters",
-   "category": "Outerwear",
+   "category": "Dresses",
    "brand": "Carter's",
-   "name": "Toddler Girl Color Block Puffer Jacket - Black",
-   "price": 15.99,
-   "was": 56.0,
+   "name": "Toddler Girl Shimmer Long-Sleeve Sweater Tulle Dress - Cream",
+   "price": 11.99,
+   "was": 42.0,
    "pct": 71,
    "ages": [
     "toddler"
    ],
    "gender": "girls",
-   "note": "71% off; up to 70% off baby & toddler (clearance too)",
+   "note": "71% off; extra 20% off $50+ or 30% off $75+ with code FESTIVE",
    "source": "Carters.com",
-   "url": "https://www.carters.com/p/toddler-girl-color-block-puffer-jacket-black/V_2U002410",
-   "rating": 5.0
-  },
-  {
-   "store": "carters",
-   "category": "Shoes",
-   "brand": "Carter's",
-   "name": "Toddler Girl Fashion Boots - Brown",
-   "price": 24.0,
-   "was": 48.0,
-   "pct": 50,
-   "ages": [
-    "toddler"
-   ],
-   "gender": "girls",
-   "note": "50% off; last-dash holiday deals up to 70% off",
-   "source": "Carters.com",
-   "url": "https://www.carters.com/p/toddler-girl-fashion-boots-brown/V_CF25L04H",
-   "rating": 5.0
-  },
-  {
-   "store": "carters",
-   "category": "Shoes",
-   "brand": "Carter's",
-   "name": "Toddler Light Up Snow Boots",
-   "price": 19.99,
-   "was": 54.0,
-   "pct": 63,
-   "ages": [
-    "toddler"
-   ],
-   "gender": "unisex",
-   "note": "63% off; low stock; up to 70% off baby & toddler styles",
-   "source": "Carters.com",
-   "url": "https://www.carters.com/p/toddler-light-up-snow-boots/V_CF24M02H",
-   "rating": 3.8
+   "url": "https://www.carters.com/p/toddler-girl-shimmer-long-sleeve-sweater-tulle-dress-cream/V_6V907610",
+   "image": "https://dw.cartersstorefront.com/dw/image/v2/AAMK_PRD/on/demandware.static/-/Sites-carters_master_catalog/default/dw48dbbe33/productimages/6V907610.jpg?sw=1200",
+   "rating": 5.0,
+   "ratingCount": 4,
+   "reviews": [
+    "Looks even nicer in person",
+    "Glitter detail doesn't shed",
+    "Soft, warm and comfortable"
+   ]
   },
   {
    "store": "carters",
    "category": "Pajamas",
    "brand": "Carter's",
-   "name": "Baby Brown Santa Milk & Cookies Fleece Sleep & Play Pajamas - White",
+   "name": "Toddler Candy Cane Christmas Thermal Snug Fit 2-Piece Pajama Set - Red",
    "price": 5.99,
-   "was": 20.0,
-   "pct": 70,
+   "was": 22.0,
+   "pct": 73,
+   "ages": [
+    "toddler"
+   ],
+   "gender": "unisex",
+   "note": "73% off; extra 20% off $50+ or 30% off $75+ with code FESTIVE",
+   "source": "Carters.com",
+   "url": "https://www.carters.com/p/toddler-candy-cane-christmas-thermal-snug-fit-2-piece-pajama-set-red/V_2W162410",
+   "image": "https://dw.cartersstorefront.com/dw/image/v2/AAMK_PRD/on/demandware.static/-/Sites-carters_master_catalog/default/dw2f3f3a6c/productimages/2W162410.jpg?sw=1200",
+   "rating": 4.8,
+   "ratingCount": 12,
+   "reviews": [
+    "Bright colors and good quality",
+    "Soft and stretchy with no shrinking",
+    "Fun print for Christmas morning or family matching"
+   ]
+  },
+  {
+   "store": "carters",
+   "category": "Dresses",
+   "brand": "Carter's",
+   "name": "Baby Girl 2-Piece Christmas Long-Sleeve Dress Set - Red",
+   "price": 9.99,
+   "was": 36.0,
+   "pct": 72,
    "ages": [
     "baby"
    ],
-   "gender": "unisex",
-   "note": "70% off; last-dash holiday deals",
+   "gender": "girls",
+   "note": "72% off; low stock; extra 20% off $50+ or 30% off $75+ with code FESTIVE",
    "source": "Carters.com",
-   "url": "https://www.carters.com/p/baby-brown-santa-milk-and-cookies-loose-fit-fleece-long-sleeve-sleep-and-play-pajamas-white/197233435263",
-   "rating": 5.0
+   "url": "https://www.carters.com/p/baby-girl-2-piece-christmas-long-sleeve-dress-set-red/V_1V883410",
+   "image": "https://dw.cartersstorefront.com/dw/image/v2/AAMK_PRD/on/demandware.static/-/Sites-carters_master_catalog/default/dw8414bf52/productimages/1V883410.jpg?sw=1200",
+   "rating": 4.9,
+   "ratingCount": 16,
+   "reviews": [
+    "Soft, comfy fabric",
+    "Great for holiday photos and parties",
+    "Fits true to size"
+   ]
   },
   {
    "store": "childrensplace",
@@ -630,10 +666,12 @@
     "big"
    ],
    "gender": "girls",
-   "note": "70% off; all stores closing sale, final sale",
+   "note": "70% off; just a few left; all stores closing sale, final sale; app-only extra 10% off + free shipping with code APP10",
    "source": "Gymboree.com",
    "url": "https://www.gymboree.com/us/p/Girls-Long-Sleeve-Contrast-Bow-Cardigan---The-Leopard-Edit-3062088-32DX",
-   "image": "https://assets.theplace.com/image/upload/t_pdp_img_m,f_auto,q_auto/v1/ecom/assets/products/gym/3062088/3062088_32DX.jpg"
+   "image": "https://assets.theplace.com/image/upload/t_pdp_img_m,f_auto,q_auto/v1/ecom/assets/products/gym/3062088/3062088_32DX.jpg",
+   "rating": 5.0,
+   "ratingCount": 4
   },
   {
    "store": "childrensplace",
@@ -650,7 +688,7 @@
     "big"
    ],
    "gender": "girls",
-   "note": "70% off; all stores closing sale, final sale",
+   "note": "70% off; all stores closing sale, final sale; app-only extra 10% off + free shipping with code APP10",
    "source": "Gymboree.com",
    "url": "https://www.gymboree.com/us/p/Girls-Long-Sleeve-Embroidered-Horse-Shawl-Cardigan---Blue-Sky-Mountain-3062103-1357",
    "image": "https://assets.theplace.com/image/upload/w_200/v1/ecom/assets/products/gym/3062103/3062103_1357-4.png",
@@ -663,23 +701,57 @@
    ]
   },
   {
-   "store": "burtsbees",
+   "store": "childrensplace",
    "category": "Pajamas",
-   "brand": "Burt's Bees Baby",
-   "name": "Ski Slopes Family Matching Organic Cotton Two-Piece Pajamas",
-   "price": 8.09,
-   "was": 26.95,
-   "pct": 70,
+   "brand": "Gymboree",
+   "name": "Baby Santa Snug Fit Thermal Footed One Piece Pajamas",
+   "price": 11.98,
+   "was": 29.95,
+   "pct": 60,
    "ages": [
-    "baby",
-    "toddler",
+    "baby"
+   ],
+   "gender": "unisex",
+   "note": "60% off; NB-24M; all stores closing sale, final sale; app-only extra 10% off + free shipping with code APP10",
+   "source": "Gymboree.com",
+   "url": "https://www.gymboree.com/us/p/Baby-Long-Sleeve-Santa-Snug-Fit-Thermal-Footed-One-Piece-Pajamas-3064928-32DX",
+   "image": "https://assets.theplace.com/image/upload/w_200/v1/ecom/assets/products/gym/3064928/3064928_32DX-2.png"
+  },
+  {
+   "store": "childrensplace",
+   "category": "Pajamas",
+   "brand": "Gymboree",
+   "name": "Kids Embroidered Train Fleece Robe - The Polar Express x Gymboree",
+   "price": 23.98,
+   "was": 59.95,
+   "pct": 60,
+   "ages": [
     "kids",
     "big"
    ],
    "gender": "unisex",
-   "note": "70% off in select sizes; up to 70% off FamJams sale, final sale",
-   "source": "BurtsBeesBaby.com",
-   "url": "https://burtsbeesbaby.com/products/ski-slopes-organic-cotton-two-piece-pajamas"
+   "note": "60% off; all stores closing sale, final sale; app-only extra 10% off + free shipping with code APP10",
+   "source": "Gymboree.com",
+   "url": "https://www.gymboree.com/us/p/Kids-Embroidered-Train-Fleece-Robe---The-Polar-Express-x-Gymboree-3064749-IV",
+   "rating": 5.0
+  },
+  {
+   "store": "childrensplace",
+   "category": "Shoes",
+   "brand": "Gymboree",
+   "name": "Girls Faux Fur Ballet Flat Slippers",
+   "price": 17.48,
+   "was": 34.95,
+   "pct": 50,
+   "ages": [
+    "kids",
+    "big"
+   ],
+   "gender": "girls",
+   "note": "50% off; all stores closing sale, final sale; app-only extra 10% off + free shipping with code APP10",
+   "source": "Gymboree.com",
+   "url": "https://www.gymboree.com/us/p/Girls-Faux-Fur-Ballet-Flat-Slippers-3056165-10",
+   "rating": 4.7
   },
   {
    "store": "burtsbees",
@@ -694,7 +766,7 @@
     "toddler"
    ],
    "gender": "unisex",
-   "note": "65% off; final sale; NB-5T, limited quantities",
+   "note": "65% off; final sale; NB-5T; order by Dec 12 for Christmas delivery",
    "source": "BurtsBeesBaby.com",
    "url": "https://burtsbeesbaby.com/products/snowflakes-polarbee-repreve-fleece-pajamas",
    "image": "https://burtsbeesbaby.com/cdn/shop/files/TD32546-CLD-Snowflake-Flurries-Fleece-Sleeper.png?v=1756823208&width=2100",
@@ -705,6 +777,30 @@
     "Cute snowflake print",
     "Fits true to size",
     "Good quality for the price"
+   ]
+  },
+  {
+   "store": "burtsbees",
+   "category": "Pajamas",
+   "brand": "Burt's Bees Baby",
+   "name": "Christmas Breakfast Organic Cotton Loose Fit Pajamas (Baby 1-Piece)",
+   "price": 5.69,
+   "was": 18.95,
+   "pct": 70,
+   "ages": [
+    "baby"
+   ],
+   "gender": "unisex",
+   "note": "70% off baby 1-piece (only NB and 0-3M left); final sale; kids 2-piece sold out",
+   "source": "BurtsBeesBaby.com",
+   "url": "https://burtsbeesbaby.com/products/christmas-breakfast-organic-cotton-two-piece-pajamas",
+   "rating": 4.8,
+   "ratingCount": 667,
+   "reviews": [
+    "Cute, detailed print",
+    "Soft, breathable organic cotton",
+    "Holds up well in the wash",
+    "Most say fit is good"
    ]
   },
   {
@@ -787,44 +883,6 @@
    "ratingCount": 51
   },
   {
-   "store": "macys",
-   "category": "Sets",
-   "brand": "adidas",
-   "name": "adidas Boys' 2T-7 Full-Zip Jacket and Joggers, 2-Piece Set",
-   "price": 22.68,
-   "was": 54.0,
-   "pct": 58,
-   "ages": [
-    "toddler",
-    "kids"
-   ],
-   "gender": "boys",
-   "note": "$22.68 with code FRIEND (through Dec 10); $32.40 clearance before code",
-   "source": "Macys.com",
-   "url": "https://www.macys.com/shop/product/adidas-boys-2t-7-full-zip-jacket-jogger-2-piece-set?ID=24916717",
-   "image": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/37378796_fpx.tif?$filterlrg$&wid=327",
-   "rating": 5.0,
-   "ratingCount": 15
-  },
-  {
-   "store": "nordstrom",
-   "category": "Outerwear",
-   "brand": "Nordstrom",
-   "name": "Nordstrom Hooded Quilted Fleece Lined Bunting (Baby)",
-   "price": 23.6,
-   "was": 59.0,
-   "pct": 60,
-   "ages": [
-    "baby"
-   ],
-   "gender": "unisex",
-   "note": "Up to 60% off select colors/sizes ($23.60-$55)",
-   "source": "Nordstrom.com",
-   "url": "https://www.nordstrom.com/s/nordstrom-ear-appliqu-quilted-faux-fur-lined-hooded-bunting-baby/8122827",
-   "rating": 5.0,
-   "ratingCount": 10
-  },
-  {
    "store": "kohls",
    "category": "Pajamas",
    "brand": "Jammies For Your Families",
@@ -837,63 +895,12 @@
     "big"
    ],
    "gender": "unisex",
-   "note": "Clearance 75% off; extra 25% off with code SHOP25 (through Dec 13)",
+   "note": "Clearance 75% off; $6.18 with code SHOP25 (through Dec 13)",
    "source": "Kohls.com",
    "url": "https://www.kohls.com/product/prd-7642020/kids-4-14-jammies-for-your-families-tolli-tartan-plaid-pajama-top-pajama-bottoms-set.jsp",
    "image": "https://media.kohlsimg.com/is/image/kohls/7642020?wid=1000&hei=1000&op_sharpen=1",
    "rating": 4.4,
    "ratingCount": 52
-  },
-  {
-   "store": "macys",
-   "category": "Pajamas",
-   "brand": "Carter's",
-   "name": "Carter's Boys' Toddler 2T-5T Tree and Squirrel Print Top and Pajama Pants, 4-Piece Set",
-   "price": 9.56,
-   "was": 40.0,
-   "pct": 76,
-   "ages": [
-    "toddler"
-   ],
-   "gender": "boys",
-   "note": "76% off clearance; Macy's FRIEND sale through Dec 10",
-   "source": "Macys.com",
-   "url": "https://www.macys.com/shop/product/carters-boys-toddler-2t-5t-tree-squirrel-print-top-pajama-pants-4-piece-set?ID=25107867",
-   "ratingCount": 17
-  },
-  {
-   "store": "childrensplace",
-   "category": "Pajamas",
-   "brand": "Gymboree",
-   "name": "Baby Santa Snug Fit Thermal Footed One Piece Pajamas",
-   "price": 11.98,
-   "was": 29.95,
-   "pct": 60,
-   "ages": [
-    "baby"
-   ],
-   "gender": "unisex",
-   "note": "60% off; all stores closing sale, final sale; NB-24M",
-   "source": "Gymboree.com",
-   "url": "https://www.gymboree.com/us/p/Baby-Long-Sleeve-Santa-Snug-Fit-Thermal-Footed-One-Piece-Pajamas-3064928-32DX",
-   "image": "https://assets.theplace.com/image/upload/w_200/v1/ecom/assets/products/gym/3064928/3064928_32DX-2.png"
-  },
-  {
-   "store": "carters",
-   "category": "Tops",
-   "brand": "Carter's",
-   "name": "Toddler Boy Christmas Bear Sweater - Cream",
-   "price": 9.49,
-   "was": 38.0,
-   "pct": 75,
-   "ages": [
-    "toddler"
-   ],
-   "gender": "boys",
-   "note": "75% off; up to 70% off baby & toddler styles (clearance too)",
-   "source": "Carters.com",
-   "url": "https://www.carters.com/p/toddler-boy-christmas-bear-sweater-cream/V_2T966310",
-   "rating": 5.0
   },
   {
    "store": "kohls",
@@ -952,91 +959,25 @@
    "url": "https://www.kohls.com/product/prd-7683442/jumping-beans-munchie-toddler-girls-pull-on-faux-fur-boots.jsp",
    "image": "https://media.kohlsimg.com/is/image/kohls/7683442_Purplestar?wid=1000&hei=1000&op_sharpen=1",
    "rating": 4.5,
-   "ratingCount": 185
+   "ratingCount": 196
   },
   {
    "store": "nordstrom",
    "category": "Outerwear",
    "brand": "Nordstrom",
-   "name": "Nordstrom Hooded Cotton Cardigan with Faux Fur Lining (Baby)",
-   "price": 19.6,
-   "was": 49.0,
-   "pct": 60,
+   "name": "Nordstrom Hooded Quilted Fleece Lined Bunting (Baby)",
+   "price": 29.5,
+   "was": 59.0,
+   "pct": 50,
    "ages": [
     "baby"
    ],
    "gender": "unisex",
-   "note": "60% off",
+   "note": "Up to 50% off select colors/sizes ($29.50-$55)",
    "source": "Nordstrom.com",
-   "url": "https://www.nordstrom.com/s/nordstrom-hooded-cotton-cardigan-with-faux-fur-lining-baby/8124763",
-   "rating": 4.4,
-   "ratingCount": 5
-  },
-  {
-   "store": "hanna",
-   "category": "Pajamas",
-   "brand": "Hanna Andersson",
-   "name": "Holiday HannaSoft Stretch Pajama Set",
-   "price": 11.79,
-   "was": 52.0,
-   "pct": 77,
-   "ages": [
-    "toddler",
-    "kids",
-    "big"
-   ],
-   "gender": "unisex",
-   "note": "77% off holiday sleep; final sale, while sizes last",
-   "source": "HannaAndersson.com",
-   "url": "https://www.hannaandersson.com/pajamas-kids/83635-4BS.html"
-  },
-  {
-   "store": "rei",
-   "category": "Outerwear",
-   "brand": "REI Co-op",
-   "name": "REI Co-op Microtrek Insulated Hoodie - Kids'",
-   "price": 49.83,
-   "was": 99.95,
-   "pct": 50,
-   "ages": [
-    "kids",
-    "big"
-   ],
-   "gender": "unisex",
-   "note": "50% off; some colors sold out",
-   "source": "REI.com",
-   "url": "https://www.rei.com/product/C01573/rei-co-op-microtrek-insulated-hoodie-kids",
-   "rating": 4.9,
-   "ratingCount": 10,
-   "reviews": [
-    "Light and packs into its own pocket",
-    "Good layer for shoulder seasons or under a shell",
-    "Runs a bit large"
-   ]
-  },
-  {
-   "store": "rei",
-   "category": "Bottoms",
-   "brand": "REI Co-op",
-   "name": "REI Co-op Timber Mountain Pants - Kids'",
-   "price": 39.83,
-   "was": 99.95,
-   "pct": 60,
-   "ages": [
-    "kids",
-    "big"
-   ],
-   "gender": "unisex",
-   "note": "60% off insulated snow pants; discontinued, while sizes last",
-   "source": "REI.com",
-   "url": "https://www.rei.com/product/221862/rei-co-op-timber-mountain-pants-kids",
-   "rating": 3.7,
-   "ratingCount": 15,
-   "reviews": [
-    "Warm fleece lining",
-    "Waist can run large",
-    "Mixed reports on durability"
-   ]
+   "url": "https://www.nordstrom.com/s/nordstrom-ear-appliqu-quilted-faux-fur-lined-hooded-bunting-baby/8122827",
+   "rating": 5.0,
+   "ratingCount": 10
   },
   {
    "store": "janieandjack",
@@ -1052,7 +993,7 @@
     "big"
    ],
    "gender": "boys",
-   "note": "77% off final sale incl. 20% off sitewide",
+   "note": "77% off final sale incl. Make Merry 20% off sitewide",
    "source": "JanieAndJack.com",
    "url": "https://www.janieandjack.com/item/boys-tattersall-flannel-shirt-104447009.html"
   },
@@ -1070,7 +1011,7 @@
     "big"
    ],
    "gender": "boys",
-   "note": "77% off final sale incl. 20% off sitewide",
+   "note": "77% off final sale incl. Make Merry 20% off sitewide",
    "source": "JanieAndJack.com",
    "url": "https://www.janieandjack.com/item/boys-the-corduroy-pant-104631004.html"
   },
@@ -1088,7 +1029,7 @@
     "big"
    ],
    "gender": "girls",
-   "note": "72% off final sale incl. 20% off sitewide",
+   "note": "72% off final sale incl. Make Merry 20% off sitewide",
    "source": "JanieAndJack.com",
    "url": "https://www.janieandjack.com/item/girls-quey-2-dress-made-with-liberty-fabric-103455001.html"
   },
@@ -1104,7 +1045,7 @@
     "baby"
    ],
    "gender": "unisex",
-   "note": "71% off final sale incl. 20% off sitewide",
+   "note": "71% off final sale incl. Make Merry 20% off sitewide",
    "source": "JanieAndJack.com",
    "url": "https://www.janieandjack.com/item/newborn-baby-sweater-bootie-104828001.html"
   },
@@ -1122,7 +1063,7 @@
     "big"
    ],
    "gender": "boys",
-   "note": "63% off incl. 20% off sitewide",
+   "note": "63% off incl. Make Merry 20% off sitewide",
    "source": "JanieAndJack.com",
    "url": "https://www.janieandjack.com/item/boys-the-corduroy-puffer-vest-109223001.html"
   },
@@ -1180,44 +1121,276 @@
    "url": "https://us.boden.com/products/boys-suede-moccasin-shoe-woodland-brown-c1978brn"
   },
   {
-   "store": "boden",
-   "category": "Outerwear",
-   "brand": "Mini Boden",
-   "name": "Boys' Reversible Borg Bomber - Malachite Green/Raw Umber",
-   "price": 59.4,
-   "was": 99.0,
+   "store": "abercrombie",
+   "category": "Bottoms",
+   "brand": "Abercrombie Kids",
+   "name": "Girls' Low Rise Baggy Jeans",
+   "price": 19.99,
+   "was": 59.95,
+   "pct": 67,
+   "ages": [
+    "kids",
+    "big"
+   ],
+   "gender": "girls",
+   "note": "Clearance; extra 20% off clearance applied in bag",
+   "source": "Abercrombie.com",
+   "url": "https://www.abercrombie.com/shop/us/kids/p/low-rise-baggy-jean-63208319"
+  },
+  {
+   "store": "abercrombie",
+   "category": "Tops",
+   "brand": "Abercrombie Kids",
+   "name": "Boys' Ford Graphic Popover Hoodie",
+   "price": 21.97,
+   "was": 64.95,
+   "pct": 66,
+   "ages": [
+    "kids",
+    "big"
+   ],
+   "gender": "boys",
+   "note": "Clearance; extra 20% off clearance applied in bag",
+   "source": "Abercrombie.com",
+   "url": "https://www.abercrombie.com/shop/us/kids/p/mclaren-graphic-popover-hoodie-61537321"
+  },
+  {
+   "store": "abercrombie",
+   "category": "Pajamas",
+   "brand": "Abercrombie Kids",
+   "name": "Girls' Pants Pajama Set",
+   "price": 29.99,
+   "was": 49.95,
    "pct": 40,
+   "ages": [
+    "kids",
+    "big"
+   ],
+   "gender": "girls",
+   "note": "Clearance (some colors $32.99); extra 20% off clearance applied in bag",
+   "source": "Abercrombie.com",
+   "url": "https://www.abercrombie.com/shop/us/kids/p/pants-pajama-set-63930363"
+  },
+  {
+   "store": "primary",
+   "category": "Bottoms",
+   "brand": "Primary",
+   "name": "Kids' Denim Overalls (Clearance)",
+   "price": 27.75,
+   "was": 69.5,
+   "pct": 60,
+   "ages": [
+    "toddler",
+    "kids",
+    "big"
+   ],
+   "gender": "unisex",
+   "note": "60% off clearance, sizes 2-14",
+   "source": "Primary.com",
+   "url": "https://www.primary.com/products/denim-overalls"
+  },
+  {
+   "store": "primary",
+   "category": "Accessories",
+   "brand": "Primary",
+   "name": "Kids' Fleece-Lined Slipper Socks (Clearance)",
+   "price": 11.75,
+   "was": 29.5,
+   "pct": 60,
+   "ages": [
+    "kids",
+    "big"
+   ],
+   "gender": "unisex",
+   "note": "60% off clearance",
+   "source": "Primary.com",
+   "url": "https://www.primary.com/products/cozy-slipper-sock",
+   "image": "https://www.primary.com/cdn/shop/files/cozy-slipper-sock_spruce-marl_P_1200x1200.jpg?v=1725898084"
+  },
+  {
+   "store": "nordstrom",
+   "category": "Dresses",
+   "brand": "Nordstrom",
+   "name": "Nordstrom Shine Smocked Velour Dress & Bloomers (Baby)",
+   "price": 24.5,
+   "was": 49.0,
+   "pct": 50,
+   "ages": [
+    "baby"
+   ],
+   "gender": "girls",
+   "note": "50% off",
+   "source": "Nordstrom.com",
+   "url": "https://www.nordstrom.com/s/nordstrom-shine-smocked-velour-dress/9034267"
+  },
+  {
+   "store": "macys",
+   "category": "Outerwear",
+   "brand": "S Rothschild",
+   "name": "S Rothschild & Co Girls' XS-XL Box Quilt Hooded Stadium Jacket with Scarf",
+   "price": 24.99,
+   "was": 85.0,
+   "pct": 71,
+   "ages": [
+    "kids",
+    "big"
+   ],
+   "gender": "girls",
+   "note": "71% off",
+   "source": "Macys.com",
+   "url": "https://www.macys.com/shop/product/s-rothschild-co-girls-xs-xl-box-quilt-hooded-stadium-jacket-with-scarf?ID=27366082"
+  },
+  {
+   "store": "macys",
+   "category": "Outerwear",
+   "brand": "Reebok",
+   "name": "Reebok Boys' 2T-20 Hooded Fleece Lined Puffer Jacket",
+   "price": 21.99,
+   "was": 75.0,
+   "pct": 71,
    "ages": [
     "toddler",
     "kids",
     "big"
    ],
    "gender": "boys",
-   "note": "40% off; Christmas-delivery cutoff is midnight tonight (Dec 9)",
-   "source": "Boden.com",
-   "url": "https://us.boden.com/products/boys-reversible-borg-bomber-malachite-green-raw-umber-b3299grn"
+   "note": "71% off ($24.99, was $85, in bigger sizes)",
+   "source": "Macys.com",
+   "url": "https://www.macys.com/shop/product/reebok-boys-2t-20-hooded-fleece-lined-puffer-jacket?ID=29347510"
+  },
+  {
+   "store": "macys",
+   "category": "Outerwear",
+   "brand": "S Rothschild",
+   "name": "S Rothschild & Co Girls' 3M-5T Velvet Touch Parka Coat",
+   "price": 23.8,
+   "was": 68.0,
+   "pct": 65,
+   "ages": [
+    "baby",
+    "toddler"
+   ],
+   "gender": "girls",
+   "note": "Up to 65% off ($23.80-$45 by size)",
+   "source": "Macys.com",
+   "url": "https://www.macys.com/shop/product/s-rothschild-co-girls-3m-5t-long-sleeve-velvet-touch-parka-coat?ID=29257218"
   },
   {
    "store": "nike",
-   "category": "Tops",
+   "category": "Shoes",
    "brand": "Nike",
-   "name": "Nike Sportswear Club Fleece Big Kids' Pullover Hoodie",
-   "price": 28.97,
-   "was": 45.0,
+   "name": "Nike Woodside 2 High Big Kids' Boots",
+   "price": 69.97,
+   "was": 115.0,
+   "pct": 39,
    "ages": [
     "big"
    ],
    "gender": "unisex",
-   "note": "36% off in Nike kids' sale; extra 25% off with code GIFTS on select sale styles",
+   "note": "Wheat/Black; 39% off winter boots in Nike kids' sale; extra 25% off with code GIFTS",
    "source": "Nike.com",
-   "url": "https://www.nike.com/t/sportswear-club-fleece-big-kids-pullover-hoodie-cPR5dZJY/FD3000-200",
-   "pct": 36
+   "url": "https://www.nike.com/t/woodside-2-high-big-kids-boots-JajYKauY/IH7685-700",
+   "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/95a31717-76d2-4b63-9d8f-8b013ed02eba/NIKE+WOODSIDE+II+HIGH+%28GS%29.png",
+   "rating": 4.8,
+   "ratingCount": 8,
+   "reviews": [
+    "Cute look that gets compliments",
+    "Comfortable for kids",
+    "Good fit and quality",
+    "Holds up in rain and snow",
+    "One parent found the tread slick on wet concrete"
+   ]
+  },
+  {
+   "store": "nike",
+   "category": "Shoes",
+   "brand": "Nike",
+   "name": "Nike Air Force 1 Big Kids' Shoes",
+   "price": 59.97,
+   "was": 90.0,
+   "pct": 33,
+   "ages": [
+    "big"
+   ],
+   "gender": "unisex",
+   "note": "33% off in Nike kids' sale; extra 25% off with code GIFTS",
+   "source": "Nike.com",
+   "url": "https://www.nike.com/t/air-force-1-big-kids-shoes-XfzEDzQ5/IR0595-002",
+   "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/430b6244-e481-4c2a-8365-e465d966ac3e/AIR+FORCE+1+JES+%28GS%29.png",
+   "rating": 4.8,
+   "ratingCount": 1035
+  },
+  {
+   "store": "nike",
+   "category": "Shoes",
+   "brand": "Nike",
+   "name": "Nike Air Max 270 Baby/Toddler Shoes",
+   "price": 53.97,
+   "was": 82.0,
+   "pct": 34,
+   "ages": [
+    "baby",
+    "toddler"
+   ],
+   "gender": "unisex",
+   "note": "34% off in Nike kids' sale; extra 25% off with code GIFTS",
+   "source": "Nike.com",
+   "url": "https://www.nike.com/t/air-max-270-baby-toddler-shoe-YxxnWM3F/DD1646-103"
+  },
+  {
+   "store": "nike",
+   "category": "Shoes",
+   "brand": "Nike",
+   "name": "Nike Flex Runner 2 Baby/Toddler Shoes",
+   "price": 27.97,
+   "was": 42.0,
+   "pct": 33,
+   "ages": [
+    "baby",
+    "toddler"
+   ],
+   "gender": "unisex",
+   "note": "33% off slip-on sneakers in Nike kids' sale; extra 25% off with code GIFTS",
+   "source": "Nike.com",
+   "url": "https://www.nike.com/t/flex-runner-2-baby-toddler-shoes-3P1w0c/DJ6039-101"
+  },
+  {
+   "store": "nike",
+   "category": "Shoes",
+   "brand": "Nike",
+   "name": "Nike Omni Multi-Court Little Kids' Shoes",
+   "price": 33.97,
+   "was": 59.0,
+   "pct": 42,
+   "ages": [
+    "kids"
+   ],
+   "gender": "unisex",
+   "note": "42% off in Nike kids' sale; extra 25% off with code GIFTS",
+   "source": "Nike.com",
+   "url": "https://www.nike.com/t/omni-multi-court-little-kids-shoes-WVnLttQN/DM9026-100"
+  },
+  {
+   "store": "nike",
+   "category": "Shoes",
+   "brand": "Nike",
+   "name": "Nike Omni Multi-Court Big Kids' Indoor Court Shoes",
+   "price": 41.97,
+   "was": 64.0,
+   "pct": 34,
+   "ages": [
+    "big"
+   ],
+   "gender": "unisex",
+   "note": "34% off in Nike kids' sale; extra 25% off with code GIFTS",
+   "source": "Nike.com",
+   "url": "https://www.nike.com/t/omni-multi-court-big-kids-indoor-court-shoes-WVnLttQN/DM9027-001"
   },
   {
    "store": "adidas",
    "category": "Shoes",
    "brand": "adidas",
-   "name": "Disney Villains Campus 00s Shoes Kids",
+   "name": "adidas Disney Villains Campus 00s Shoes Kids",
    "price": 40.0,
    "was": 100.0,
    "pct": 60,
@@ -1226,7 +1399,7 @@
     "big"
    ],
    "gender": "unisex",
-   "note": "60% off; adidas Holiday sale, no code needed",
+   "note": "60% off; adidas Holiday Gifting Sale, no code needed",
    "source": "adidas.com",
    "url": "https://www.adidas.com/us/adidas-disney-villains-campus-00s-shoes/KH9504.html",
    "image": "https://assets.adidas.com/images/w_800,f_auto,q_auto/a2291b4f4e6047cd8f1061a486e6f65b_9366/adidas_Disney_Villains_CAMPUS_00s_SHOES_Black_KH9504_01_00_standard.jpg"
@@ -1235,52 +1408,49 @@
    "store": "adidas",
    "category": "Shoes",
    "brand": "adidas",
-   "name": "Goletto IX Laceless Soccer Cleats Kids",
-   "price": 14.0,
-   "was": 35.0,
-   "pct": 60,
-   "ages": [
-    "kids",
-    "big"
-   ],
-   "gender": "unisex",
-   "note": "60% off soccer cleats; adidas Holiday sale, no code needed",
-   "source": "adidas.com",
-   "url": "https://www.adidas.com/us/goletto-ix-laceless-firm-multi-ground-soccer-cleats-kids/JI1612.html",
-   "image": "https://assets.adidas.com/images/w_800,f_auto,q_auto/d5444766434c48f2a8cf5402d91b6682_9366/Goletto_IX_Laceless_Firm-Multi-Ground_Soccer_Cleats_Kids_White_JI1612_22_model.jpg"
-  },
-  {
-   "pct": 55,
-   "gender": "unisex",
-   "store": "adidas",
-   "category": "Shoes",
-   "brand": "adidas",
    "name": "adidas Pixar Toy Story Adistar Control 5 Shoes Junior",
-   "price": 45.0,
+   "price": 55.0,
    "was": 100.0,
+   "pct": 45,
    "ages": [
     "big"
    ],
-   "note": "55% off; adidas Holiday sale, no code needed",
+   "gender": "unisex",
+   "note": "45% off; adidas Holiday Gifting Sale, no code needed",
    "source": "adidas.com",
    "url": "https://www.adidas.com/us/adidas-pixar-toy-story-adistar-control-5-shoes-junior/LA3966.html"
   },
   {
    "store": "adidas",
-   "category": "Bottoms",
+   "category": "Shoes",
    "brand": "adidas",
-   "name": "Jude Bellingham Tiro League Pants Kids",
-   "price": 22.0,
-   "was": 55.0,
+   "name": "adidas Pixar Toy Story Samba OG Shoes Junior",
+   "price": 45.0,
+   "was": 90.0,
+   "pct": 50,
    "ages": [
-    "kids",
     "big"
    ],
    "gender": "unisex",
-   "note": "60% off in adidas kids' sale",
+   "note": "50% off; adidas Holiday Gifting Sale, no code needed",
    "source": "adidas.com",
-   "url": "https://www.adidas.com/us/jude-bellingham-tiro-league-pants-kids/KW9858.html",
-   "pct": 60
+   "url": "https://www.adidas.com/us/adidas-pixar-toy-story-samba-og-shoes-junior/LA3985.html"
+  },
+  {
+   "store": "adidas",
+   "category": "Shoes",
+   "brand": "adidas",
+   "name": "adidas Care Bears Samba OG Comfort Closure Elastic Lace Shoes Little Kids'",
+   "price": 33.0,
+   "was": 65.0,
+   "pct": 49,
+   "ages": [
+    "kids"
+   ],
+   "gender": "girls",
+   "note": "Light purple; 45% off; adidas Holiday Gifting Sale, no code needed",
+   "source": "adidas.com",
+   "url": "https://www.adidas.com/us/adidas-care-bears-samba-og-comfort-closure-elastic-lace-shoes/KK2161.html"
   },
   {
    "store": "adidas",
@@ -1294,9 +1464,29 @@
     "baby"
    ],
    "gender": "unisex",
-   "note": "50% off crib shoes; adidas Holiday sale, no code needed",
+   "note": "Green; 50% off crib shoes; adidas Holiday Gifting Sale, no code needed",
    "source": "adidas.com",
-   "url": "https://www.adidas.com/us/campus-crib-shoes-kids/JR5797.html"
+   "url": "https://www.adidas.com/us/campus-crib-shoes-kids/JR5797.html",
+   "image": "https://assets.adidas.com/images/w_500,f_auto,q_auto/d916da6e9b014ec3aba2f02ad244ee9c_9366/Campus_Crib_Shoes_Kids_Green_JR5797_01_00_standard.jpg",
+   "rating": 5.0,
+   "ratingCount": 64
+  },
+  {
+   "store": "adidas",
+   "category": "Bottoms",
+   "brand": "adidas",
+   "name": "Jude Bellingham Tiro League Pants Kids",
+   "price": 22.0,
+   "was": 55.0,
+   "pct": 60,
+   "ages": [
+    "kids",
+    "big"
+   ],
+   "gender": "unisex",
+   "note": "60% off in adidas kids' sale, no code needed",
+   "source": "adidas.com",
+   "url": "https://www.adidas.com/us/jude-bellingham-tiro-league-pants-kids/KW9858.html"
   },
   {
    "store": "zappos",
@@ -1305,6 +1495,7 @@
    "name": "Josmo Batman Slipper (Toddler/Little Kid)",
    "price": 8.08,
    "was": 26.95,
+   "pct": 70,
    "ages": [
     "toddler",
     "kids"
@@ -1313,26 +1504,7 @@
    "note": "Black; 70% off slippers",
    "source": "Zappos.com",
    "url": "https://www.zappos.com/p/josmo-batman-slipper-toddler-little-kid-black/product/10024240/color/3",
-   "pct": 70
-  },
-  {
-   "store": "zappos",
-   "category": "Shoes",
-   "brand": "Bearpaw",
-   "name": "Bearpaw Kids Brina Slippers (Little Kid/Big Kid)",
-   "price": 24.93,
-   "was": 49.99,
-   "pct": 50,
-   "ages": [
-    "kids",
-    "big"
-   ],
-   "gender": "girls",
-   "note": "Mushroom; 50% off slippers",
-   "source": "Zappos.com",
-   "url": "https://www.zappos.com/p/bearpaw-kids-brina-little-kid-big-kid-mushroom/product/10019024/color/1679",
-   "rating": 5.0,
-   "ratingCount": 8
+   "image": "https://m.media-amazon.com/images/I/71hSh3FpVKL._SX700_.jpg"
   },
   {
    "store": "zappos",
@@ -1350,209 +1522,96 @@
    "note": "Collegiate Navy/Super Blue; 41% off winter snow boots; low stock",
    "source": "Zappos.com",
    "url": "https://www.zappos.com/p/sorel-kids-childrens-yoot-pac-nylon-wp-toddler-little-kid-collegiate-navy-super-blue/product/9954466/color/631424",
-   "image": "https://m.media-amazon.com/images/I/7102QiDWBXL._SX700_.jpg"
+   "image": "https://m.media-amazon.com/images/I/7102QiDWBXL._AC_SR920,736_.jpg"
   },
   {
    "store": "zappos",
    "category": "Shoes",
-   "brand": "PAWZ",
-   "name": "PAWZ Kids Halo Slippers (Big Kid)",
-   "price": 24.49,
-   "was": 34.99,
-   "pct": 30,
+   "brand": "Bearpaw",
+   "name": "Bearpaw Kids Retro Shorty Boots (Little Kid/Big Kid)",
+   "price": 38.99,
+   "was": 64.99,
+   "pct": 40,
    "ages": [
+    "kids",
     "big"
    ],
    "gender": "girls",
-   "note": "Cognac; 30% off slippers",
+   "note": "Black II; 40% off winter boots",
    "source": "Zappos.com",
-   "url": "https://www.zappos.com/p/pawz-kids-halo-big-kid-cognac/product/10075934/color/184651"
+   "url": "https://www.zappos.com/p/bearpaw-kids-retro-shorty-little-kid-big-kid-black-ii/product/10019016/color/218917",
+   "rating": 5.0,
+   "ratingCount": 1
+  },
+  {
+   "store": "zappos",
+   "category": "Shoes",
+   "brand": "Deux par Deux",
+   "name": "Deux par Deux Nylon Quilted Winter Boots (Little Kid/Big Kid)",
+   "price": 78.6,
+   "was": 131.0,
+   "pct": 40,
+   "ages": [
+    "kids",
+    "big"
+   ],
+   "gender": "unisex",
+   "note": "Silver; 40% off winter boots",
+   "source": "Zappos.com",
+   "url": "https://www.zappos.com/p/deux-par-deux-nylon-quilted-winter-boots-little-kid-big-kid-silver/product/10085105/color/632"
+  },
+  {
+   "store": "zappos",
+   "category": "Shoes",
+   "brand": "Merrell",
+   "name": "Merrell Kids Snow Bank 5.0 Jr. Waterproof Snow Boots (Toddler)",
+   "price": 44.99,
+   "was": 65.0,
+   "pct": 31,
+   "ages": [
+    "baby",
+    "toddler"
+   ],
+   "gender": "unisex",
+   "note": "White; 31% off snow boots",
+   "source": "Zappos.com",
+   "url": "https://www.zappos.com/p/merrell-kids-snow-bank-5-0-jr-waterproof-toddler-white/product/10020029/color/14"
   },
   {
    "store": "footlocker",
    "category": "Shoes",
    "brand": "Jordan",
    "name": "Jordan Retro 14 (Boys' Preschool)",
-   "price": 47.5,
+   "price": 28.5,
    "was": 95.0,
-   "pct": 50,
+   "pct": 70,
    "ages": [
     "kids"
    ],
    "gender": "boys",
-   "note": "White/Black/University Blue; 50% off; Kids Foot Locker sale price, no code needed",
-   "source": "KidsFootLocker.com",
+   "note": "White/Black/University Blue; 70% off; Kids Foot Locker sale price, no code needed",
+   "source": "Kids Foot Locker",
    "url": "https://www.kidsfootlocker.com/product/jordan-retro-14-boys-preschool/12092007.html",
-   "rating": 5.0,
+   "image": "https://assets.footlocker.com/is/image/FLDM/12092007_01?$tile500jpg$=true&fmt=png-alpha",
+   "rating": 4.5,
    "ratingCount": 19
-  },
-  {
-   "store": "footlocker",
-   "category": "Shoes",
-   "brand": "Nike",
-   "name": "Nike Dunk Low (Boys' Preschool)",
-   "price": 39.99,
-   "was": 72.0,
-   "pct": 44,
-   "ages": [
-    "kids"
-   ],
-   "gender": "boys",
-   "note": "University Red/White; 44% off; Kids Foot Locker sale price, no code needed",
-   "source": "KidsFootLocker.com",
-   "url": "https://www.kidsfootlocker.com/product/nike-dunk-low-boys-preschool/B9108119.html",
-   "rating": 5.0,
-   "ratingCount": 129
   },
   {
    "store": "footlocker",
    "category": "Shoes",
    "brand": "Converse",
    "name": "Converse Chuck Taylor All Star Elements Boots High (Girls' Preschool)",
-   "price": 29.99,
-   "was": 80.0,
-   "pct": 63,
-   "ages": [
-    "kids"
-   ],
-   "gender": "girls",
-   "note": "Barely Grey/Silver/Black; 63% off winter sneaker boots; Kids Foot Locker sale price, no code needed",
-   "source": "KidsFootLocker.com",
-   "url": "https://www.kidsfootlocker.com/product/converse-chuck-taylor-all-star-elements-boots-high-girls-preschool/A14433C.html"
-  },
-  {
-   "store": "footlocker",
-   "category": "Shoes",
-   "brand": "Nike",
-   "name": "Nike Air Force 1 Low Lace (Toddler)",
-   "price": 24.99,
-   "was": 55.0,
-   "pct": 55,
-   "ages": [
-    "baby",
-    "toddler"
-   ],
-   "gender": "girls",
-   "note": "Platinum Tint/Aura/Alabaster; 55% off; Kids Foot Locker sale price, no code needed",
-   "source": "KidsFootLocker.com",
-   "url": "https://www.kidsfootlocker.com/product/nike-air-force-1-low-lace-boys-toddler/F1674014.html",
-   "rating": 4.0,
-   "ratingCount": 117
-  },
-  {
-   "store": "skechers",
-   "category": "Shoes",
-   "brand": "Skechers",
-   "name": "Skechers Mommy & Me: Arcade Sneakers (Girls' Little/Big Kid)",
-   "price": 26.99,
-   "was": 54.0,
-   "pct": 50,
-   "ages": [
-    "kids",
-    "big"
-   ],
-   "gender": "girls",
-   "note": "Blush Pink; 50% off; Skechers girls' sale, prices as marked",
-   "source": "Skechers.com",
-   "url": "https://www.skechers.com/mommy-me-arcade/310786L_BLSH.html"
-  },
-  {
-   "store": "nike",
-   "category": "Shoes",
-   "brand": "Nike",
-   "name": "Nike Air Force 1 Big Kids' Shoes",
-   "price": 51.97,
-   "was": 90.0,
-   "pct": 42,
-   "ages": [
-    "big"
-   ],
-   "gender": "unisex",
-   "note": "42% off in Nike kids' sale",
-   "source": "Nike.com",
-   "url": "https://www.nike.com/t/air-force-1-big-kids-shoes-XfzEDzQ5/IR3538-100"
-  },
-  {
-   "store": "nike",
-   "category": "Shoes",
-   "brand": "Jordan",
-   "name": "Air Jordan 1 Low SE Big Kids' Shoes",
-   "price": 59.97,
-   "was": 110.0,
-   "pct": 45,
-   "ages": [
-    "big"
-   ],
-   "gender": "unisex",
-   "note": "45% off in Nike kids' sale",
-   "source": "Nike.com",
-   "url": "https://www.nike.com/t/air-jordan-1-low-se-big-kids-shoes-r4hJb1/IO2067-001"
-  },
-  {
-   "store": "nike",
-   "category": "Shoes",
-   "brand": "Nike",
-   "name": "Nike Woodside 2 High Big Kids' Boots",
-   "price": 69.97,
-   "was": 115.0,
-   "pct": 39,
-   "ages": [
-    "big"
-   ],
-   "gender": "unisex",
-   "note": "39% off winter boots in Nike kids' sale",
-   "source": "Nike.com",
-   "url": "https://www.nike.com/t/woodside-2-high-big-kids-boots-JajYKauY/IH7685-700"
-  },
-  {
-   "store": "adidas",
-   "category": "Tops",
-   "brand": "adidas",
-   "name": "adidas Care Bears Oversized Hoodie Kids",
-   "price": 28.0,
-   "was": 70.0,
-   "pct": 60,
-   "ages": [
-    "kids",
-    "big"
-   ],
-   "gender": "unisex",
-   "note": "60% off in adidas kids' sale, no code needed",
-   "source": "adidas.com",
-   "url": "https://www.adidas.com/us/adidas-care-bears-oversized-hoodie/KS4201.html"
-  },
-  {
-   "store": "footlocker",
-   "category": "Shoes",
-   "brand": "New Balance",
-   "name": "New Balance 480 (Boys' Grade School)",
    "price": 24.0,
    "was": 80.0,
    "pct": 70,
    "ages": [
-    "big"
+    "kids"
    ],
-   "gender": "boys",
-   "note": "White/Black; 70% off; Kids Foot Locker sale price, no code needed",
-   "source": "KidsFootLocker.com",
-   "url": "https://www.kidsfootlocker.com/product/new-balance-480-boys-grade-school/GSB480SB.html"
-  },
-  {
-   "store": "footlocker",
-   "category": "Shoes",
-   "brand": "Timberland",
-   "name": "Timberland Premium 6\" Waterproof Patent Leather Boots (Boys' Toddler)",
-   "price": 27.0,
-   "was": 90.0,
-   "pct": 70,
-   "ages": [
-    "baby",
-    "toddler"
-   ],
-   "gender": "boys",
-   "note": "Black; 70% off waterproof boots; Kids Foot Locker sale price, no code needed",
-   "source": "KidsFootLocker.com",
-   "url": "https://www.kidsfootlocker.com/product/timberland-premium-6-waterproof-patent-leather-boots-boys-toddler/A6BE6EL6.html"
+   "gender": "girls",
+   "note": "Barely Grey/Silver/Black; 70% off winter sneaker boots; Kids Foot Locker sale price, no code needed",
+   "source": "Kids Foot Locker",
+   "url": "https://www.kidsfootlocker.com/product/converse-chuck-taylor-all-star-elements-boots-high-girls-preschool/A14433C.html",
+   "image": "https://assets.footlocker.com/is/image/FLDM/A14433C_01?$tile500jpg$=true&fmt=png-alpha"
   },
   {
    "store": "footlocker",
@@ -1568,163 +1627,134 @@
    ],
    "gender": "girls",
    "note": "Pinksicle/Coconut Milk/Anthracite; 70% off; Kids Foot Locker sale price, no code needed",
-   "source": "KidsFootLocker.com",
-   "url": "https://www.kidsfootlocker.com/product/jordan-retro-4-girls-toddler/IB6714.html"
+   "source": "Kids Foot Locker",
+   "url": "https://www.kidsfootlocker.com/product/jordan-retro-4-girls-toddler/IB6714.html",
+   "image": "https://assets.footlocker.com/is/image/FLDM/IB6714_01?$tile500jpg$=true&fmt=png-alpha",
+   "rating": 4.9,
+   "ratingCount": 15
   },
   {
    "store": "footlocker",
    "category": "Shoes",
-   "brand": "Jordan",
-   "name": "Jordan Retro 1 High OG (Girls' Preschool)",
-   "price": 25.5,
-   "was": 85.0,
-   "pct": 70,
-   "ages": [
-    "kids"
-   ],
-   "gender": "girls",
-   "note": "Pale Ivory/Psychic Blue/Coconut Milk; 70% off; Kids Foot Locker sale price, no code needed",
-   "source": "KidsFootLocker.com",
-   "url": "https://www.kidsfootlocker.com/product/jordan-retro-1-high-og-girls-preschool/D2597102.html"
-  },
-  {
-   "store": "zappos",
-   "category": "Shoes",
-   "brand": "KEEN",
-   "name": "KEEN Skua Winter Insulated Waterproof Boots (Toddler/Little Kid)",
-   "price": 45.57,
-   "was": 94.95,
-   "pct": 52,
-   "ages": [
-    "toddler",
-    "kids"
-   ],
-   "gender": "unisex",
-   "note": "Naval Academy/Garnet; 52% off winter boots",
-   "source": "Zappos.com",
-   "url": "https://www.zappos.com/p/keen-kids-skua-winter-comfortable-insulated-waterproof-toddler-little-kid-naval-academy-garnet/product/9957907/color/1133157",
-   "rating": 3.0,
-   "ratingCount": 2
-  },
-  {
-   "store": "zappos",
-   "category": "Shoes",
-   "brand": "Bearpaw",
-   "name": "Bearpaw Kids Delphi Slippers (Little Kid/Big Kid)",
-   "price": 23.99,
-   "was": 59.99,
-   "pct": 60,
-   "ages": [
-    "kids",
-    "big"
-   ],
-   "gender": "girls",
-   "note": "Hickory; 60% off",
-   "source": "Zappos.com",
-   "url": "https://www.zappos.com/p/bearpaw-kids-delphi-little-kid-big-kid-hickory/product/10071015/color/41726"
-  },
-  {
-   "store": "zappos",
-   "category": "Shoes",
-   "brand": "Crocs",
-   "name": "Crocs Kids Classic Cozzzy Slippers (Toddler)",
-   "price": 20.97,
-   "was": 34.95,
+   "brand": "Vans",
+   "name": "Vans Upland Suede (Girls' Grade School)",
+   "price": 42.0,
+   "was": 70.0,
    "pct": 40,
    "ages": [
-    "baby",
-    "toddler"
+    "big"
    ],
-   "gender": "unisex",
-   "note": "Mushroom; 40% off slippers",
-   "source": "Zappos.com",
-   "url": "https://www.zappos.com/p/crocs-kids-classic-cozzzy-slippers-toddler-mushroom/product/9974382/color/1679"
+   "gender": "girls",
+   "note": "Pastel Pink/White; 40% off; Kids Foot Locker sale price, no code needed",
+   "source": "Kids Foot Locker",
+   "url": "https://www.kidsfootlocker.com/product/vans-upland-suede-girls-grade-school/VNY1AO32.html"
   },
   {
-   "store": "skechers",
+   "store": "footlocker",
    "category": "Shoes",
-   "brand": "Skechers",
-   "name": "Skechers Slip-ins: Meteor-Lights - Brisk-Beams (Boys' Toddler)",
-   "price": 25.99,
-   "was": 52.0,
-   "pct": 50,
+   "brand": "Ground Up",
+   "name": "Ground Up Pokemon (Boys' Preschool)",
+   "price": 39.99,
+   "was": 65.0,
+   "pct": 38,
    "ages": [
-    "baby",
-    "toddler"
+    "kids"
    ],
    "gender": "boys",
-   "note": "Navy/Black light-up sneakers; 50% off; Skechers boys' sale, prices as marked",
-   "source": "Skechers.com",
-   "url": "https://www.skechers.com/skechers-slip-ins-meteor-lights---brisk-beams/403848N_NVBK.html"
+   "note": "Blue/Red/White; 38% off; Kids Foot Locker sale price, no code needed",
+   "source": "Kids Foot Locker",
+   "url": "https://www.kidsfootlocker.com/product/ground-up-pokemon-boys-preschool/K3169KFL.html"
+  },
+  {
+   "store": "crocs",
+   "category": "Shoes",
+   "brand": "Crocs",
+   "name": "Crocs Kids' Baya Lined Clog (Little Kid/Big Kid)",
+   "price": 29.99,
+   "was": 49.99,
+   "pct": 40,
+   "ages": [
+    "kids",
+    "big"
+   ],
+   "gender": "unisex",
+   "note": "White/Light Grey fuzz-lined; 40% off in Crocs kids' sale",
+   "source": "Crocs.com",
+   "url": "https://www.crocs.com/p/kids-baya-lined-clog/207500.html",
+   "rating": 4.5,
+   "ratingCount": 64
   },
   {
    "store": "skechers",
    "category": "Shoes",
    "brand": "Skechers",
-   "name": "Skechers Miss Desert Kiss HI (Girls' Little/Big Kid)",
-   "price": 22.99,
-   "was": 45.0,
-   "pct": 49,
+   "name": "Skechers Mommy & Me: Arcade Sneakers (Girls' Little/Big Kid)",
+   "price": 26.99,
+   "was": 54.0,
+   "pct": 50,
    "ages": [
     "kids",
     "big"
    ],
    "gender": "girls",
-   "note": "Gold; 49% off; Skechers girls' sale, prices as marked",
+   "note": "Blush Pink; 50% off; Skechers sale price (excluded from extra promos)",
    "source": "Skechers.com",
-   "url": "https://www.skechers.com/miss-desert-kiss-hi/303035L_GLD.html"
+   "url": "https://www.skechers.com/mommy-me-arcade/310786L_BLSH.html",
+   "image": "https://images.skechers.com/image;width=auto%2Cformat=auto/310786_BLSH_DS_HERO_LG",
+   "rating": 4.7,
+   "ratingCount": 3
   }
  ],
  "sales": [
   {
    "store": "walmart",
-   "title": "Kids clothing & shoe deals",
-   "detail": "Carter's Child of Mine toddler robe $8 (was $16), Garanimals 6-pc girls outfit sets $19 (was $29.98), Wonder Nation 6-pc toddler pajamas $12.98 (was $18), Wonder Nation girls faux shearling boots $12 (was $19.98), MLB boys' jerseys from $4.76"
+   "title": "Kids winter & sleepwear markdowns",
+   "detail": "Carter's Child of Mine toddler robe $8 (was $16), Wonder Nation girls' faux shearling boots $12 (was $19.98), Rokka&Rolla girls' heavy puffer coat $59.50 (was $108), toddler girls' holiday pajamas 2-pack $10.80 (was $18), toddler girls' heavyweight puffer $24 (was $36.98), Monster Jam toddler boys' heavyweight puffer $15.30 (was $26.98)"
   },
   {
    "store": "amazon",
    "title": "Kids apparel markdowns",
-   "detail": "Character and athletic kids' clothing 55-70% off (Bluey, Disney, Marvel, Under Armour, Reebok); prices vary by size and change often"
+   "detail": "Children's Place girls' skinny jeans 3-pack $14.63, Under Armour boys' Rival hoodie $15.98, Amazon Essentials kids' holiday family PJs $7.15; IHU kids' pajama pants 3-packs $14.99 with codes through Dec 20. Prices vary by size and change often."
   },
   {
-   "store": "oldnavy",
-   "title": "Old Navy Let It Sale: 50-60% off almost everything + extra 10% off code EXTRA",
-   "detail": "Site banner: 50–60% off almost everything plus extra 10% off with code EXTRA (exclusions apply; no end date posted). Clearance up to 85% off, final sale. Free shipping on $50+ for rewards members; $10 off for text sign-up; code SUPER = 30% off incl. clearance with a Gap Inc. credit card (through Dec 31)."
-  },
-  {
-   "store": "gap",
-   "title": "Gap Kids & babyGap markdowns up to 75% off — no code",
-   "detail": "No sitewide promo code on Gap's kids/baby sale pages today. Kids and baby sale styles marked down up to ~75% (PJ sets from $9.97, final sale). 20% off first purchase with a new Gap Good Rewards card; free shipping on $50+ for rewards members."
+   "store": "target",
+   "title": "Deal of the Day: 40% off select baby clothing",
+   "detail": "Today only (Dec 11). Next up, Dec 13-19: 30% off kids' and baby sweaters, sweatpants, outerwear and pajamas from brands like Cat & Jack."
   },
   {
    "store": "hm",
    "title": "H&M kids & baby sale",
-   "detail": "Kids and baby sale styles up to about 70% off (lined jeans $13.99, 65% off; baby 2-piece sets 50% off); Christmas styles up to 40% off. Members get 10% off and free shipping on $50+."
+   "detail": "Today only: 40% off select gifts. Kids' sale styles up to about 70% off (hoodie & jogger sets $22.99, lined jeans $13.99); Christmas styles up to 40% off."
   },
   {
-   "store": "abercrombie",
-   "title": "Abercrombie Kids up to 40% off through Dec 10",
-   "detail": "Up to 40% off almost everything Dec 1-10 (US/CA, exclusions); kids clearance jeans $19.99 (orig. $54.95-$59.95). App-only extra 15% ended Dec 8; the new Dec 9-17 'up to 30% off holiday favorites' excludes kids. Free shipping over $99."
+   "store": "oldnavy",
+   "title": "Old Navy: 50-60% off almost everything + extra 10% off code EXTRA",
+   "detail": "Site banner (seen Dec 11): 50–60% off almost everything plus an extra 10% off with code EXTRA (exclusions apply; no end date posted). Clearance up to ~87% off, final sale. Free shipping on $50+ for rewards members; $10 off for text sign-up; 30% off first purchase with a new Old Navy card."
+  },
+  {
+   "store": "gap",
+   "title": "Gap Kids & babyGap markdowns up to ~77% off — no code",
+   "detail": "No sitewide promo code on Gap's kids/baby sale pages (checked Dec 10–11). Kids and baby sale styles marked down up to ~77% (PJ sets from $9.97, Disney baby tulle dresses $19.97). 20% off first purchase with a new Gap Good Rewards card; free shipping on $50+ for rewards members."
   },
   {
    "store": "carters",
-   "title": "Carter's & OshKosh last-dash holiday deals",
-   "detail": "Up to 70% off, clearance included; all baby and toddler styles up to 70% off (select outerwear and brands excluded)."
+   "title": "Carter's & OshKosh Spend & Save + clearance",
+   "detail": "Extra 20% off $50+ or 30% off $75+ with code FESTIVE; clearance up to 70% off; buy 1, get 2 free on select Cozy Layers styles."
   },
   {
    "store": "childrensplace",
    "title": "Children's Place & Gymboree: all stores closing",
-   "detail": "Closing all ~495 stores after Chapter 11; stores advertise up to 70% off. Online: clearance 70% off, everything else 50-70% off (Christmas PJs 60% off, PJ pants $7.99, puffers $19.99); free shipping $30+ ($6.99 otherwise); order by Dec 17 for Christmas delivery. Gift cards and rewards points only honored through Sat Dec 12. All sales final (no returns on purchases after Nov 6). A leftover CYBER30 banner still shows on Gymboree.com but is from Cyber Monday."
+   "detail": "Closing all stores after Chapter 11. Online: most items 50-70% off (Gymboree sweaters 70% off, Christmas PJs 60% off); app-only extra 10% off + free shipping with code APP10; free shipping $30+; order by Dec 17 for Christmas delivery. Gift cards and rewards honored only through Sat Dec 12. All sales final."
   },
   {
    "store": "burtsbees",
    "title": "Burt's Bees Baby: up to 70% off FamJams and more",
-   "detail": "Family PJs, sleepwear and winter favorites up to 70% off (final sale); free standard shipping on $25+ per site banner ($49+ on some pages)."
+   "detail": "Family PJs, sleepwear and winter favorites up to 70% off (final sale); free standard shipping on $49+; order by Dec 12 for standard Christmas delivery."
   },
   {
    "store": "kohls",
    "title": "Kohl's extra 25% off code SHOP25",
-   "detail": "SHOP25 takes an extra 25% off coupon-eligible items (incl. most kids' clearance, Jumping Beans, Sonoma and Jammies For Your Families) through Dec 13. Some brands excluded."
+   "detail": "SHOP25 takes an extra 25% off coupon-eligible items (incl. most kids' clearance, Jumping Beans and Jammies For Your Families) through Dec 13. Some brands excluded."
   },
   {
    "store": "kohls",
@@ -1732,76 +1762,76 @@
    "detail": "Kids' clearance up to 90% off, including Jammies For Your Families Tolli Tartan pajamas from $2.49 and boys' coats from $12; stack SHOP25 (through Dec 13) on eligible items."
   },
   {
+   "store": "abercrombie",
+   "title": "Abercrombie Kids Holiday Rush: up to 50% off",
+   "detail": "Up to 50% off almost everything Dec 11-24 (US/CA, in stores and online); kids clearance shows an extra 20% off in bag (jeans $19.99, orig. $49.95-$59.95). Free standard shipping over $99."
+  },
+  {
    "store": "macys",
-   "title": "Macy's Friends & Family sale, code FRIEND",
-   "detail": "Extra 30%/25%/15%/10% off items labeled FRIEND with code FRIEND, through Dec 10; kids clearance up to 76% off (Carter's toddler pajamas $9.56)."
+   "title": "Macy's One Day Sale + kids coats",
+   "detail": "40-60% off One Day Sale deals; 50-65% off coats and jackets, with many kids' puffers 50-71% off (Reebok and S Rothschild from $21.99). Code FRIEND has ended."
   },
   {
    "store": "nordstrom",
-   "title": "Nordstrom kids sale",
-   "detail": "Nordstrom and Tucker + Tate baby styles up to 60% off (rompers from $14, buntings from $23.60); kids shoes up to 40-50% off select sizes."
+   "title": "Nordstrom baby sale",
+   "detail": "Nordstrom-brand baby styles up to 70% off: rompers from $10.50, sets from $11.70, buntings from $27."
   },
   {
    "store": "primary",
    "title": "Primary December Sale: up to 60% off sitewide",
-   "detail": "Up to 60% off sitewide, 50% off holiday PJs plus code CHEER for an extra 20% off, and 40% off puffers. No end date posted."
-  },
-  {
-   "store": "hanna",
-   "title": "Hanna Andersson holiday sleep sale",
-   "detail": "Up to 50% off all holiday sleep, holiday styles from $12 (some final-sale PJs $11.79) while sizes last. Members get free shipping on $50+. No end date posted."
-  },
-  {
-   "store": "rei",
-   "title": "REI kids' deals + REI Outlet",
-   "detail": "Past-season kids' gear is still up to 60% off, and REI Outlet kids' items are 25-60% off. Order by Dec 18 (9am PT) for standard delivery by Dec 25."
+   "detail": "Up to 60% off sitewide and 50% off clearance; 50% off holiday PJs plus an extra 20% off with code CHEER (Dec 11 email says it ends today). Order by 12/17 for standard delivery by 12/24."
   },
   {
    "store": "janieandjack",
    "title": "Janie and Jack Make Merry: 20% off sitewide",
-   "detail": "20% off sitewide, including sale and final sale (up to about 77% off total; prices shown include it). The extra 25% off sale ended Dec 8. Free shipping $100+."
+   "detail": "20% off sitewide, including sale and final sale (final sale up to about 77% off; prices shown include it). Free shipping on orders over $100."
   },
   {
    "store": "boden",
-   "title": "Mini Boden sale + promo codes",
-   "detail": "Mini final sale about 50% off; code CW4X for 40% off selected Mini styles; code A5V3 for 20% off new Mini styles; order by midnight tonight (Dec 9) for Christmas delivery; free shipping over $49."
+   "title": "Mini Boden sale + new-style code",
+   "detail": "Mini final sale about 50% off and girls' sale styles 20-40% off; code A5V3 for 20% off new Mini styles; free shipping over $49."
   },
   {
    "store": "nike",
-   "title": "Nike extra 25% off (code GIFTS)",
-   "detail": "Extra 25% off select sale styles, including kids' shoes and apparel (already up to 50% off), with code GIFTS. Shown on Nike's kids' sale page Dec 8 and verified on dealnews within the last day. No end date shown."
+   "title": "Nike extra 25% off sale styles (code GIFTS)",
+   "detail": "Extra 25% off select sale styles, including kids' shoes, with code GIFTS. Shown on Nike's kids' sale pages Dec 11 under the \"Lock It Down: Up to 50% off select styles\" banner. No end date shown."
   },
   {
    "store": "adidas",
    "title": "adidas kids' Holiday Gifting Sale",
-   "detail": "Up to 50% off tons of kids' shoes (many styles 55-60% off) plus kids' clothes on sale. No code needed and no end date shown."
+   "detail": "Up to 50% off tons of kids' shoes and clothes (many styles 45-60% off). No code needed and no end date shown."
   },
   {
    "store": "footlocker",
    "title": "Kids Foot Locker sale",
-   "detail": "Hundreds of kids' sale shoes, many at 70% off (Jordan, Nike, New Balance, Timberland, Crocs, Vans). Prices as marked, no code needed; FLX members get free shipping."
+   "detail": "770+ kids' sale shoes, some Jordans and Converse at 70% off. Prices as marked, no code needed; FLX members get free shipping."
   },
   {
    "store": "newbalance",
-   "title": "New Balance holiday sale",
-   "detail": "Up to 40% off select styles, plus free shipping. Runs Nov 19 through Dec 28, 2026."
+   "title": "New Balance Holiday Sale",
+   "detail": "Up to 40% off select styles, including kids', through Dec 28, 2026; free shipping on all orders through Dec 31."
   },
   {
    "store": "skechers",
    "title": "Skechers Plus member savings",
-   "detail": "Logged-in Skechers Plus members get 20% off select regular-priced items online, Dec 2-12, 2026 (sale styles excluded). Kids' sale styles are up to about 50% off. Order by Dec 13 for Dec 24 delivery."
+   "detail": "Logged-in Skechers Plus members get 20% off online, Dec 2-12, 2026 (some sale styles excluded). Also seen Dec 11: \"12 Days of Gifting\" 30% off the Outdoor Edit."
   },
   {
    "store": "crocs",
    "title": "Crocs kids' sale",
-   "detail": "Save up to 50% on select kids' and toddler clogs; Jibbitz 5-packs from $7. Prices as marked."
+   "detail": "Save up to 50% on select kids' and toddler clogs and slippers; Jibbitz 5-packs from $7. Discount applied in cart; free shipping on $39.99+."
   },
   {
    "store": "striderite",
    "title": "Stride Rite Annual Boot Sale",
-   "detail": "25% off boots with code BOOT25. Free shipping on orders of $55+. No end date shown."
+   "detail": "25% off boots with code BOOT25, plus 30% off select styles with code EXTRA30. Free shipping on orders of $55+. No end date shown."
+  },
+  {
+   "store": "famousfootwear",
+   "title": "Famous Footwear BOGO 1/2 off",
+   "detail": "Buy one, get a second item of equal or lesser value half off, in store and online (exclusions apply). Rewards members also earn $10 Reward Cash on Store Pickup orders of $10+ through Dec 24, 2026."
   }
  ],
- "builtAt": 1796814820947,
- "rev": 1796814820947
+ "builtAt": 1796988097176,
+ "rev": 1796988097176
 }
